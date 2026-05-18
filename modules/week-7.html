@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 07 · Complaints · APP fraud — EMI Compliance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="../index.html" class="brand"><span class="brand-mark">EMI</span><span class="brand-text">Compliance Practitioner</span></a>
+    <div class="topnav-right"><span id="progress-pill" class="progress-pill">0 / 13 modules</span><button id="reset-btn" class="reset-btn">reset</button></div>
+  </div>
+</nav>
+
+<main class="module-page">
+  <div class="module-page-inner">
+
+    <div class="module-breadcrumb"><a href="../index.html">Roadmap</a><span>›</span><span>Week 07</span></div>
+
+    <header class="module-header">
+      <div class="module-eyebrow">Phase 2 · Core regulation · Week 7</div>
+      <h1 class="module-title">Complaints · <em>APP fraud.</em></h1>
+      <p class="module-summary">The DISP complaints regime, the Financial Ombudsman Service, the absence of FSCS for EMIs, and the PSR's APP fraud reimbursement rules that have been live since October 2024 — the biggest shift in UK retail payments protection in a decade.</p>
+      <div class="module-meta">
+        <div class="module-meta-item"><strong>Time</strong>6–8 hours</div>
+        <div class="module-meta-item"><strong>Builds on</strong>Week 6</div>
+      </div>
+    </header>
+
+    <div id="audio-player" class="audio-player">
+      <span class="audio-icon">♪</span><span class="audio-label">Listen</span>
+      <button id="audio-play" class="audio-btn">Play</button>
+      <button id="audio-stop" class="audio-btn audio-btn-secondary">Stop</button>
+      <span id="audio-status" class="audio-status">Ready</span>
+    </div>
+
+    <!-- STEP 1 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">1</span><h2 class="step-title">See it first.</h2></div>
+      <div class="step-content">
+        <p class="lede">Complaints are the canary in the compliance mine. A well-run complaints function gives you the earliest possible signal that something has gone wrong with a product, a process, or a customer segment. A poorly-run one means you only find out about systemic issues after the FCA does — or after the Ombudsman binds you to pay £multi-millions in redress.</p>
+
+        <div class="diagram-wrap">
+          <svg width="100%" viewBox="0 0 720 480" role="img" xmlns="http://www.w3.org/2000/svg">
+            <title>The complaints journey: customer to firm to FOS</title>
+            <desc>Complaint flow from customer to firm to Financial Ombudsman Service and timing.</desc>
+
+            <defs>
+              <marker id="arrCmp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M2 1 L8 5 L2 9" fill="none" stroke="#c8741c" stroke-width="1.5" stroke-linecap="round"/>
+              </marker>
+            </defs>
+
+            <text x="360" y="32" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#8f4f0e" letter-spacing="0.1em">THE COMPLAINTS JOURNEY · DISP 1</text>
+
+            <rect x="40" y="80" width="160" height="80" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="120" y="110" text-anchor="middle" font-family="Fraunces, serif" font-size="15" fill="#1a1f2e">Customer</text>
+            <text x="120" y="130" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">unhappy with</text>
+            <text x="120" y="148" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">something</text>
+
+            <rect x="280" y="80" width="160" height="80" rx="6" fill="#ebe3d4" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="360" y="110" text-anchor="middle" font-family="Fraunces, serif" font-size="15" fill="#1a1f2e">EMI handles it</text>
+            <text x="360" y="130" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Acknowledge: ≤3 days</text>
+            <text x="360" y="148" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Resolve: ≤8 weeks</text>
+
+            <rect x="520" y="80" width="160" height="80" rx="6" fill="#1a1f2e"/>
+            <text x="600" y="110" text-anchor="middle" font-family="Fraunces, serif" font-size="15" fill="#f5efe6">Final response</text>
+            <text x="600" y="130" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#d9cfbb">upheld? rejected?</text>
+            <text x="600" y="148" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#d9cfbb">redress?</text>
+
+            <line x1="200" y1="120" x2="275" y2="120" stroke="#c8741c" stroke-width="1.5" marker-end="url(#arrCmp)"/>
+            <line x1="440" y1="120" x2="515" y2="120" stroke="#c8741c" stroke-width="1.5" marker-end="url(#arrCmp)"/>
+
+            <!-- Customer unhappy path -->
+            <rect x="280" y="220" width="160" height="80" rx="6" fill="#fbf7f0" stroke="#a83a1e" stroke-width="0.6"/>
+            <text x="360" y="250" text-anchor="middle" font-family="Fraunces, serif" font-size="15" fill="#1a1f2e">Customer still unhappy?</text>
+            <text x="360" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">6 months to refer</text>
+            <text x="360" y="288" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">to FOS from FRL</text>
+
+            <line x1="600" y1="160" x2="440" y2="240" stroke="#c8741c" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#arrCmp)"/>
+
+            <!-- FOS -->
+            <rect x="200" y="360" width="320" height="90" rx="8" fill="#1a1f2e"/>
+            <text x="360" y="392" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="18" fill="#f5efe6">Financial Ombudsman Service</text>
+            <text x="360" y="414" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#d9cfbb">Independent · free for customer · binds the firm if accepted</text>
+            <text x="360" y="432" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#d9cfbb">Award up to £430,000 (2026 limit) · firm pays case fee</text>
+
+            <line x1="360" y1="300" x2="360" y2="355" stroke="#c8741c" stroke-width="1.5" marker-end="url(#arrCmp)"/>
+          </svg>
+          <div class="diagram-caption">Diagram 1 — DISP timeline and onward path to the Ombudsman</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">2</span><h2 class="step-title">DISP, FOS, and the FSCS gap.</h2></div>
+      <div class="step-content">
+
+        <h3>The DISP rules</h3>
+        <p>The FCA Handbook's Dispute Resolution: Complaints sourcebook (DISP) governs how firms must handle complaints. Key obligations:</p>
+        <ul>
+          <li><strong>Acknowledge promptly</strong> — within 3 business days, typically by automated reply confirming receipt.</li>
+          <li><strong>Investigate fairly</strong> — assigned to someone with sufficient authority and not the person who made the alleged error.</li>
+          <li><strong>Send a final response</strong> within 8 weeks. If a complaint cannot be resolved within 8 weeks, a substantive holding letter must be sent explaining why.</li>
+          <li><strong>Inform customers of FOS rights</strong> — the final response must explicitly tell the customer they can refer to the Financial Ombudsman Service within 6 months.</li>
+          <li><strong>Submit DISP returns</strong> — the firm reports complaint volumes and outcomes to the FCA half-yearly, and the FCA publishes the data.</li>
+          <li><strong>Root-cause analysis</strong> — complaints data must be analysed for systemic issues, fed back to product, operations, and the board.</li>
+        </ul>
+
+        <h3>The Financial Ombudsman Service (FOS)</h3>
+        <p>If a customer is unhappy with the firm's final response (or if 8 weeks pass without one), they can refer to FOS. Key facts:</p>
+        <ul>
+          <li>FOS is free for customers.</li>
+          <li>FOS is independent — it makes decisions based on what is "fair and reasonable", which can go beyond strict legal entitlement.</li>
+          <li>FOS decisions are binding on the firm if accepted by the customer. The firm has no right of appeal except limited judicial review.</li>
+          <li>The maximum award is currently £430,000 for complaints about acts/omissions on or after 1 April 2025 (uplifted annually).</li>
+          <li>The firm pays a case fee for every case beyond a small annual exemption.</li>
+        </ul>
+
+        <h3>The FSCS gap for EMIs</h3>
+        <p>The Financial Services Compensation Scheme (FSCS) provides deposit cover up to £85,000 per person, per bank. EMIs are <em>not</em> covered. If an EMI fails, customer money is protected by safeguarding (Week 4), not by FSCS. This means:</p>
+        <ul>
+          <li>If safeguarding has been done properly, customers can recover their money — but slowly, through administration, and possibly less than 100p in the £ depending on costs and shortfalls.</li>
+          <li>There is no equivalent of an FSCS payout within 7 working days.</li>
+          <li>Customers must be told about this clearly — Consumer Duty Outcome 3 (see Week 6).</li>
+        </ul>
+
+        <p>The FSCS gap is a Duty issue, a customer-trust issue, and a marketing issue. EMIs sometimes try to position themselves as "like a bank" — the FCA has criticised firms that obscure the difference.</p>
+      </div>
+    </section>
+
+    <!-- STEP 3 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">3</span><h2 class="step-title">APP fraud reimbursement — the regime in detail.</h2></div>
+      <div class="step-content">
+
+        <p>Authorised Push Payment (APP) fraud is when a customer is tricked into authorising a payment to a fraudster. The customer pushes the button, so the payment is technically "authorised" — which historically meant banks were not on the hook to refund. This left victims with no recourse for sometimes life-changing losses.</p>
+
+        <p>After years of lobbying by Which?, the press and consumer groups, the Payment Systems Regulator (PSR) introduced mandatory reimbursement rules that came into force <strong>7 October 2024</strong>. These rules apply to Faster Payments and CHAPS payments between UK consumer accounts. EMIs that send/receive Faster Payments must comply.</p>
+
+        <h3>The core mechanics</h3>
+        <ul>
+          <li><strong>Mandatory reimbursement</strong> — sending PSPs must reimburse victims of in-scope APP scams within 5 business days of the claim, unless an exclusion applies.</li>
+          <li><strong>50/50 cost-sharing</strong> — the cost is split equally between the sending PSP (the victim's PSP) and the receiving PSP (the fraudster's PSP). This was the radical bit — it gives <em>receiving</em> PSPs a strong financial incentive to detect mule accounts.</li>
+          <li><strong>Per-claim cap of £85,000</strong> — claims above the cap can still be paid voluntarily but the mandatory reimbursement obligation stops there.</li>
+          <li><strong>Excess</strong> — PSPs can apply an excess of up to £100, but vulnerable customers must not be charged the excess.</li>
+        </ul>
+
+        <h3>The Consumer Standard of Caution exception</h3>
+        <p>The major debate during PSR consultation was whether to reimburse "gullible" victims. The compromise: a <em>Consumer Standard of Caution</em>. Reimbursement can be refused if the consumer has been "grossly negligent" — a high bar. Examples in the guidance include ignoring police warnings, repeatedly ignoring scam alerts from the bank, or sharing security credentials. Mere falling-for-a-clever-scam is not gross negligence.</p>
+
+        <h3>Excluded cases</h3>
+        <p>Some scenarios are excluded:</p>
+        <ul>
+          <li>First-party fraud (the customer is the fraudster).</li>
+          <li>Civil disputes (the customer did get the goods or service, but disagrees about value).</li>
+          <li>International payments (these rules cover UK domestic only).</li>
+          <li>Payments not made via Faster Payments or CHAPS.</li>
+        </ul>
+
+        <h3>What firms must do</h3>
+        <ul>
+          <li>Have an APP fraud claim process that delivers within 5 business days.</li>
+          <li>Investigate the receiving end as well as the sending end.</li>
+          <li>Apply the Consumer Standard of Caution carefully — incorrect refusal of reimbursement is the new top-volume FOS complaint type.</li>
+          <li>Report APP fraud data to the PSR.</li>
+          <li>Maintain robust fraud-prevention controls — confirmation of payee, payment screening, scam warnings, customer education.</li>
+        </ul>
+
+        <div class="callout">
+          <div class="callout-title">Why this is genuinely difficult</div>
+          <p>The receiving-PSP liability is the controversial bit. If a fraudster opens an account at a small EMI using stolen ID, and a victim sends £30,000 there, the small EMI is on the hook for £15,000 — even though they detected nothing wrong. This makes onboarding due diligence and ongoing mule-account detection a financial necessity, not just a compliance duty. Some firms have estimated their APP fraud liabilities at multi-millions per year.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 4 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">4</span><h2 class="step-title">Apply · build Intuit's APP fraud playbook.</h2></div>
+      <div class="step-content">
+        <p>Intuit Ltd (hypothetical EMI) needs an APP fraud claim playbook for QuickBooks Pay. Outline the key components.</p>
+
+        <h4>Detection layer</h4>
+        <ul>
+          <li>Confirmation of Payee at point of payment — verify recipient name matches account.</li>
+          <li>Real-time risk scoring of outbound payments (unusual amount, new payee, high-risk destination).</li>
+          <li>In-flow scam warnings displayed to customer for higher-risk payments — with the option to require a delay.</li>
+          <li>Mule-account detection on inbound payments — newly opened account suddenly receiving large amounts from multiple unrelated senders.</li>
+        </ul>
+
+        <h4>Claim intake</h4>
+        <ul>
+          <li>Single, prominently-signposted channel for APP fraud claims (in-app and via phone).</li>
+          <li>Vulnerability triage at first contact — vulnerable customers get prioritised handling.</li>
+          <li>Acknowledge within 24 hours; substantive engagement within 48.</li>
+        </ul>
+
+        <h4>Investigation</h4>
+        <ul>
+          <li>Sending-side: verify the payment was made under deception. Document the scam typology (impersonation, romance scam, investment scam, etc.).</li>
+          <li>Receiving-side coordination: contact the receiving PSP, freeze any remaining funds, request transaction history.</li>
+          <li>Consumer Standard of Caution assessment — was the customer grossly negligent? Document any decision to refuse.</li>
+        </ul>
+
+        <h4>Outcome and reimbursement</h4>
+        <ul>
+          <li>Decision within 5 business days for the majority of cases; longer only with explicit reason and customer kept informed.</li>
+          <li>Reimbursement settled within 5 business days of the decision.</li>
+          <li>50/50 sharing settled with the receiving PSP via the central PSR reimbursement framework.</li>
+        </ul>
+
+        <h4>Governance and reporting</h4>
+        <ul>
+          <li>Monthly board MI on APP fraud cases, reimbursement rates, value lost, mule-account detection rates.</li>
+          <li>Root-cause analysis of every refusal — refusals overturned at FOS suggest the firm's standard is too harsh.</li>
+          <li>PSR reporting cycle as required.</li>
+        </ul>
+
+        <div class="callout">
+          <div class="callout-title">Intuit Ltd exercise — write down</div>
+          <p>If Intuit's QuickBooks Pay launched and within the first quarter began receiving APP fraud claims worth a total of £200,000, how would your finance and compliance team prepare? List the three areas where you would push hardest for investment in advance of launch. (Hint: confirmation of payee, mule detection at onboarding, and a properly staffed claims function are obvious candidates.) Save for Week 12.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 5 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">5</span><h2 class="step-title">Test yourself.</h2></div>
+      <div class="step-content">
+        <p>Six questions.</p>
+        <div class="quiz">
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q1</div>
+            <div class="quiz-q-text">The FCA requires firms to send a final response to a complaint within how many weeks?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">4 weeks.</button>
+              <button class="quiz-option" data-key="b">6 weeks.</button>
+              <button class="quiz-option" data-key="c">8 weeks.</button>
+              <button class="quiz-option" data-key="d">12 weeks.</button>
+            </div>
+            <div class="quiz-feedback">8 weeks under DISP 1.6. Substantive holding letters can extend in genuinely complex cases but the firm must explain why. After 8 weeks the customer can take the case to FOS regardless.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q2</div>
+            <div class="quiz-q-text">Why is the Financial Ombudsman Service binding on EMIs in a way it isn't on (say) tech companies?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">EMIs voluntarily agree.</button>
+              <button class="quiz-option" data-key="b">Firms regulated by the FCA fall within FOS's compulsory jurisdiction and must accept the binding effect.</button>
+              <button class="quiz-option" data-key="c">There is no difference; FOS binds everyone.</button>
+              <button class="quiz-option" data-key="d">Customers pay FOS to make it binding.</button>
+            </div>
+            <div class="quiz-feedback">FCA-authorised firms are within FOS's compulsory jurisdiction. The binding nature is statutory. The firm's only meaningful challenge to a FOS award is judicial review on narrow grounds.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q3</div>
+            <div class="quiz-q-text">An EMI customer holds £30,000 in their wallet. The EMI fails. How are they protected?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">FSCS pays out £30,000.</button>
+              <button class="quiz-option" data-key="b">FSCS pays out up to £85,000.</button>
+              <button class="quiz-option" data-key="c">FSCS pays out up to £85,000 within 7 working days.</button>
+              <button class="quiz-option" data-key="d">No FSCS cover — they rely on safeguarding under EMRs / PS25/12. Recovery depends on the administrator and how well safeguarding has been operated.</button>
+            </div>
+            <div class="quiz-feedback">EMIs are not FSCS-covered. This is the critical difference from banks. Safeguarding under PS25/12 is the protective regime — and Week 4 explained why that regime had to be tightened.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q4</div>
+            <div class="quiz-q-text">The PSR APP fraud reimbursement rules require the cost of reimbursement to be split how?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">100% sending PSP.</button>
+              <button class="quiz-option" data-key="b">50% sending PSP, 50% receiving PSP.</button>
+              <button class="quiz-option" data-key="c">100% receiving PSP.</button>
+              <button class="quiz-option" data-key="d">The split depends on the customer.</button>
+            </div>
+            <div class="quiz-feedback">The 50/50 split is the policy lever that gives <em>receiving</em> PSPs strong financial incentive to prevent mule accounts being opened and used. Before October 2024, only the sending PSP bore any liability.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q5</div>
+            <div class="quiz-q-text">When can a PSP refuse to reimburse an APP fraud claim?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">When the customer has been grossly negligent under the Consumer Standard of Caution, or the claim falls outside the scope (first-party fraud, civil dispute, international payment, etc.).</button>
+              <button class="quiz-option" data-key="b">Whenever the loss exceeds £10,000.</button>
+              <button class="quiz-option" data-key="c">When the customer has been mildly careless.</button>
+              <button class="quiz-option" data-key="d">When the receiving PSP refuses to share the cost.</button>
+            </div>
+            <div class="quiz-feedback">Gross negligence is a high bar. Mere carelessness is not enough. The standard of caution gets applied case-by-case, and refusals can be challenged at FOS — where refusals are often overturned. Vulnerable customers cannot be charged the excess.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q6</div>
+            <div class="quiz-q-text">How long does a customer have to refer an unresolved complaint to the FOS?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">1 month from final response.</button>
+              <button class="quiz-option" data-key="b">3 months from final response.</button>
+              <button class="quiz-option" data-key="c">6 months from the firm's final response letter (the "FRL").</button>
+              <button class="quiz-option" data-key="d">12 months from final response.</button>
+            </div>
+            <div class="quiz-feedback">6 months from FRL is the FOS time limit under DISP 2.8. The final response letter must explicitly tell customers about this right — failure to do so can extend their time.</div>
+          </div>
+
+        </div>
+
+        <button id="module-complete-btn" class="complete-btn" data-module="7">Mark module complete</button>
+      </div>
+    </section>
+
+    <nav class="module-nav">
+      <a href="week-6.html"><span class="nav-label">← Previous</span><span class="nav-title">Week 6 · Consumer Duty</span></a>
+      <a href="week-8.html" class="nav-next"><span class="nav-label">Next →</span><span class="nav-title">Week 8 · Operational resilience</span></a>
+    </nav>
+
+  </div>
+</main>
+
+<script src="../js/progress.js"></script>
+</body>
+</html>

@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 12 · Capstone · Intuit Ltd — EMI Compliance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="../index.html" class="brand"><span class="brand-mark">EMI</span><span class="brand-text">Compliance Practitioner</span></a>
+    <div class="topnav-right"><span id="progress-pill" class="progress-pill">0 / 13 modules</span><button id="reset-btn" class="reset-btn">reset</button></div>
+  </div>
+</nav>
+
+<main class="module-page">
+  <div class="module-page-inner">
+
+    <div class="module-breadcrumb"><a href="../index.html">Roadmap</a><span>›</span><span>Week 12</span></div>
+
+    <header class="module-header">
+      <div class="module-eyebrow">Phase 3 · Mastery · Week 12</div>
+      <h1 class="module-title">Capstone · <em>Intuit Ltd.</em></h1>
+      <p class="module-summary">You've covered every regulatory pillar an EMI compliance practitioner needs. This final module synthesises everything into a single applied piece — a compliance review of Intuit Ltd as a hypothetical EMI — and tests your mastery with thirty questions across the entire programme.</p>
+      <div class="module-meta">
+        <div class="module-meta-item"><strong>Time</strong>8–10 hours</div>
+        <div class="module-meta-item"><strong>Builds on</strong>Weeks 0–11</div>
+      </div>
+    </header>
+
+    <div id="audio-player" class="audio-player">
+      <span class="audio-icon">♪</span><span class="audio-label">Listen</span>
+      <button id="audio-play" class="audio-btn">Play</button>
+      <button id="audio-stop" class="audio-btn audio-btn-secondary">Stop</button>
+      <span id="audio-status" class="audio-status">Ready</span>
+    </div>
+
+    <!-- STEP 1 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">1</span><h2 class="step-title">See it first.</h2></div>
+      <div class="step-content">
+        <p class="lede">An EMI compliance practitioner holds a complete mental model: from the flow of money through the rails, through every regulatory framework, through governance, into supervisory engagement. This module is where you assemble all of those parts into a single working picture and prove to yourself you can hold them all at once.</p>
+
+        <div class="diagram-wrap">
+          <svg width="100%" viewBox="0 0 720 540" role="img" xmlns="http://www.w3.org/2000/svg">
+            <title>The complete compliance landscape for a UK EMI</title>
+            <desc>An integrated view of regulations, supervisors, and obligations covered across the programme.</desc>
+
+            <text x="360" y="32" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#8f4f0e" letter-spacing="0.1em">THE COMPLETE UK EMI COMPLIANCE LANDSCAPE</text>
+
+            <!-- Centre: the EMI -->
+            <rect x="280" y="220" width="160" height="100" rx="10" fill="#1a1f2e"/>
+            <text x="360" y="252" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="20" fill="#f5efe6">UK EMI</text>
+            <text x="360" y="276" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#d9cfbb">Intuit Ltd</text>
+            <text x="360" y="294" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#b8ab90">hypothetical</text>
+
+            <!-- Top: prudential -->
+            <rect x="120" y="60" width="160" height="70" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="200" y="85" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Capital · Own funds</text>
+            <text x="200" y="103" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">€350k initial</text>
+            <text x="200" y="119" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Method A/B/C ongoing</text>
+
+            <rect x="290" y="60" width="140" height="70" rx="6" fill="#fbf7f0" stroke="#c8741c" stroke-width="0.8"/>
+            <text x="360" y="85" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Safeguarding</text>
+            <text x="360" y="103" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">PS25/12 · CASS 15</text>
+            <text x="360" y="119" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Daily reconciliation</text>
+
+            <rect x="440" y="60" width="160" height="70" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="520" y="85" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Op resilience</text>
+            <text x="520" y="103" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">SYSC 15A · IBS</text>
+            <text x="520" y="119" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Mature state 3/2025</text>
+
+            <!-- Left: conduct -->
+            <rect x="40" y="160" width="180" height="70" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="130" y="185" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Consumer Duty</text>
+            <text x="130" y="203" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">PRIN 12</text>
+            <text x="130" y="219" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Four outcomes</text>
+
+            <rect x="40" y="260" width="180" height="70" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="130" y="285" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Complaints · FOS</text>
+            <text x="130" y="303" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">DISP · 8 weeks</text>
+            <text x="130" y="319" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">FOS award £430k</text>
+
+            <rect x="40" y="360" width="180" height="70" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="130" y="385" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">APP fraud</text>
+            <text x="130" y="403" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">PSR · since 10/2024</text>
+            <text x="130" y="419" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">50/50 split</text>
+
+            <!-- Right: financial crime -->
+            <rect x="500" y="160" width="180" height="70" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="590" y="185" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">AML · MLRs 2017</text>
+            <text x="590" y="203" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">CDD, EDD</text>
+            <text x="590" y="219" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">JMLSG Sector 3</text>
+
+            <rect x="500" y="260" width="180" height="70" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="590" y="285" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Sanctions · OFSI</text>
+            <text x="590" y="303" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Strict liability</text>
+            <text x="590" y="319" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Freeze first</text>
+
+            <rect x="500" y="360" width="180" height="70" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="590" y="385" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">SARs · POCA</text>
+            <text x="590" y="403" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">to NCA</text>
+            <text x="590" y="419" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">No tipping off</text>
+
+            <!-- Bottom: supervision and reporting -->
+            <rect x="120" y="460" width="160" height="70" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="200" y="485" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Reporting</text>
+            <text x="200" y="503" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Monthly safeguarding</text>
+            <text x="200" y="519" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Quarterly REP017</text>
+
+            <rect x="290" y="460" width="140" height="70" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="360" y="485" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Supervision</text>
+            <text x="360" y="503" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">VREQ · s.166</text>
+            <text x="360" y="519" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">supervision-led</text>
+
+            <rect x="440" y="460" width="160" height="70" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="520" y="485" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Agents · cross-border</text>
+            <text x="520" y="503" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Register, oversee</text>
+            <text x="520" y="519" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">EEA subsidiary post-Brexit</text>
+
+            <!-- Connection lines (subtle) -->
+            <line x1="280" y1="270" x2="220" y2="195" stroke="#b8ab90" stroke-width="0.4" stroke-dasharray="2 3"/>
+            <line x1="280" y1="270" x2="220" y2="295" stroke="#b8ab90" stroke-width="0.4" stroke-dasharray="2 3"/>
+            <line x1="280" y1="270" x2="220" y2="395" stroke="#b8ab90" stroke-width="0.4" stroke-dasharray="2 3"/>
+            <line x1="440" y1="270" x2="500" y2="195" stroke="#b8ab90" stroke-width="0.4" stroke-dasharray="2 3"/>
+            <line x1="440" y1="270" x2="500" y2="295" stroke="#b8ab90" stroke-width="0.4" stroke-dasharray="2 3"/>
+            <line x1="440" y1="270" x2="500" y2="395" stroke="#b8ab90" stroke-width="0.4" stroke-dasharray="2 3"/>
+            <line x1="360" y1="220" x2="200" y2="130" stroke="#b8ab90" stroke-width="0.4" stroke-dasharray="2 3"/>
+            <line x1="360" y1="220" x2="360" y2="135" stroke="#b8ab90" stroke-width="0.4" stroke-dasharray="2 3"/>
+            <line x1="360" y1="220" x2="520" y2="130" stroke="#b8ab90" stroke-width="0.4" stroke-dasharray="2 3"/>
+            <line x1="360" y1="320" x2="200" y2="465" stroke="#b8ab90" stroke-width="0.4" stroke-dasharray="2 3"/>
+            <line x1="360" y1="320" x2="360" y2="465" stroke="#b8ab90" stroke-width="0.4" stroke-dasharray="2 3"/>
+            <line x1="360" y1="320" x2="520" y2="465" stroke="#b8ab90" stroke-width="0.4" stroke-dasharray="2 3"/>
+          </svg>
+          <div class="diagram-caption">The complete map — every box was a module in this programme. You now know all of them.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">2</span><h2 class="step-title">Synthesis · how it all hangs together.</h2></div>
+      <div class="step-content">
+
+        <p>Now that every component is in place, the way they connect is the practitioner's real skill. Some of the most important connections:</p>
+
+        <h3>Safeguarding ↔ Consumer Duty</h3>
+        <p>Failing to safeguard properly is not only a CASS 15 breach — it's foreseeable harm to customers under the Duty's cross-cutting rule. The same incident triggers two regulatory regimes. The board paper must address both.</p>
+
+        <h3>AML ↔ APP fraud</h3>
+        <p>The PSR APP fraud rules make receiving PSPs financially liable for laundered funds passing through their accounts. This made AML and fraud functions converge — a mule account opened with weak CDD is now a direct financial liability, not just a compliance issue. The CFO has an interest in AML quality.</p>
+
+        <h3>Operational resilience ↔ Safeguarding</h3>
+        <p>If the firm's payment system goes down, daily reconciliation can't happen. If the reconciliation system goes down, safeguarding visibility is lost. Operational resilience plans must include the safeguarding control function itself, not just customer-facing systems.</p>
+
+        <h3>Authorisation ↔ Cross-border</h3>
+        <p>Many EMIs apply for UK authorisation first and then realise they need EEA authorisation too — at which point the safeguarding methodology, capital, governance and operational resilience need re-engineering for a separate regulator. Build with the eventual end state in mind.</p>
+
+        <h3>Reporting ↔ Supervision</h3>
+        <p>Late or inaccurate reporting almost always degrades the supervisory relationship. Conversely, proactive notifications (SUP 15) build credibility. The firm's reporting integrity is one of the FCA's quietest but most powerful signals.</p>
+
+        <h3>Consumer Duty ↔ Vulnerability ↔ Complaints</h3>
+        <p>Vulnerable customers complain more, complain harder, and are more likely to escalate to FOS. They also reveal Duty failures. Strong vulnerability handling, strong complaints handling, and strong Duty outcomes are operationally the same thing seen from different angles.</p>
+      </div>
+    </section>
+
+    <!-- STEP 3 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">3</span><h2 class="step-title">Intuit Ltd · the compliance review document.</h2></div>
+      <div class="step-content">
+
+        <p>Below is the outline of the compliance review document you can now produce for Intuit Ltd as a hypothetical EMI. Treat this as a portfolio piece — write each section out at length, in your own words, drawing on the work you've done across the programme.</p>
+
+        <h3>1. Executive summary</h3>
+        <ul>
+          <li>Intuit Ltd's hypothetical EMI status and scope.</li>
+          <li>Top 5 compliance risks identified.</li>
+          <li>Top 5 priority actions.</li>
+        </ul>
+
+        <h3>2. Business overview and perimeter</h3>
+        <ul>
+          <li>What e-money is being issued (QuickBooks Pay GBP/EUR/USD balances).</li>
+          <li>What payment services are being provided (FPS in/out, FX, multi-currency).</li>
+          <li>Which permissions would be needed (AEMI plus AIS/PIS as relevant).</li>
+          <li>Identified products that fall outside permissions and either need ceasing or new permissions (interest, lending — Week 2 exercise).</li>
+        </ul>
+
+        <h3>3. Capital and own funds</h3>
+        <ul>
+          <li>Method A calculation against the projected £150m–£210m float.</li>
+          <li>Initial €350k floor.</li>
+          <li>Comparison with current Intuit financial resources.</li>
+        </ul>
+
+        <h3>4. Safeguarding architecture</h3>
+        <ul>
+          <li>Where safeguarding accounts sit (counterparty diversification, multi-currency).</li>
+          <li>Daily reconciliation methodology — exactly how the float is computed, the cut-off, the tolerance for discrepancy.</li>
+          <li>Monthly safeguarding return process.</li>
+          <li>Annual audit plan — audit firm appointed, timeline.</li>
+          <li>Resolution pack maintenance and 48-hour readiness.</li>
+          <li>Named senior manager for safeguarding accountability.</li>
+        </ul>
+
+        <h3>5. Financial crime framework</h3>
+        <ul>
+          <li>Business-wide risk assessment summary.</li>
+          <li>CDD/EDD procedures with PEP/sanctions triggers.</li>
+          <li>Transaction monitoring approach.</li>
+          <li>SAR process and MLRO arrangements.</li>
+          <li>Training programme.</li>
+        </ul>
+
+        <h3>6. Consumer Duty position</h3>
+        <ul>
+          <li>Target market and product mapping.</li>
+          <li>Fair value assessment summary (with the inactive-fee analysis from Week 6).</li>
+          <li>Vulnerability framework and customer support arrangements.</li>
+          <li>Communications and disclosures, including absence-of-FSCS.</li>
+          <li>Board governance and the Consumer Duty Champion role.</li>
+        </ul>
+
+        <h3>7. Complaints and APP fraud</h3>
+        <ul>
+          <li>Complaint handling architecture and timeline assurance.</li>
+          <li>APP fraud claim playbook (Week 7).</li>
+          <li>FOS engagement approach.</li>
+          <li>Reporting and root-cause analysis.</li>
+        </ul>
+
+        <h3>8. Operational resilience</h3>
+        <ul>
+          <li>IBS map and impact tolerances.</li>
+          <li>Dependency mapping including the sponsor-bank.</li>
+          <li>Scenario testing results and gap closure.</li>
+          <li>Annual self-assessment.</li>
+        </ul>
+
+        <h3>9. Governance and key personnel</h3>
+        <ul>
+          <li>Board composition and roles.</li>
+          <li>Senior manager accountability map (Consumer Duty Champion, MLRO, safeguarding lead, operational resilience lead).</li>
+          <li>Fit-and-proper assessment status.</li>
+          <li>Three-lines-of-defence operating model.</li>
+        </ul>
+
+        <h3>10. Supervisory engagement plan</h3>
+        <ul>
+          <li>Schedule of supervisory engagements.</li>
+          <li>Approach to SUP 15 notifications.</li>
+          <li>Readiness for a Section 166 if commissioned.</li>
+          <li>Continuous learning from FCA Final Notices and Enforcement Watch.</li>
+        </ul>
+
+        <div class="callout">
+          <div class="callout-title">This is your portfolio</div>
+          <p>If you write out each of these 10 sections — even at 1–2 pages each — you finish this programme with a 20-page applied compliance document. That is a genuinely impressive artefact. Print it. Keep it. It is the proof that you have moved from "interested in compliance" to "compliance practitioner".</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 4 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">4</span><h2 class="step-title">Final apply · your career from here.</h2></div>
+      <div class="step-content">
+
+        <p>You now have the practitioner foundation. To turn it into a working capability inside Intuit (or anywhere else), three things matter from here:</p>
+
+        <h3>1. Stay current</h3>
+        <ul>
+          <li>Subscribe to FCA news alerts at <a href="https://www.fca.org.uk/news/email" target="_blank" rel="noopener noreferrer">fca.org.uk/news/email</a>.</li>
+          <li>Read every Enforcement Watch (twice a year) — they take 15 minutes and they're the best compliance CPD available.</li>
+          <li>Read every Final Notice the FCA publishes against a payments firm. Each one is a free case study.</li>
+          <li>Subscribe to the Payments Association's newsletters.</li>
+          <li>Follow the FCA, PSR, and Bank of England on LinkedIn.</li>
+        </ul>
+
+        <h3>2. Build the network</h3>
+        <ul>
+          <li>The Payments Association (formerly the Emerging Payments Association) runs working groups on safeguarding, financial crime, and Consumer Duty. Join them.</li>
+          <li>The Institute of Money Laundering Prevention Officers (IMLPO) is the professional body for AML practitioners.</li>
+          <li>The ICA (International Compliance Association) and ACCA both offer formal compliance qualifications relevant to UK payments.</li>
+          <li>Local meetups: London Fintech Week, Pay360, FinTech Talents.</li>
+        </ul>
+
+        <h3>3. Apply at every opportunity</h3>
+        <ul>
+          <li>Volunteer for compliance-adjacent work — even if not formally in compliance — to build your network of practical scenarios.</li>
+          <li>Take ownership of one regulatory return, one policy, one training session.</li>
+          <li>Sit in on supervisory engagements where possible.</li>
+          <li>Document everything you learn — your future self will thank you.</li>
+        </ul>
+
+        <div class="callout">
+          <div class="callout-title">A final note</div>
+          <p>Compliance is one of the most underappreciated jobs in financial services. The work is detailed, the wins are private (you stopped something bad), the failures are public (you didn't stop something bad). The compensating factor: it is genuinely useful work. You are part of the apparatus that keeps the financial system trustworthy for the people who depend on it. That matters. Welcome to the profession.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 5: FINAL MASTERY TEST -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">5</span><h2 class="step-title">Final mastery test.</h2></div>
+      <div class="step-content">
+        <p>Thirty questions across the entire programme. Don't peek. Don't rush. If you get 25 or more right on the first attempt, you have mastered the foundations.</p>
+
+        <div class="quiz">
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q1 · Money flow</div>
+            <div class="quiz-q-text">In UK domestic payments, which body operates the master settlement system that all other rails feed into?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Pay.UK</button>
+              <button class="quiz-option" data-key="b">The Bank of England (RTGS)</button>
+              <button class="quiz-option" data-key="c">The FCA</button>
+              <button class="quiz-option" data-key="d">Visa</button>
+            </div>
+            <div class="quiz-feedback">RTGS at the Bank of England is the master ledger. Pay.UK operates FPS and Bacs but settlement is at the BoE.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q2 · E-money definition</div>
+            <div class="quiz-q-text">Which of the following is NOT a requirement to be e-money under EMRs 2011?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Electronically stored monetary value.</button>
+              <button class="quiz-option" data-key="b">Claim on the issuer.</button>
+              <button class="quiz-option" data-key="c">Accepted by a person other than the issuer.</button>
+              <button class="quiz-option" data-key="d">FSCS-protected up to £85,000.</button>
+            </div>
+            <div class="quiz-feedback">E-money is NOT covered by FSCS — that's the whole point of safeguarding. The four tests are storage, claim, issued for payments, third-party acceptance.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q3 · EMI vs PI</div>
+            <div class="quiz-q-text">The key operational difference between an EMI and a PI is:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">EMIs are cheaper.</button>
+              <button class="quiz-option" data-key="b">PIs are bigger.</button>
+              <button class="quiz-option" data-key="c">EMIs hold customer balances over time; PIs process pass-through funds without holding balances.</button>
+              <button class="quiz-option" data-key="d">Only EMIs can offer Faster Payments.</button>
+            </div>
+            <div class="quiz-feedback">Holding a balance is the e-money trigger. PIs that drift into holding balances are at risk of unauthorised e-money issuance.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q4 · Capital</div>
+            <div class="quiz-q-text">An EMI's average outstanding e-money is €500m. Method A own funds is:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">€10m (2%).</button>
+              <button class="quiz-option" data-key="b">€350k.</button>
+              <button class="quiz-option" data-key="c">€25m (5%).</button>
+              <button class="quiz-option" data-key="d">€85k.</button>
+            </div>
+            <div class="quiz-feedback">2% of €500m = €10m. This is well above the €350k initial-capital floor so €10m is the binding figure.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q5 · Fit and proper</div>
+            <div class="quiz-q-text">The Käärmann case established that:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">CEOs can be removed by the FCA.</button>
+              <button class="quiz-option" data-key="b">Deliberate failure to meet personal tax obligations, plus non-disclosure to the firm and FCA, breaches fit-and-proper standards.</button>
+              <button class="quiz-option" data-key="c">Wise is no longer FCA-authorised.</button>
+              <button class="quiz-option" data-key="d">Personal conduct outside work cannot affect F&amp;P.</button>
+            </div>
+            <div class="quiz-feedback">The precedent: deliberate personal tax breaches, not disclosed, fall short of the integrity standards expected of senior FS leaders.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q6 · Safeguarding</div>
+            <div class="quiz-q-text">PS25/12 requires:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Daily reconciliation, monthly safeguarding return, annual audit (≥£100k), 48-hour resolution pack.</button>
+              <button class="quiz-option" data-key="b">Weekly reconciliation only.</button>
+              <button class="quiz-option" data-key="c">Quarterly audit.</button>
+              <button class="quiz-option" data-key="d">FSCS cover for EMIs.</button>
+            </div>
+            <div class="quiz-feedback">All four are new under PS25/12, live since 7 May 2026.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q7 · Ipagoo</div>
+            <div class="quiz-q-text">The Ipagoo failure is regarded as the key driver of PS25/12 because:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">The firm laundered money.</button>
+              <button class="quiz-option" data-key="b">It collapsed due to fraud.</button>
+              <button class="quiz-option" data-key="c">Customer money shortfall was around 65% — safeguarding had been operated inadequately.</button>
+              <button class="quiz-option" data-key="d">The FCA chose to make an example.</button>
+            </div>
+            <div class="quiz-feedback">65% shortfall is the figure widely cited. PS25/12 closes the loopholes Ipagoo exposed.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q8 · AML</div>
+            <div class="quiz-q-text">EDD is mandatory when:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">The customer is a UK national.</button>
+              <button class="quiz-option" data-key="b">The customer is a PEP, in a high-risk third country, or in similar specified scenarios.</button>
+              <button class="quiz-option" data-key="c">The customer transfers more than £1,000.</button>
+              <button class="quiz-option" data-key="d">Always.</button>
+            </div>
+            <div class="quiz-feedback">PEPs, high-risk third countries, complex unusual transactions, etc. are the mandatory triggers. EDD includes SoF/SoW and senior approval.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q9 · SARs</div>
+            <div class="quiz-q-text">A SAR is filed with:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">The FCA.</button>
+              <button class="quiz-option" data-key="b">OFSI.</button>
+              <button class="quiz-option" data-key="c">The police.</button>
+              <button class="quiz-option" data-key="d">The National Crime Agency (NCA).</button>
+            </div>
+            <div class="quiz-feedback">NCA is the recipient. The MLRO files. Tipping off the customer is a criminal offence.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q10 · Sanctions</div>
+            <div class="quiz-q-text">A sanctions match requires:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">A SAR to the NCA.</button>
+              <button class="quiz-option" data-key="b">An immediate freezing obligation and reporting to OFSI.</button>
+              <button class="quiz-option" data-key="c">Continued processing while investigation continues.</button>
+              <button class="quiz-option" data-key="d">Customer notification.</button>
+            </div>
+            <div class="quiz-feedback">Freeze first, report to OFSI, do not process further without OFSI authorisation. Sanctions are strict-liability criminal offences.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q11 · Consumer Duty</div>
+            <div class="quiz-q-text">The four outcomes are:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Honesty, fairness, openness, integrity.</button>
+              <button class="quiz-option" data-key="b">Capital, conduct, complaints, controls.</button>
+              <button class="quiz-option" data-key="c">Products &amp; services, price &amp; value, consumer understanding, consumer support.</button>
+              <button class="quiz-option" data-key="d">Disclosure, transparency, accountability, redress.</button>
+            </div>
+            <div class="quiz-feedback">Those are the four outcomes. They sit under Principle 12 and three cross-cutting rules.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q12 · Vulnerability</div>
+            <div class="quiz-q-text">The FCA's four drivers of vulnerability are:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Health, life events, resilience, capability.</button>
+              <button class="quiz-option" data-key="b">Income, age, disability, language.</button>
+              <button class="quiz-option" data-key="c">Education, employment, residence, marital status.</button>
+              <button class="quiz-option" data-key="d">Race, gender, age, religion.</button>
+            </div>
+            <div class="quiz-feedback">Health, life events, resilience, capability — the standard FCA framework. Any UK adult can sit in one or more drivers at different points.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q13 · Complaints</div>
+            <div class="quiz-q-text">A final response to a complaint must be sent within:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">4 weeks.</button>
+              <button class="quiz-option" data-key="b">6 weeks.</button>
+              <button class="quiz-option" data-key="c">8 weeks.</button>
+              <button class="quiz-option" data-key="d">12 weeks.</button>
+            </div>
+            <div class="quiz-feedback">8 weeks. Customers can refer to FOS after that even without a final response.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q14 · FOS</div>
+            <div class="quiz-q-text">FOS decisions are:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Advisory only.</button>
+              <button class="quiz-option" data-key="b">Binding on the customer but not the firm.</button>
+              <button class="quiz-option" data-key="c">Subject to full appeal to a court.</button>
+              <button class="quiz-option" data-key="d">Binding on the firm if accepted by the customer; the firm has only limited judicial review.</button>
+            </div>
+            <div class="quiz-feedback">FOS is binding once the customer accepts. The firm's narrow JR is the only challenge route.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q15 · APP fraud</div>
+            <div class="quiz-q-text">The PSR reimbursement rules require:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">100% liability on the sending PSP.</button>
+              <button class="quiz-option" data-key="b">50% sending / 50% receiving PSP — within 5 business days of claim.</button>
+              <button class="quiz-option" data-key="c">100% liability on the receiving PSP.</button>
+              <button class="quiz-option" data-key="d">Liability decided by the FCA case-by-case.</button>
+            </div>
+            <div class="quiz-feedback">50/50 sharing is the policy lever that gives receiving PSPs strong incentive to detect mule accounts.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q16 · FSCS</div>
+            <div class="quiz-q-text">A customer of an EMI with £30,000 on balance is protected by:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">FSCS up to £85,000.</button>
+              <button class="quiz-option" data-key="b">FSCS up to £30,000.</button>
+              <button class="quiz-option" data-key="c">Safeguarding under EMRs/PS25/12 — recovery depends on whether safeguarding has been operated correctly.</button>
+              <button class="quiz-option" data-key="d">The Bank of England guarantee.</button>
+            </div>
+            <div class="quiz-feedback">No FSCS for EMIs. Safeguarding is the protection. This distinction has to be clearly communicated to customers (Duty Outcome 3).</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q17 · Op resilience</div>
+            <div class="quiz-q-text">The "mature state" for operational resilience must have been reached by:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">31 March 2022.</button>
+              <button class="quiz-option" data-key="b">7 October 2024.</button>
+              <button class="quiz-option" data-key="c">7 May 2026.</button>
+              <button class="quiz-option" data-key="d">31 March 2025.</button>
+            </div>
+            <div class="quiz-feedback">31 March 2025 was the end of the three-year transition. Firms must now remain within impact tolerances.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q18 · IBS</div>
+            <div class="quiz-q-text">An Important Business Service is one whose disruption would cause:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Intolerable harm to customers or risk to UK financial stability or market integrity.</button>
+              <button class="quiz-option" data-key="b">A drop in revenue greater than 5%.</button>
+              <button class="quiz-option" data-key="c">Press coverage.</button>
+              <button class="quiz-option" data-key="d">A complaint.</button>
+            </div>
+            <div class="quiz-feedback">The "intolerable harm" or "market integrity" formulation. The firm identifies its own IBSs.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q19 · Outsourcing</div>
+            <div class="quiz-q-text">An EMI outsources a critical service to a vendor that then has a major failure. Who is accountable to the FCA?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">The vendor.</button>
+              <button class="quiz-option" data-key="b">The EMI — outsourcing transfers execution but not accountability.</button>
+              <button class="quiz-option" data-key="c">Joint and several.</button>
+              <button class="quiz-option" data-key="d">The CTP regulator.</button>
+            </div>
+            <div class="quiz-feedback">Accountability stays with the EMI. The vendor may face contractual consequences but not direct FCA regulatory liability (unless designated a CTP).</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q20 · SCA</div>
+            <div class="quiz-q-text">Strong Customer Authentication requires at least two factors from:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">The same category.</button>
+              <button class="quiz-option" data-key="b">Two of three categories (knowledge, possession, inherence).</button>
+              <button class="quiz-option" data-key="c">All three categories.</button>
+              <button class="quiz-option" data-key="d">Biometric only.</button>
+            </div>
+            <div class="quiz-feedback">Two factors from two of three categories — standard PSD2/PSRs 2017 requirement.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q21 · Reporting</div>
+            <div class="quiz-q-text">Under PS25/12, the new safeguarding return is:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Quarterly.</button>
+              <button class="quiz-option" data-key="b">Half-yearly.</button>
+              <button class="quiz-option" data-key="c">Monthly.</button>
+              <button class="quiz-option" data-key="d">Annual.</button>
+            </div>
+            <div class="quiz-feedback">Monthly. Big uplift from previous regime.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q22 · SUP 15</div>
+            <div class="quiz-q-text">SUP 15 notifications are:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Event-driven — notify the FCA as material matters arise.</button>
+              <button class="quiz-option" data-key="b">Quarterly only.</button>
+              <button class="quiz-option" data-key="c">Annual only.</button>
+              <button class="quiz-option" data-key="d">Optional.</button>
+            </div>
+            <div class="quiz-feedback">Event-driven and mandatory. The channel for material things between scheduled returns.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q23 · VREQ</div>
+            <div class="quiz-q-text">A VREQ is:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">An enforcement fine.</button>
+              <button class="quiz-option" data-key="b">A type of capital instrument.</button>
+              <button class="quiz-option" data-key="c">A Voluntary Requirement — a restriction on a firm's permissions, agreed to avoid an Own-Initiative Requirement.</button>
+              <button class="quiz-option" data-key="d">A FOS award.</button>
+            </div>
+            <div class="quiz-feedback">VREQs appear on the FCA Register and are visible to counterparties. They are the FCA's preferred middle-of-the-spectrum tool in 2026.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q24 · Section 166</div>
+            <div class="quiz-q-text">A Section 166 skilled persons report is paid for by:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">The FCA.</button>
+              <button class="quiz-option" data-key="b">The firm under review.</button>
+              <button class="quiz-option" data-key="c">The skilled person.</button>
+              <button class="quiz-option" data-key="d">The Bank of England.</button>
+            </div>
+            <div class="quiz-feedback">The firm pays — typically £500k to several million pounds. The skilled person is independent and reports to the FCA.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q25 · BlueCrest</div>
+            <div class="quiz-q-text">The BlueCrest decision confirmed:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">FOS caps cannot be increased.</button>
+              <button class="quiz-option" data-key="b">EMIs are not banks.</button>
+              <button class="quiz-option" data-key="c">FCA fines have a 10% cap.</button>
+              <button class="quiz-option" data-key="d">FSMA section 55L is broad enough to allow the FCA to impose redress requirements without enforcement action.</button>
+            </div>
+            <div class="quiz-feedback">A significant expansion of the FCA's supervisory toolkit. Redress can now be required via supervision, not just enforcement.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q26 · Agents</div>
+            <div class="quiz-q-text">An agent providing payment services on behalf of an EMI must be:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Authorised in its own right.</button>
+              <button class="quiz-option" data-key="b">Notified informally.</button>
+              <button class="quiz-option" data-key="c">Registered with the FCA as an agent of the principal before providing services.</button>
+              <button class="quiz-option" data-key="d">Insured.</button>
+            </div>
+            <div class="quiz-feedback">Registration is mandatory before activity begins. The principal remains fully accountable for the agent's regulated activity.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q27 · Brexit</div>
+            <div class="quiz-q-text">A UK EMI wishing to serve customers in the Netherlands typically:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Establishes a separately-authorised EMI subsidiary in an EEA member state.</button>
+              <button class="quiz-option" data-key="b">Relies on the UK passport into the EEA.</button>
+              <button class="quiz-option" data-key="c">Uses the Temporary Permissions Regime.</button>
+              <button class="quiz-option" data-key="d">Applies for ECB authorisation.</button>
+            </div>
+            <div class="quiz-feedback">Dual-authorisation is the standard post-Brexit structure. UK FCA for UK customers; EEA national regulator (Ireland, Lithuania, Netherlands, Belgium common) for EEA customers.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q28 · Money flow synthesis</div>
+            <div class="quiz-q-text">A customer's £1,000 sits in an EMI account. What is its dual nature?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">It's both a deposit and a loan.</button>
+              <button class="quiz-option" data-key="b">It's a ledger entry (the customer's e-money balance) AND a ring-fenced amount of cash in the safeguarding account at a credit institution.</button>
+              <button class="quiz-option" data-key="c">It's only a notional value.</button>
+              <button class="quiz-option" data-key="d">It's lent out to other customers.</button>
+            </div>
+            <div class="quiz-feedback">This is the core mental model — see Week 4 diagram. Two records of the same value; the EMI must keep them reconciled daily.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q29 · Connections</div>
+            <div class="quiz-q-text">The PSR's APP fraud reimbursement rules sharpened the financial-crime function because:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">The FCA fined firms.</button>
+              <button class="quiz-option" data-key="b">CDD became easier.</button>
+              <button class="quiz-option" data-key="c">Mule accounts became easier to detect technologically.</button>
+              <button class="quiz-option" data-key="d">Receiving PSPs became 50% liable for laundered funds passing through them — making weak CDD a direct financial cost, not just a compliance issue.</button>
+            </div>
+            <div class="quiz-feedback">The 50/50 split converged the AML and APP fraud functions because the financial consequence of poor onboarding is now immediate.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q30 · Worldview</div>
+            <div class="quiz-q-text">In one sentence, what does an EMI compliance practitioner ultimately exist to do?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Read regulations.</button>
+              <button class="quiz-option" data-key="b">Ensure customer money and trust are protected, the firm meets its legal duties, and the system that depends on both stays trustworthy.</button>
+              <button class="quiz-option" data-key="c">Pass FCA audits.</button>
+              <button class="quiz-option" data-key="d">Fill in regulatory returns.</button>
+            </div>
+            <div class="quiz-feedback">Everything else is in service of this. Customer money, customer trust, system integrity. The rest is detail.</div>
+          </div>
+
+        </div>
+
+        <button id="module-complete-btn" class="complete-btn" data-module="12">Mark module complete</button>
+      </div>
+    </section>
+
+    <nav class="module-nav">
+      <a href="week-11.html"><span class="nav-label">← Previous</span><span class="nav-title">Week 11 · Agents · cross-border</span></a>
+      <a href="../index.html" class="nav-next"><span class="nav-label">Done →</span><span class="nav-title">Back to roadmap</span></a>
+    </nav>
+
+  </div>
+</main>
+
+<script src="../js/progress.js"></script>
+</body>
+</html>

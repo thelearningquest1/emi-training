@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 01 · What is e-money? — EMI Compliance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="../index.html" class="brand">
+      <span class="brand-mark">EMI</span>
+      <span class="brand-text">Compliance Practitioner</span>
+    </a>
+    <div class="topnav-right">
+      <span id="progress-pill" class="progress-pill">0 / 13 modules</span>
+      <button id="reset-btn" class="reset-btn" title="Reset all progress">reset</button>
+    </div>
+  </div>
+</nav>
+
+<main class="module-page">
+  <div class="module-page-inner">
+
+    <div class="module-breadcrumb">
+      <a href="../index.html">Roadmap</a>
+      <span>›</span>
+      <span>Week 01</span>
+    </div>
+
+    <header class="module-header">
+      <div class="module-eyebrow">Phase 1 · Foundations · Week 1</div>
+      <h1 class="module-title">What is <em>e-money?</em></h1>
+      <p class="module-summary">The legal definition that everything else hangs from. The EMRs 2011 framework. The five UK bodies that supervise an EMI. Your first FCA Register lookup.</p>
+      <div class="module-meta">
+        <div class="module-meta-item"><strong>Time</strong>6–8 hours</div>
+        <div class="module-meta-item"><strong>Level</strong>Beginner</div>
+        <div class="module-meta-item"><strong>Builds on</strong>Module 00</div>
+      </div>
+    </header>
+
+    <div id="audio-player" class="audio-player">
+      <span class="audio-icon">♪</span>
+      <span class="audio-label">Listen</span>
+      <button id="audio-play" class="audio-btn">Play</button>
+      <button id="audio-stop" class="audio-btn audio-btn-secondary">Stop</button>
+      <span id="audio-status" class="audio-status">Ready</span>
+    </div>
+
+    <!-- STEP 1 — VISUAL -->
+    <section class="step">
+      <div class="step-header">
+        <span class="step-marker">1</span>
+        <h2 class="step-title">See it first.</h2>
+      </div>
+      <div class="step-content">
+        <p class="lede">Electronic money has a specific legal meaning in the UK — narrower than you'd guess. Most "digital money" isn't e-money. To be an EMI under the law, your product has to meet four specific tests.</p>
+
+        <div class="diagram-wrap">
+          <svg width="100%" viewBox="0 0 720 480" role="img" xmlns="http://www.w3.org/2000/svg">
+            <title>The four legal tests for electronic money</title>
+            <desc>Four tests stacked vertically: electronically stored, monetary value, claim on issuer, accepted by third parties.</desc>
+            <!-- Top label -->
+            <text x="360" y="36" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#8f4f0e" letter-spacing="0.1em">EMRs 2011, REGULATION 2 — DEFINITION OF E-MONEY</text>
+
+            <!-- Box 1 -->
+            <rect x="60" y="70" width="600" height="80" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="92" y="100" font-family="Fraunces, serif" font-size="20" font-style="italic" fill="#c8741c">01</text>
+            <text x="130" y="100" font-family="Fraunces, serif" font-size="18" fill="#1a1f2e">Electronically (or magnetically) stored monetary value</text>
+            <text x="130" y="125" font-family="Inter, sans-serif" font-size="13" fill="#5e6478">A balance on a server, in an app, on a chip. Not banknotes. Not gold. A digital record.</text>
+
+            <!-- Box 2 -->
+            <rect x="60" y="170" width="600" height="80" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="92" y="200" font-family="Fraunces, serif" font-size="20" font-style="italic" fill="#c8741c">02</text>
+            <text x="130" y="200" font-family="Fraunces, serif" font-size="18" fill="#1a1f2e">Representing a claim on the issuer</text>
+            <text x="130" y="225" font-family="Inter, sans-serif" font-size="13" fill="#5e6478">The holder can demand it back. The issuer owes them something — at par, on request.</text>
+
+            <!-- Box 3 -->
+            <rect x="60" y="270" width="600" height="80" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="92" y="300" font-family="Fraunces, serif" font-size="20" font-style="italic" fill="#c8741c">03</text>
+            <text x="130" y="300" font-family="Fraunces, serif" font-size="18" fill="#1a1f2e">Issued on receipt of funds, for making payment transactions</text>
+            <text x="130" y="325" font-family="Inter, sans-serif" font-size="13" fill="#5e6478">The customer hands over real money. The issuer creates a digital balance equal in value.</text>
+
+            <!-- Box 4 -->
+            <rect x="60" y="370" width="600" height="80" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="92" y="400" font-family="Fraunces, serif" font-size="20" font-style="italic" fill="#c8741c">04</text>
+            <text x="130" y="400" font-family="Fraunces, serif" font-size="18" fill="#1a1f2e">Accepted by a person other than the issuer</text>
+            <text x="130" y="425" font-family="Inter, sans-serif" font-size="13" fill="#5e6478">The customer must be able to spend it with a third party — not just inside a closed loop with the issuer.</text>
+          </svg>
+          <div class="diagram-caption">Diagram 1 — All four tests must be met for something to be e-money</div>
+        </div>
+
+        <h3>The fourth test is the one that catches people out</h3>
+        <p>"Accepted by a person other than the issuer" is the make-or-break. Examples to anchor it:</p>
+        <ul>
+          <li><strong>Starbucks gift card</strong> → <em>not</em> e-money. It's a closed-loop instrument; you can only spend it at Starbucks. The issuer and the acceptor are the same.</li>
+          <li><strong>A prepaid Visa card from a UK EMI</strong> → <em>is</em> e-money. The customer's balance is spent at any Visa-accepting merchant — third parties.</li>
+          <li><strong>Your Revolut balance</strong> → <em>is</em> e-money. You can pay merchants, transfer to non-Revolut users, withdraw to a bank account.</li>
+          <li><strong>Air miles, loyalty points</strong> → generally <em>not</em> e-money. They're not "monetary value," they're rewards.</li>
+          <li><strong>Stablecoins</strong> → currently a contested grey zone in the UK, with a separate regime under development. The FCA published draft rules in 2025.</li>
+        </ul>
+
+        <div class="callout">
+          <div class="callout-title">Why this matters</div>
+          <p>If your firm is issuing e-money under this definition, you must be FCA-authorised as an EMI (or operate as the agent or distributor of one, or qualify for a narrow exclusion). Issuing e-money without authorisation is a criminal offence under EMRs 2011 reg 63. The definition is therefore the first place you go when assessing whether a product crosses into regulated territory.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2 — READ -->
+    <section class="step">
+      <div class="step-header">
+        <span class="step-marker">2</span>
+        <h2 class="step-title">The UK framework, in plain English.</h2>
+      </div>
+      <div class="step-content">
+        <p>Two pieces of UK law do almost all the work. Get comfortable with these two names; they'll come up every week.</p>
+
+        <h3>The Electronic Money Regulations 2011 (EMRs 2011)</h3>
+        <p>This is the primary source. It implemented the EU's Second E-Money Directive into UK law, and survived Brexit largely intact. It does five things:</p>
+        <ol>
+          <li>Defines what e-money is (Reg 2 — you just saw it above).</li>
+          <li>Says who can issue it (authorised EMIs, small EMIs, banks, and a few others — Regs 3–4).</li>
+          <li>Sets the requirements for becoming and remaining an EMI (capital, governance, fit-and-proper, safeguarding, reporting).</li>
+          <li>Sets the rights of e-money holders — most importantly the right to redeem at par value at any time (Reg 39).</li>
+          <li>Gives the FCA its supervisory and enforcement powers.</li>
+        </ol>
+
+        <h3>The Payment Services Regulations 2017 (PSRs 2017)</h3>
+        <p>EMIs almost always provide payment services as well as issuing e-money (you can't really have one without the other). The PSRs 2017 regulate the payment services side of an EMI's activity:</p>
+        <ul>
+          <li>Defines what counts as a "payment service" (Schedule 1 — eight categories, including remittance, card issuing, payment initiation, account information services).</li>
+          <li>Sets conduct rules for how payment services are provided (information disclosures, timing, refund rights for unauthorised transactions).</li>
+          <li>Imposes the Strong Customer Authentication (SCA) requirement — that famous "two-factor" check when you authorise a payment.</li>
+          <li>Sets the incident reporting regime (Reg 99) — major operational and security incidents must be reported to the FCA without undue delay.</li>
+        </ul>
+
+        <p>Most things an EMI does are governed by <em>both</em> regimes simultaneously. A Revolut payment, for instance, involves e-money redemption (EMRs) <em>and</em> a payment service (PSRs). Compliance teams need to keep both books open.</p>
+
+        <h3>The FCA Approach Document</h3>
+        <p>The FCA publishes a long, detailed document — <em>Payment Services and Electronic Money — Our Approach</em> — which tells firms how the FCA actually interprets the regulations. The current version is the May 2026 draft, which reflects the new CASS 15 safeguarding regime (the big topic in Week 4). Compliance practitioners refer to "the Approach Doc" the way lawyers refer to leading cases. <a href="https://www.fca.org.uk/publication/finalised-guidance/fca-approach-payment-services-electronic-money-2017-may-2026-draft.pdf" target="_blank" rel="noopener noreferrer">Read it on the FCA site</a> — bookmark this, you'll come back.</p>
+
+        <h3>Around those two: the supporting cast</h3>
+        <p>Beyond the EMRs and PSRs, EMIs also have to comply with:</p>
+        <ul>
+          <li><strong>Money Laundering Regulations 2017 (MLRs)</strong> — financial crime controls. Big one. Week 5.</li>
+          <li><strong>The FCA Handbook</strong>, specifically:
+            <ul>
+              <li><strong>CASS 15</strong> — the new safeguarding rules (live from 7 May 2026). Week 4.</li>
+              <li><strong>PRIN 12 — the Consumer Duty</strong>. Week 6.</li>
+              <li><strong>SUP 15, 16</strong> — supervision and reporting requirements.</li>
+              <li><strong>BCOBS 2</strong> — selected banking conduct rules that apply to EMIs.</li>
+            </ul>
+          </li>
+          <li><strong>Consumer Rights Act 2015</strong> — applies to the EMI's customer-facing terms.</li>
+          <li><strong>UK GDPR &amp; Data Protection Act 2018</strong> — because EMIs are massive processors of personal and financial data.</li>
+          <li><strong>Sanctions and Anti-Money Laundering Act 2018</strong> + OFSI's sanctions regime.</li>
+          <li><strong>PSR's APP fraud reimbursement rules</strong> (since 7 October 2024). Week 7.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STEP 3 — REGULATORS -->
+    <section class="step">
+      <div class="step-header">
+        <span class="step-marker">3</span>
+        <h2 class="step-title">Five bodies, one EMI.</h2>
+      </div>
+      <div class="step-content">
+        <p>It is genuinely confusing how many UK bodies have a stake in supervising an EMI. Let me lay them out so you can keep them straight.</p>
+
+        <div class="diagram-wrap">
+          <svg width="100%" viewBox="0 0 720 460" role="img" xmlns="http://www.w3.org/2000/svg">
+            <title>The five UK bodies supervising an EMI</title>
+            <desc>Five regulator boxes around a central EMI box, each labelled with what they enforce.</desc>
+            <!-- Centre: EMI -->
+            <rect x="280" y="190" width="160" height="80" rx="8" fill="#1a1f2e" stroke="#1a1f2e" stroke-width="0.5"/>
+            <text x="360" y="220" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="20" fill="#f5efe6">A UK EMI</text>
+            <text x="360" y="244" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#d9cfbb">e.g. Intuit Ltd</text>
+            <text x="360" y="262" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#b8ab90">(hypothetically)</text>
+
+            <!-- FCA - top -->
+            <rect x="280" y="50" width="160" height="80" rx="6" fill="#fbf7f0" stroke="#c8741c" stroke-width="1"/>
+            <text x="360" y="80" text-anchor="middle" font-family="Fraunces, serif" font-size="18" fill="#1a1f2e">FCA</text>
+            <text x="360" y="100" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Authorises &amp; supervises</text>
+            <text x="360" y="116" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">EMRs, PSRs, Handbook</text>
+
+            <!-- PSR - top right -->
+            <rect x="490" y="100" width="160" height="80" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="570" y="130" text-anchor="middle" font-family="Fraunces, serif" font-size="18" fill="#1a1f2e">PSR</text>
+            <text x="570" y="150" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Payment systems</text>
+            <text x="570" y="166" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">APP fraud rules</text>
+
+            <!-- BoE - top left -->
+            <rect x="70" y="100" width="160" height="80" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="150" y="130" text-anchor="middle" font-family="Fraunces, serif" font-size="18" fill="#1a1f2e">Bank of England</text>
+            <text x="150" y="150" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">RTGS, CHAPS</text>
+            <text x="150" y="166" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Financial stability</text>
+
+            <!-- HMRC - bottom left -->
+            <rect x="70" y="290" width="160" height="80" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="150" y="320" text-anchor="middle" font-family="Fraunces, serif" font-size="18" fill="#1a1f2e">HMRC</text>
+            <text x="150" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Money laundering</text>
+            <text x="150" y="356" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">supervisor for some PSPs</text>
+
+            <!-- ICO - bottom right -->
+            <rect x="490" y="290" width="160" height="80" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="570" y="320" text-anchor="middle" font-family="Fraunces, serif" font-size="18" fill="#1a1f2e">ICO</text>
+            <text x="570" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Data protection</text>
+            <text x="570" y="356" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">UK GDPR breaches</text>
+
+            <!-- OFSI - bottom centre -->
+            <rect x="280" y="340" width="160" height="80" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="360" y="370" text-anchor="middle" font-family="Fraunces, serif" font-size="18" fill="#1a1f2e">OFSI</text>
+            <text x="360" y="390" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Financial sanctions</text>
+            <text x="360" y="406" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">in HM Treasury</text>
+
+            <!-- Connectors -->
+            <line x1="360" y1="130" x2="360" y2="190" stroke="#c8741c" stroke-width="1.5"/>
+            <line x1="490" y1="160" x2="440" y2="210" stroke="#5e6478" stroke-width="0.8"/>
+            <line x1="230" y1="160" x2="280" y2="210" stroke="#5e6478" stroke-width="0.8"/>
+            <line x1="230" y1="320" x2="280" y2="260" stroke="#5e6478" stroke-width="0.8"/>
+            <line x1="490" y1="320" x2="440" y2="260" stroke="#5e6478" stroke-width="0.8"/>
+            <line x1="360" y1="340" x2="360" y2="270" stroke="#5e6478" stroke-width="0.8"/>
+          </svg>
+          <div class="diagram-caption">Diagram 2 — Your supervisor map. FCA is primary; the others apply in specific domains.</div>
+        </div>
+
+        <h3>The hierarchy of attention</h3>
+        <p>You won't deal with all five equally. As a compliance practitioner at an EMI:</p>
+        <ul>
+          <li><strong>The FCA is your primary regulator.</strong> They authorise you, supervise you, and enforce against you. 80% of your compliance time will go on FCA-driven matters. The FCA also supervises EMIs for AML/CTF — most EMIs are FCA-supervised under the MLRs, not HMRC.</li>
+          <li><strong>The PSR matters for payment-systems-specific rules</strong> — most notably the APP fraud reimbursement requirement that came in October 2024. The PSR is currently being consolidated into the FCA following a 2025 government decision, but for now it remains its own entity.</li>
+          <li><strong>The Bank of England</strong> matters operationally — they run RTGS/CHAPS, and if you become a direct participant, you'll deal with the BoE for that. They also matter for financial stability questions if you grow large enough.</li>
+          <li><strong>OFSI</strong> sits in HM Treasury and runs the UK sanctions regime. Sanctions screening hits will trigger OFSI obligations.</li>
+          <li><strong>The ICO</strong> matters whenever there is personal data — which for an EMI is constantly.</li>
+        </ul>
+
+        <h3>Two more bodies it's worth knowing exist</h3>
+        <ul>
+          <li><strong>The Financial Ombudsman Service (FOS)</strong> — not a regulator, but the body that adjudicates customer complaints if your firm can't resolve them. Bind on you. You'll meet FOS in Week 7.</li>
+          <li><strong>The FSCS (Financial Services Compensation Scheme)</strong> — and crucially, EMIs are <em>not</em> covered by FSCS in the same way banks are. Customer money in an EMI is protected by safeguarding, not by FSCS deposit guarantee. This is a huge difference you must understand from day one.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STEP 4 — APPLY: FCA Register lookup -->
+    <section class="step">
+      <div class="step-header">
+        <span class="step-marker">4</span>
+        <h2 class="step-title">Apply: your first FCA Register lookup.</h2>
+      </div>
+      <div class="step-content">
+        <p>This is the single most important practical skill in your first month. The FCA Register is the public record of every authorised firm and individual. You will use it constantly — to check counterparties, to verify what permissions your own firm has, to confirm whether someone claiming to be from a regulated firm actually is.</p>
+
+        <h3>The exercise</h3>
+        <ol>
+          <li>Go to <a href="https://register.fca.org.uk" target="_blank" rel="noopener noreferrer">register.fca.org.uk</a>.</li>
+          <li>Search for <strong>"Intuit"</strong>. Note down what you find — which Intuit entities appear, what permissions they hold, and what regulated activities they are entitled to perform. Take a screenshot.</li>
+          <li>Search for <strong>"Wise Payments"</strong> (Wise is the best-known UK EMI). Note: their FRN (firm reference number), their status, their permissions, and any restrictions.</li>
+          <li>Now search for <strong>"Ipagoo"</strong>. What does the entry tell you? Why does it look the way it does?</li>
+          <li>Finally, look at how the Register lists agents and distributors for a large EMI of your choice. Notice how many there are.</li>
+        </ol>
+
+        <div class="callout callout-warning">
+          <div class="callout-title">Honesty note about Intuit Ltd</div>
+          <p>You'll likely find that Intuit Ltd's UK regulatory footprint is more limited than a full EMI — Intuit operates QuickBooks and various payment-adjacent services, and different Intuit entities hold different permissions. For the rest of this programme, we'll <em>treat</em> Intuit Ltd as a hypothetical EMI so you can practise applying the rules to a real-feeling organisation. Before applying any of this operationally in your job, always go back to the Register and confirm what permissions Intuit actually holds. Your first action item: do this lookup now.</p>
+        </div>
+
+        <h3>Why this exercise matters more than it looks</h3>
+        <p>Most compliance work boils down to a question: <em>is this firm/person allowed to do this thing?</em> The Register is where you answer that. A practitioner who can quickly read a Register entry — understanding the meaning of "Authorised", "Registered", "Cancelled", the permissions categories, the agent listings, the qualifying holders — is genuinely more useful than one who has memorised the regulations but can't quickly answer that question.</p>
+
+        <p>Bookmark the Register. Get familiar with it. We'll use it again.</p>
+      </div>
+    </section>
+
+    <!-- STEP 5 — TEST -->
+    <section class="step">
+      <div class="step-header">
+        <span class="step-marker">5</span>
+        <h2 class="step-title">Test yourself.</h2>
+      </div>
+      <div class="step-content">
+        <p>Don't peek. Get them wrong if you have to — getting it wrong then seeing the correct answer is, counterintuitively, one of the most effective ways to learn.</p>
+
+        <div class="quiz">
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q1</div>
+            <div class="quiz-q-text">Which of the following is <em>not</em> e-money under EMRs 2011?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">A balance on a Revolut account that can be spent at Visa-accepting merchants.</button>
+              <button class="quiz-option" data-key="b">A prepaid card from a UK EMI loaded with £200.</button>
+              <button class="quiz-option" data-key="c">A digital wallet balance that can be sent to other users on the same platform and to external bank accounts.</button>
+              <button class="quiz-option" data-key="d">A £50 Starbucks gift card.</button>
+            </div>
+            <div class="quiz-feedback">The fourth test is "accepted by a person other than the issuer." A Starbucks gift card fails this test — it's a closed-loop instrument spendable only with Starbucks. The other three options all involve third-party acceptance.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q2</div>
+            <div class="quiz-q-text">The primary UK regulation governing e-money issuance is:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">The Payment Services Regulations 2017.</button>
+              <button class="quiz-option" data-key="b">The Electronic Money Regulations 2011.</button>
+              <button class="quiz-option" data-key="c">The Financial Services and Markets Act 2000.</button>
+              <button class="quiz-option" data-key="d">The Money Laundering Regulations 2017.</button>
+            </div>
+            <div class="quiz-feedback">The EMRs 2011 implement the EU's Second E-Money Directive into UK law and contain the core definition, authorisation requirements, and ongoing obligations for EMIs. The PSRs 2017 regulate payment services (which EMIs also provide), but the e-money issuance itself sits under the EMRs.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q3</div>
+            <div class="quiz-q-text">Customer money held by a UK EMI is protected by:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Safeguarding under the EMRs and CASS 15 — there is no FSCS deposit cover.</button>
+              <button class="quiz-option" data-key="b">The FSCS up to £85,000 per customer.</button>
+              <button class="quiz-option" data-key="c">A guarantee from the Bank of England.</button>
+              <button class="quiz-option" data-key="d">The PSR's APP fraud reimbursement scheme.</button>
+            </div>
+            <div class="quiz-feedback">This is one of the most important distinctions to internalise. EMIs are not banks. Customer e-money is protected by safeguarding obligations — money in segregated accounts at credit institutions — not by FSCS. If an EMI fails, customers depend on the safeguarded float being intact. This is why the FCA cares so deeply about safeguarding (Week 4).</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q4</div>
+            <div class="quiz-q-text">A potential customer of yours claims to be authorised by the FCA as a payment institution. Where do you check?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">The Financial Times's directory of regulated firms.</button>
+              <button class="quiz-option" data-key="b">Companies House.</button>
+              <button class="quiz-option" data-key="c">The FCA Register at register.fca.org.uk.</button>
+              <button class="quiz-option" data-key="d">The Bank of England's supervisory list.</button>
+            </div>
+            <div class="quiz-feedback">The FCA Register is the canonical public source. Companies House tells you the company exists; the FCA Register tells you whether it's authorised and for what activities. Counterparty due diligence almost always starts here.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q5</div>
+            <div class="quiz-q-text">An EMI provides payment initiation services to a business customer. Which UK regulation governs that activity?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">EMRs 2011 only.</button>
+              <button class="quiz-option" data-key="b">The PSRs 2017 (payment services side) — and an authorised EMI cannot offer PIS unless its permissions include it.</button>
+              <button class="quiz-option" data-key="c">The Consumer Rights Act 2015 only.</button>
+              <button class="quiz-option" data-key="d">No specific regulation; it's an unregulated activity.</button>
+            </div>
+            <div class="quiz-feedback">Payment initiation services are a regulated payment service under PSRs 2017 (Schedule 1, paragraph 7). An EMI can provide them but must have the specific permission. Importantly, a Small EMI is <em>not</em> permitted to provide PIS at all — only authorised (full) EMIs can.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q6</div>
+            <div class="quiz-q-text">Who has primary responsibility for AML supervision of most UK EMIs?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">The FCA.</button>
+              <button class="quiz-option" data-key="b">HMRC.</button>
+              <button class="quiz-option" data-key="c">OFSI.</button>
+              <button class="quiz-option" data-key="d">The National Crime Agency.</button>
+            </div>
+            <div class="quiz-feedback">EMIs are FCA-supervised for AML/CTF purposes under the MLRs 2017. HMRC supervises certain other categories of payment-related firms (notably money service businesses that aren't FCA-authorised), but FCA-authorised EMIs sit under the FCA's AML supervisory remit. The NCA receives SARs but doesn't supervise; OFSI handles sanctions, not AML.</div>
+          </div>
+
+        </div>
+
+        <button id="module-complete-btn" class="complete-btn" data-module="1">Mark module complete</button>
+      </div>
+    </section>
+
+    <nav class="module-nav">
+      <a href="week-0.html">
+        <span class="nav-label">← Previous</span>
+        <span class="nav-title">Module 00 · Money flow</span>
+      </a>
+      <a href="week-2.html" class="nav-next">
+        <span class="nav-label">Next module →</span>
+        <span class="nav-title">Week 2 · EMI · PI · Bank</span>
+      </a>
+    </nav>
+
+  </div>
+</main>
+
+<script src="../js/progress.js"></script>
+</body>
+</html>

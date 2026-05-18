@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 02 · EMI · PI · Bank — EMI Compliance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="../index.html" class="brand">
+      <span class="brand-mark">EMI</span>
+      <span class="brand-text">Compliance Practitioner</span>
+    </a>
+    <div class="topnav-right">
+      <span id="progress-pill" class="progress-pill">0 / 13 modules</span>
+      <button id="reset-btn" class="reset-btn" title="Reset all progress">reset</button>
+    </div>
+  </div>
+</nav>
+
+<main class="module-page">
+  <div class="module-page-inner">
+
+    <div class="module-breadcrumb">
+      <a href="../index.html">Roadmap</a><span>›</span><span>Week 02</span>
+    </div>
+
+    <header class="module-header">
+      <div class="module-eyebrow">Phase 1 · Foundations · Week 2</div>
+      <h1 class="module-title">EMI · PI · <em>Bank.</em></h1>
+      <p class="module-summary">Three regulated firm types that all move money — but with very different powers, restrictions, and risks. Knowing the difference is what separates a compliance professional from a confused one.</p>
+      <div class="module-meta">
+        <div class="module-meta-item"><strong>Time</strong>6–8 hours</div>
+        <div class="module-meta-item"><strong>Builds on</strong>Week 1</div>
+      </div>
+    </header>
+
+    <div id="audio-player" class="audio-player">
+      <span class="audio-icon">♪</span>
+      <span class="audio-label">Listen</span>
+      <button id="audio-play" class="audio-btn">Play</button>
+      <button id="audio-stop" class="audio-btn audio-btn-secondary">Stop</button>
+      <span id="audio-status" class="audio-status">Ready</span>
+    </div>
+
+    <!-- STEP 1 -->
+    <section class="step">
+      <div class="step-header">
+        <span class="step-marker">1</span>
+        <h2 class="step-title">See it first.</h2>
+      </div>
+      <div class="step-content">
+        <p class="lede">Banks, EMIs and PIs all hold customer money and move it around. They look similar from the outside. They are extremely different in law. The two distinctions that matter most: <em>can they take deposits</em>, and <em>can they issue e-money</em>.</p>
+
+        <div class="diagram-wrap">
+          <svg width="100%" viewBox="0 0 720 460" role="img" xmlns="http://www.w3.org/2000/svg">
+            <title>The three regulated firm types compared</title>
+            <desc>Bank vs EMI vs PI vs Small EMI, with what each can and cannot do.</desc>
+            <!-- Bank -->
+            <rect x="40" y="60" width="160" height="380" rx="8" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="120" y="92" text-anchor="middle" font-family="Fraunces, serif" font-size="20" fill="#1a1f2e">Bank</text>
+            <text x="120" y="112" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">FSMA · PRA + FCA</text>
+            <line x1="60" y1="130" x2="180" y2="130" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="60" y="155" font-family="Inter, sans-serif" font-size="12" fill="#4a6741">✓ Take deposits</text>
+            <text x="60" y="178" font-family="Inter, sans-serif" font-size="12" fill="#4a6741">✓ Issue e-money</text>
+            <text x="60" y="201" font-family="Inter, sans-serif" font-size="12" fill="#4a6741">✓ Lend</text>
+            <text x="60" y="224" font-family="Inter, sans-serif" font-size="12" fill="#4a6741">✓ Payment services</text>
+            <text x="60" y="247" font-family="Inter, sans-serif" font-size="12" fill="#4a6741">✓ Pay interest</text>
+            <text x="60" y="270" font-family="Inter, sans-serif" font-size="12" fill="#4a6741">✓ FSCS cover £85k</text>
+            <text x="60" y="293" font-family="Inter, sans-serif" font-size="12" fill="#4a6741">✓ RTGS access</text>
+            <line x1="60" y1="310" x2="180" y2="310" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="60" y="335" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Capital: highest</text>
+            <text x="60" y="355" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">CRD IV framework</text>
+            <text x="60" y="375" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">SMCR full regime</text>
+            <text x="60" y="395" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Heaviest regulation</text>
+            <text x="60" y="415" font-family="JetBrains Mono, monospace" font-size="10" fill="#8f4f0e">e.g. Barclays, Monzo</text>
+
+            <!-- AEMI -->
+            <rect x="220" y="60" width="160" height="380" rx="8" fill="#ebe3d4" stroke="#c8741c" stroke-width="0.8"/>
+            <text x="300" y="92" text-anchor="middle" font-family="Fraunces, serif" font-size="20" fill="#1a1f2e">AEMI</text>
+            <text x="300" y="112" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">EMRs 2011 · FCA</text>
+            <line x1="240" y1="130" x2="360" y2="130" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="240" y="155" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">✗ Take deposits</text>
+            <text x="240" y="178" font-family="Inter, sans-serif" font-size="12" fill="#4a6741">✓ Issue e-money</text>
+            <text x="240" y="201" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">✗ Lend (mostly)</text>
+            <text x="240" y="224" font-family="Inter, sans-serif" font-size="12" fill="#4a6741">✓ Payment services</text>
+            <text x="240" y="247" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">✗ Pay interest</text>
+            <text x="240" y="270" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">✗ No FSCS</text>
+            <text x="240" y="293" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">~ RTGS indirect</text>
+            <line x1="240" y1="310" x2="360" y2="310" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="240" y="335" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Capital: €350k +</text>
+            <text x="240" y="355" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Method A/B/C/D</text>
+            <text x="240" y="375" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">No SMCR (yet)</text>
+            <text x="240" y="395" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Safeguarding key</text>
+            <text x="240" y="415" font-family="JetBrains Mono, monospace" font-size="10" fill="#8f4f0e">e.g. Wise, Revolut*</text>
+
+            <!-- SEMI -->
+            <rect x="400" y="60" width="140" height="380" rx="8" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="470" y="92" text-anchor="middle" font-family="Fraunces, serif" font-size="20" fill="#1a1f2e">Small EMI</text>
+            <text x="470" y="112" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">EMRs 2011 · FCA</text>
+            <line x1="415" y1="130" x2="525" y2="130" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="415" y="155" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">✗ Take deposits</text>
+            <text x="415" y="178" font-family="Inter, sans-serif" font-size="12" fill="#4a6741">✓ Issue e-money</text>
+            <text x="415" y="201" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">Limited scale</text>
+            <text x="415" y="224" font-family="Inter, sans-serif" font-size="12" fill="#4a6741">✓ Payment services</text>
+            <text x="415" y="247" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">✗ No PIS / AIS</text>
+            <text x="415" y="270" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">✗ No FSCS</text>
+            <text x="415" y="293" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">✗ No EEA passport</text>
+            <line x1="415" y1="310" x2="525" y2="310" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="415" y="335" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Reg, not authorised</text>
+            <text x="415" y="355" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">€5m float limit</text>
+            <text x="415" y="375" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">€3m monthly txns</text>
+            <text x="415" y="395" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">UK only</text>
+            <text x="415" y="415" font-family="JetBrains Mono, monospace" font-size="10" fill="#8f4f0e">small fintechs</text>
+
+            <!-- PI -->
+            <rect x="560" y="60" width="140" height="380" rx="8" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="630" y="92" text-anchor="middle" font-family="Fraunces, serif" font-size="20" fill="#1a1f2e">PI</text>
+            <text x="630" y="112" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">PSRs 2017 · FCA</text>
+            <line x1="575" y1="130" x2="685" y2="130" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="575" y="155" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">✗ Take deposits</text>
+            <text x="575" y="178" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">✗ Issue e-money</text>
+            <text x="575" y="201" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">✗ Lend</text>
+            <text x="575" y="224" font-family="Inter, sans-serif" font-size="12" fill="#4a6741">✓ Payment services</text>
+            <text x="575" y="247" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">✗ Pay interest</text>
+            <text x="575" y="270" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">✗ No FSCS</text>
+            <text x="575" y="293" font-family="Inter, sans-serif" font-size="12" fill="#a83a1e">~ RTGS indirect</text>
+            <line x1="575" y1="310" x2="685" y2="310" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="575" y="335" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">€20k–€125k cap</text>
+            <text x="575" y="355" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Pass-through funds</text>
+            <text x="575" y="375" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Cannot hold value</text>
+            <text x="575" y="395" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Lighter regime</text>
+            <text x="575" y="415" font-family="JetBrains Mono, monospace" font-size="10" fill="#8f4f0e">e.g. acquirers</text>
+          </svg>
+          <div class="diagram-caption">Diagram 1 — The four firm types you need to keep straight</div>
+        </div>
+
+        <div class="callout">
+          <div class="callout-title">The two questions that classify everything</div>
+          <p><strong>1) Does the firm hold customer funds over time, in a balance the customer can later spend?</strong> If yes, you're in EMI territory. <strong>2) Does the firm take repayable deposits where it can also lend the money out?</strong> If yes, you're in bank territory. A PI processes payments <em>without</em> holding customer funds for any meaningful period — funds pass through, never sit.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="step">
+      <div class="step-header">
+        <span class="step-marker">2</span>
+        <h2 class="step-title">What an EMI can and cannot do.</h2>
+      </div>
+      <div class="step-content">
+        <p>The EMRs 2011 grant an Authorised EMI (AEMI) a specific set of permissions. Knowing the perimeter — the boundary between what's allowed and what isn't — is foundational compliance work.</p>
+
+        <h3>What an AEMI can do</h3>
+        <ul>
+          <li><strong>Issue electronic money</strong> — the headline permission. Receive customer funds, credit a balance, allow them to spend or transfer it.</li>
+          <li><strong>Provide payment services</strong> under PSRs 2017 — including cards, transfers, direct debits, payment initiation services (PIS), account information services (AIS), and money remittance.</li>
+          <li><strong>Distribute and redeem e-money through agents and distributors</strong> — both must be registered with the FCA.</li>
+          <li><strong>Grant credit related to a payment transaction</strong>, but only if very narrowly scoped: the credit must be ancillary to a payment service, repaid within 12 months, and not granted from safeguarded funds (EMRs reg 32). Think a deferred-payment feature, not a credit card business.</li>
+          <li><strong>Provide ancillary operational services</strong> — currency exchange, custody of payment instruments, data processing for payment services.</li>
+        </ul>
+
+        <h3>What an AEMI cannot do</h3>
+        <ul>
+          <li><strong>Take deposits.</strong> This is the bright line. Customer funds held in exchange for e-money are <em>not</em> deposits — they are e-money float that must be safeguarded. Calling them deposits, paying interest on them as if they were savings, or commingling them with the firm's funds, are all serious breaches.</li>
+          <li><strong>Pay interest on e-money balances.</strong> EMRs reg 45 expressly prohibits this. (Some EMIs offer "cashback" or "rewards" — these are not interest if structured carefully, but the FCA has pushed back on schemes that look like interest by another name.)</li>
+          <li><strong>Lend, except in the narrow circumstance above.</strong> An EMI is not a credit firm.</li>
+          <li><strong>Carry on other regulated activities</strong> (investments, insurance, mortgages) without separate FCA permission.</li>
+        </ul>
+
+        <h3>AEMI versus Small EMI: the ladder</h3>
+        <p>The Small EMI regime exists for genuinely small firms that don't want the full authorisation burden. The trade-off: lighter touch, harder ceiling.</p>
+
+        <table class="data-table">
+          <thead><tr><th></th><th>Authorised EMI</th><th>Small EMI</th></tr></thead>
+          <tbody>
+            <tr><td>FCA status</td><td>Authorised</td><td>Registered</td></tr>
+            <tr><td>Initial capital</td><td>€350,000</td><td>None required</td></tr>
+            <tr><td>Max outstanding e-money</td><td>Unlimited</td><td>€5m average</td></tr>
+            <tr><td>Max monthly payment txns (unrelated to e-money)</td><td>Unlimited</td><td>€3m</td></tr>
+            <tr><td>Provide PIS / AIS</td><td>Yes (with permission)</td><td>No</td></tr>
+            <tr><td>Operate outside UK</td><td>Yes (with limits post-Brexit)</td><td>No — UK only</td></tr>
+            <tr><td>Safeguarding from day one</td><td>Yes</td><td>Optional until €5m hit</td></tr>
+          </tbody>
+        </table>
+
+        <p>The Small EMI regime is genuinely useful for a startup proving its model, but most fintechs that succeed quickly outgrow the €5m ceiling and need to upgrade to AEMI status — an expensive and time-consuming application. Some skip Small EMI entirely and apply for full authorisation from the start.</p>
+
+        <h3>PI: the simpler cousin</h3>
+        <p>A Payment Institution (PI) under PSRs 2017 is permitted to provide payment services but <em>not</em> to issue e-money. The crucial operational distinction: a PI handles money as a <strong>pass-through</strong>. Customer funds enter the PI, get sent on to the destination, and that's it. The PI does not hold a customer balance over time. Common examples: card acquirers, money remittance houses for one-off transfers, payroll processors.</p>
+
+        <p>If you ever find yourself thinking "is this firm an EMI or a PI?", the test is simple: does the customer have a <em>balance</em> with the firm that persists, that they can later instruct the firm to send somewhere or spend? If yes → e-money → EMI. If the money just passes through without sitting → PI.</p>
+
+        <div class="callout">
+          <div class="callout-title">Why the perimeter matters at Intuit Ltd</div>
+          <p>If Intuit Ltd (hypothetically operating as an EMI) launched a feature where contractors can hold a GBP balance in a QuickBooks "wallet" and later transfer it out — that's e-money. If instead the feature took funds from one party and pushed them straight to another bank account without holding them — that's a payment service that an EMI is also permitted to do, but a Small EMI cannot do as PIS. The product team will make these calls every quarter; compliance has to be ready to classify them.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 3 -->
+    <section class="step">
+      <div class="step-header">
+        <span class="step-marker">3</span>
+        <h2 class="step-title">Case · Monzo's path from EMI to bank.</h2>
+      </div>
+      <div class="step-content">
+        <p>The clearest worked example of these distinctions is Monzo's history. Monzo launched in 2015 as a prepaid card. It operated as an EMI agent (initially under Wirecard's licence, then later in its own right). Customers loaded money onto a card; Monzo issued e-money against it.</p>
+
+        <p>But Monzo wanted to do <em>more</em>: pay interest on balances, offer overdrafts, eventually offer mortgages and loans. As an EMI, it could do <em>none</em> of those things. So in 2017 Monzo applied for and obtained a full UK banking licence (technically a Part 4A FSMA authorisation as a credit institution). Customers' funds migrated from being "e-money" (safeguarded) to being "deposits" (covered by FSCS up to £85,000).</p>
+
+        <p>The same customer, the same app, the same daily experience — but a fundamentally different legal relationship with their money. After becoming a bank, Monzo could pay interest, lend, and have direct RTGS access. The trade-off: full PRA prudential supervision, full SMCR, higher capital requirements, more onerous reporting.</p>
+
+        <div class="callout">
+          <div class="callout-title">The pattern</div>
+          <p>Many UK fintechs follow this trajectory: launch as EMI → grow to material size → apply for banking licence to unlock lending and interest. Wise has chosen <em>not</em> to do this and remains the largest UK EMI. Revolut spent five years trying to obtain a UK banking licence (granted with restrictions in 2024). The choice between staying an EMI or becoming a bank is one of the biggest strategic decisions in fintech.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 4 -->
+    <section class="step">
+      <div class="step-header">
+        <span class="step-marker">4</span>
+        <h2 class="step-title">Apply · classify these activities.</h2>
+      </div>
+      <div class="step-content">
+        <p>Intuit Ltd (as a hypothetical EMI) is reviewing product ideas. For each, decide: is it permitted? If yes, under which framework — e-money issuance, payment service, or something requiring a separate permission?</p>
+
+        <ol>
+          <li><strong>QuickBooks Pay</strong>: customer (a UK small business) loads £5,000 to a "QuickBooks balance"; the business can then pay suppliers from this balance via Faster Payments.</li>
+          <li><strong>QuickBooks Cashback</strong>: customers earn 0.5% back when paying suppliers from their QuickBooks balance, credited to the balance monthly.</li>
+          <li><strong>QuickBooks Yield</strong>: balances over £1,000 earn 3.5% AER, paid monthly.</li>
+          <li><strong>QuickBooks Float</strong>: customers can take an overdraft of up to £10,000 against their next month's expected revenue.</li>
+          <li><strong>QuickBooks Pass-Through</strong>: a payroll feature where customer's bank account is debited for £50,000 and immediately disbursed to employees; no QuickBooks balance involved.</li>
+          <li><strong>QuickBooks Account Aggregator</strong>: customers connect their HSBC, Barclays and Lloyds accounts to QuickBooks and see balances in one place.</li>
+        </ol>
+
+        <p>Now answer for each: ✓ permitted under EMI status, ✗ not permitted as an EMI, or ~ requires a specific additional permission. Write your answers down — we'll work the model answers below.</p>
+
+        <h3>Model answers</h3>
+        <ol>
+          <li><strong>QuickBooks Pay</strong>: ✓ permitted — this is e-money issuance (customer holds a balance with claim on issuer) plus a payment service (transfers via FPS). Standard AEMI activity. Safeguarding applies.</li>
+          <li><strong>QuickBooks Cashback</strong>: ✓ permitted but requires careful design. Cashback funded by the EMI from its own revenues (e.g. interchange) is fine. It must not look like interest on the e-money balance, which is prohibited.</li>
+          <li><strong>QuickBooks Yield</strong>: ✗ <em>not permitted as an EMI.</em> Paying interest on e-money is expressly prohibited by EMRs reg 45. To offer this, Intuit would need a banking licence (where the balance becomes a deposit). This is exactly the line Monzo crossed.</li>
+          <li><strong>QuickBooks Float</strong>: ~ requires separate permission. Some narrowly-scoped credit related to a payment transaction is permitted under EMRs reg 32 (max 12 months, not from safeguarded funds), but a £10k overdraft against expected revenue is unlikely to fit. This needs FCA permission to carry on the regulated activity of accepting deposits (banking licence) or, depending on structure, a consumer credit permission.</li>
+          <li><strong>QuickBooks Pass-Through</strong>: ✓ permitted. This is payment services (money remittance and execution of payment transactions) without e-money issuance because the customer never holds a balance. An AEMI can absolutely do this; in fact it could be done by a PI alone.</li>
+          <li><strong>QuickBooks Account Aggregator</strong>: ~ requires specific permission. This is Account Information Services (AIS) under PSRs 2017. An AEMI can offer AIS, but the permission must be explicitly listed on the FCA Register. (Note: a Small EMI cannot offer AIS at all.)</li>
+        </ol>
+
+        <div class="callout">
+          <div class="callout-title">Save this exercise</div>
+          <p>This perimeter-classification skill comes up constantly in compliance work. Product teams pitch ideas; you classify them; you advise on what permissions are needed. Keep your reasoning for these six examples — by Week 12, you'll be able to do this in your sleep.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 5 -->
+    <section class="step">
+      <div class="step-header">
+        <span class="step-marker">5</span>
+        <h2 class="step-title">Test yourself.</h2>
+      </div>
+      <div class="step-content">
+        <p>Six questions, no peeking.</p>
+        <div class="quiz">
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q1</div>
+            <div class="quiz-q-text">A UK fintech holds £200m of customer money on balance, allows customers to spend it via prepaid cards at any merchant, but does not lend or pay interest. What firm type is it?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Bank</button>
+              <button class="quiz-option" data-key="b">Payment institution (PI)</button>
+              <button class="quiz-option" data-key="c">Authorised EMI (AEMI)</button>
+              <button class="quiz-option" data-key="d">Small EMI</button>
+            </div>
+            <div class="quiz-feedback">£200m is well above the €5m Small EMI ceiling, and the customer balance with claim-on-issuer plus third-party acceptance is textbook e-money. Not a PI (PIs don't hold balances). Not a bank (no deposit-taking, no lending). AEMI.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q2</div>
+            <div class="quiz-q-text">Which activity is an authorised EMI <em>not</em> permitted to perform?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Issue prepaid Visa cards.</button>
+              <button class="quiz-option" data-key="b">Pay 4% AER interest on customer balances.</button>
+              <button class="quiz-option" data-key="c">Provide currency exchange between customer balances.</button>
+              <button class="quiz-option" data-key="d">Distribute e-money through registered agents.</button>
+            </div>
+            <div class="quiz-feedback">EMRs 2011 reg 45 expressly prohibits paying interest on e-money balances. The other three are core EMI activities.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q3</div>
+            <div class="quiz-q-text">A Small EMI's average outstanding e-money has grown to €4.8m over the past 12 months. What's their position?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">They must immediately stop issuing e-money.</button>
+              <button class="quiz-option" data-key="b">They have already breached the regime and must self-report a breach.</button>
+              <button class="quiz-option" data-key="c">Nothing — they're fine.</button>
+              <button class="quiz-option" data-key="d">They are approaching the €5m ceiling and should apply for AEMI authorisation now, given typical 6–18 month authorisation timelines.</button>
+            </div>
+            <div class="quiz-feedback">Below €5m so not in breach, but the application takes 6–18 months. Waiting until they hit €5m means they will be forced to stop new e-money issuance — operationally catastrophic. Mature Small EMIs plan the AEMI application well before the ceiling.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q4</div>
+            <div class="quiz-q-text">A payment institution (PI) — not an EMI — is offering a service where customers can "park funds" with it for up to 30 days before payout. What's the issue?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Holding funds over time looks like e-money issuance — they may have stepped outside their PI permissions and into unauthorised EMI activity.</button>
+              <button class="quiz-option" data-key="b">There's no issue; PIs can hold customer funds.</button>
+              <button class="quiz-option" data-key="c">It's only a problem if the funds exceed £85,000.</button>
+              <button class="quiz-option" data-key="d">The PI must convert the funds to a Trust account.</button>
+            </div>
+            <div class="quiz-feedback">PIs handle pass-through funds. Holding a customer balance over time looks like e-money, which requires EMI authorisation. The FCA has previously taken action against firms that drifted into e-money issuance under a PI licence. This is a genuine compliance risk.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q5</div>
+            <div class="quiz-q-text">A customer of a UK AEMI has £30,000 sitting in their account when the EMI suddenly enters administration. How is the customer protected?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">FSCS pays them up to £85,000.</button>
+              <button class="quiz-option" data-key="b">They are entitled to recover from the safeguarded float, which should hold their full £30k — but the process depends on the administrator successfully reconciling the customer's claim against the safeguarded funds.</button>
+              <button class="quiz-option" data-key="c">They lose the money — EMI customers are unsecured creditors.</button>
+              <button class="quiz-option" data-key="d">The Bank of England guarantees the balance.</button>
+            </div>
+            <div class="quiz-feedback">EMI customers do not have FSCS deposit cover. They are protected by safeguarding — funds must be segregated at a credit institution. If safeguarding has been operated correctly, the £30k is available to be returned. If safeguarding has failed (as at Ipagoo, where the shortfall was 65%), customers can lose substantial amounts. This is exactly why PS25/12 / CASS 15 exists.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q6</div>
+            <div class="quiz-q-text">Why did Monzo apply for a banking licence in 2017 rather than remain an EMI?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">EMIs are no longer permitted in the UK.</button>
+              <button class="quiz-option" data-key="b">FSCS cover was about to be removed from EMIs.</button>
+              <button class="quiz-option" data-key="c">The EMI regime was being merged with the banking regime.</button>
+              <button class="quiz-option" data-key="d">It wanted to pay interest, lend, and offer overdrafts — none of which an EMI can do.</button>
+            </div>
+            <div class="quiz-feedback">Banking licences unlock interest-paying, lending and overdrafts. The trade-off is heavier prudential supervision and SMCR. Wise has gone the other way and stayed an EMI, building a different kind of business around it.</div>
+          </div>
+
+        </div>
+
+        <button id="module-complete-btn" class="complete-btn" data-module="2">Mark module complete</button>
+      </div>
+    </section>
+
+    <nav class="module-nav">
+      <a href="week-1.html"><span class="nav-label">← Previous</span><span class="nav-title">Week 1 · What is e-money?</span></a>
+      <a href="week-3.html" class="nav-next"><span class="nav-label">Next →</span><span class="nav-title">Week 3 · Getting authorised</span></a>
+    </nav>
+
+  </div>
+</main>
+
+<script src="../js/progress.js"></script>
+</body>
+</html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 11 · Agents · cross-border — EMI Compliance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="../index.html" class="brand"><span class="brand-mark">EMI</span><span class="brand-text">Compliance Practitioner</span></a>
+    <div class="topnav-right"><span id="progress-pill" class="progress-pill">0 / 13 modules</span><button id="reset-btn" class="reset-btn">reset</button></div>
+  </div>
+</nav>
+
+<main class="module-page">
+  <div class="module-page-inner">
+
+    <div class="module-breadcrumb"><a href="../index.html">Roadmap</a><span>›</span><span>Week 11</span></div>
+
+    <header class="module-header">
+      <div class="module-eyebrow">Phase 3 · Mastery · Week 11</div>
+      <h1 class="module-title">Agents · <em>cross-border.</em></h1>
+      <p class="module-summary">EMI agents and distributors, the principal-agent oversight relationship, and the post-Brexit reality for UK EMIs serving customers in the EEA. The two topics where EMIs most often inadvertently breach.</p>
+      <div class="module-meta">
+        <div class="module-meta-item"><strong>Time</strong>5–6 hours</div>
+        <div class="module-meta-item"><strong>Builds on</strong>Week 10</div>
+      </div>
+    </header>
+
+    <div id="audio-player" class="audio-player">
+      <span class="audio-icon">♪</span><span class="audio-label">Listen</span>
+      <button id="audio-play" class="audio-btn">Play</button>
+      <button id="audio-stop" class="audio-btn audio-btn-secondary">Stop</button>
+      <span id="audio-status" class="audio-status">Ready</span>
+    </div>
+
+    <!-- STEP 1 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">1</span><h2 class="step-title">See it first.</h2></div>
+      <div class="step-content">
+        <p class="lede">Agents and distributors extend an EMI's reach without the agent needing its own authorisation. The trade-off: the EMI ("principal") is fully responsible for the agent's regulated activity. Failures in agent oversight have been the cause of major FCA enforcement actions across the payments sector.</p>
+
+        <div class="diagram-wrap">
+          <svg width="100%" viewBox="0 0 720 460" role="img" xmlns="http://www.w3.org/2000/svg">
+            <title>Agent and distributor models</title>
+            <desc>Principal EMI with agents providing payment services and distributors selling e-money.</desc>
+
+            <text x="360" y="32" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#8f4f0e" letter-spacing="0.1em">PRINCIPAL → AGENT / DISTRIBUTOR MODEL</text>
+
+            <!-- Principal -->
+            <rect x="260" y="60" width="200" height="90" rx="8" fill="#1a1f2e"/>
+            <text x="360" y="92" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="18" fill="#f5efe6">Principal EMI</text>
+            <text x="360" y="114" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#d9cfbb">Holds authorisation</text>
+            <text x="360" y="132" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#d9cfbb">Accountable to FCA</text>
+
+            <!-- Agent (payment services) -->
+            <rect x="60" y="220" width="200" height="120" rx="6" fill="#fbf7f0" stroke="#c8741c" stroke-width="0.6"/>
+            <text x="160" y="248" text-anchor="middle" font-family="Fraunces, serif" font-size="16" fill="#1a1f2e">Agent</text>
+            <text x="160" y="272" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Provides payment services</text>
+            <text x="160" y="288" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">on behalf of principal</text>
+            <text x="160" y="310" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">EMRs reg 34 / PSRs reg 36</text>
+            <text x="160" y="326" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Must be registered</text>
+
+            <!-- Distributor (e-money) -->
+            <rect x="460" y="220" width="200" height="120" rx="6" fill="#fbf7f0" stroke="#c8741c" stroke-width="0.6"/>
+            <text x="560" y="248" text-anchor="middle" font-family="Fraunces, serif" font-size="16" fill="#1a1f2e">Distributor</text>
+            <text x="560" y="272" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Distributes or redeems</text>
+            <text x="560" y="288" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">e-money on behalf of</text>
+            <text x="560" y="310" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">principal · EMRs reg 33</text>
+            <text x="560" y="326" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Notification needed</text>
+
+            <!-- Arrows -->
+            <line x1="340" y1="150" x2="180" y2="215" stroke="#5e6478" stroke-width="1"/>
+            <line x1="380" y1="150" x2="540" y2="215" stroke="#5e6478" stroke-width="1"/>
+
+            <!-- Customer -->
+            <text x="160" y="395" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">→ Customer (payment services)</text>
+            <text x="560" y="395" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">→ Customer (e-money)</text>
+
+            <!-- Note -->
+            <text x="360" y="440" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="13" fill="#5e6478">In both cases, the customer's regulatory relationship is with the principal EMI — not the agent or distributor.</text>
+          </svg>
+          <div class="diagram-caption">Diagram 1 — Agents (for payment services) and distributors (for e-money)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">2</span><h2 class="step-title">Agents and distributors — the rules.</h2></div>
+      <div class="step-content">
+
+        <h3>Agents — EMRs reg 34 / PSRs reg 36</h3>
+        <p>An agent provides payment services on behalf of the EMI. Common examples: a retail chain that processes Wise top-ups; an embedded-finance partner that operates a co-branded payment product on the EMI's infrastructure; an introducing firm that signs up customers and offers them payment services.</p>
+        <p>Rules:</p>
+        <ul>
+          <li>The principal EMI must <strong>register</strong> each agent with the FCA before the agent provides services. The agent appears on the FCA Register as an agent of the principal.</li>
+          <li>The principal must have an <strong>agent agreement</strong> documenting scope, duties, oversight rights, audit, exit.</li>
+          <li>The principal must have <strong>risk-based oversight</strong>: onboarding due diligence, ongoing monitoring, periodic re-assessment.</li>
+          <li>The agent's senior managers must be fit and proper. Background checks are the principal's responsibility.</li>
+          <li>The agent must comply with all relevant rules (AML, conduct, Consumer Duty) — and the principal is accountable for the agent's compliance.</li>
+        </ul>
+
+        <h3>Distributors — EMRs reg 33</h3>
+        <p>A distributor distributes or redeems e-money on behalf of the EMI. Classic example: a retailer selling prepaid cards loaded by an EMI. Distributors are not "registered" in the same way as agents — instead, the EMI notifies the FCA of their use.</p>
+
+        <h3>The oversight discipline</h3>
+        <p>EMIs that operate large agent networks (Western Union historically, MoneyGram, larger remittance EMIs) maintain sophisticated agent-oversight programmes:</p>
+        <ul>
+          <li>Onboarding due diligence with verification of identity, business, beneficial owners.</li>
+          <li>Initial training and certification.</li>
+          <li>Ongoing transaction monitoring at agent level — outlier patterns trigger investigation.</li>
+          <li>Periodic on-site visits (or virtual reviews for small agents).</li>
+          <li>Annual risk re-assessment, with the right to terminate underperforming agents.</li>
+        </ul>
+
+        <h3>What goes wrong</h3>
+        <ul>
+          <li><strong>Mule networks operating through unsuspecting (or complicit) agents.</strong> Agents in the cash-pickup remittance world have been routes for laundered cash on multiple occasions.</li>
+          <li><strong>Agents misselling products outside scope.</strong> An agent told to provide simple transfers offering more sophisticated services without proper permissions.</li>
+          <li><strong>Failure to train.</strong> Agents that don't apply CDD properly because they were never taught how.</li>
+          <li><strong>Lack of audit trail.</strong> The principal asked the agent for evidence of customer verification; the agent had none.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STEP 3 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">3</span><h2 class="step-title">Cross-border after Brexit.</h2></div>
+      <div class="step-content">
+
+        <p>Before Brexit, UK EMIs could "passport" their services into the rest of the EEA — a single authorisation covered the whole bloc. Equally, EEA EMIs could operate into the UK. Brexit ended both directions.</p>
+
+        <h3>UK EMIs serving EEA customers — current position</h3>
+        <ul>
+          <li><strong>No passport.</strong> A UK EMI providing services into an EEA country generally needs an authorisation in that country.</li>
+          <li><strong>Two common solutions</strong>:
+            <ol>
+              <li>Establish a separately-authorised subsidiary in an EEA member state — most commonly Ireland, Netherlands, Lithuania, Belgium. Wise has Belgium; Revolut originally Lithuania; Klarna in Germany.</li>
+              <li>Use a third-country regime in a specific member state — some countries allow third-country firms to operate with certain limits. This is patchy and not a substitute for authorisation.</li>
+            </ol>
+          </li>
+          <li><strong>Existing customers in the EEA can sometimes be wound down rather than served indefinitely</strong> — but most major UK EMIs took an early decision to establish EEA entities.</li>
+        </ul>
+
+        <h3>EEA EMIs serving UK customers</h3>
+        <p>The UK government created a Temporary Permissions Regime after Brexit, allowing EEA firms a transitional period to apply for UK authorisation. This has now largely been replaced by full authorisation for firms that wanted to stay; others have withdrawn.</p>
+
+        <h3>Non-EEA cross-border</h3>
+        <p>Serving customers outside the EEA — the US, Africa, Asia — involves jurisdiction-by-jurisdiction analysis. Some countries have agency arrangements that allow a UK EMI to provide services through local partners; others require local authorisation. There is no shortcut. Many UK remittance EMIs operate through licensed local partners in destination countries.</p>
+
+        <div class="callout">
+          <div class="callout-title">Structural reality</div>
+          <p>A material-size UK EMI with EEA customers will typically run a dual-authorisation structure: UK FCA authorisation for UK customers, plus a separate EEA subsidiary (usually a national regulator like the Central Bank of Ireland or the Bank of Lithuania) for EEA customers. The two are operated as closely as possible but the regulatory entities are distinct, with their own boards, capital, safeguarding, and reporting.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 4 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">4</span><h2 class="step-title">Apply · Intuit's expansion question.</h2></div>
+      <div class="step-content">
+        <p>Intuit Ltd is considering two expansion moves that bring agents/cross-border into focus:</p>
+
+        <h3>Move 1 — Partner with a UK accounting practice network</h3>
+        <p>Intuit wants to allow 200 UK accounting firms to offer "QuickBooks Pay" to their SME clients on a co-branded basis. Each accounting firm would refer customers, do initial onboarding (including some KYC steps), and earn a referral fee. Question: agent or distributor or neither?</p>
+
+        <p>Analysis: if the accounting firms are providing payment services on Intuit's behalf, they are <strong>agents</strong> under PSRs reg 36. Each would need to be registered with the FCA, with an agent agreement, with oversight. 200 agents is a substantial network to manage. KYC delegated to agents is regulatory risk — Intuit remains accountable for the quality of the verification.</p>
+
+        <p>Alternative: if accounting firms only <em>refer</em> customers but don't operate any part of the payment service or onboarding, they are likely just introducers and may not need agent registration. Drawing this line carefully is important; introduce-only arrangements have caught firms before.</p>
+
+        <h3>Move 2 — Serve French SMEs</h3>
+        <p>Intuit wants to allow French SMEs to use QuickBooks Pay for EUR payments to French suppliers. Question: can they on UK authorisation alone?</p>
+
+        <p>Analysis: <strong>no</strong>. Serving French residents with regulated payment services from the UK requires either French (or EEA) authorisation, or operation through a properly authorised French/EEA entity. Intuit would need to either establish a French/EEA EMI subsidiary, or partner with an existing EEA-authorised entity, or limit the offering to non-French customers.</p>
+
+        <p>Practical options:</p>
+        <ul>
+          <li>Apply for EMI authorisation in Ireland, the Netherlands or Lithuania — process takes 12–18 months.</li>
+          <li>Use an existing EEA partner — Banking-as-a-Service providers in the EEA can sometimes provide a licensed entity that the EMI uses to deliver services to EEA customers. Commercial cost and operational complexity, but faster.</li>
+          <li>Don't serve French customers from the UK.</li>
+        </ul>
+
+        <div class="callout">
+          <div class="callout-title">Intuit Ltd exercise — write down</div>
+          <p>For the accounting-firm-agent expansion, write a one-page risk assessment identifying the top three risks of running a 200-firm agent network and your proposed mitigations. (Hints: financial crime risk through inconsistent CDD; conduct risk from poorly trained agents; concentration risk if a small number of agents drive most of the value.) Save for Week 12.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 5 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">5</span><h2 class="step-title">Test yourself.</h2></div>
+      <div class="step-content">
+        <p>Six questions.</p>
+        <div class="quiz">
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q1</div>
+            <div class="quiz-q-text">An agent of an EMI provides payment services. Who is accountable to the FCA for the agent's compliance?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">The agent.</button>
+              <button class="quiz-option" data-key="b">Joint liability.</button>
+              <button class="quiz-option" data-key="c">The principal EMI.</button>
+              <button class="quiz-option" data-key="d">Neither — agents are outside FCA scope.</button>
+            </div>
+            <div class="quiz-feedback">The principal EMI is fully accountable for the agent's regulated activity. The agent is not separately authorised — the principal's authorisation covers them, and so does the principal's accountability.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q2</div>
+            <div class="quiz-q-text">An agent must be:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Authorised in their own right.</button>
+              <button class="quiz-option" data-key="b">Registered with the FCA as an agent of the principal before providing services.</button>
+              <button class="quiz-option" data-key="c">Simply notified to the FCA afterwards.</button>
+              <button class="quiz-option" data-key="d">Inspected by the FCA annually.</button>
+            </div>
+            <div class="quiz-feedback">Registration is required and visible on the FCA Register. The agent does not have its own authorisation; its activity sits under the principal's permissions.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q3</div>
+            <div class="quiz-q-text">A distributor under EMRs reg 33:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Provides AIS or PIS.</button>
+              <button class="quiz-option" data-key="b">Provides cross-border remittance.</button>
+              <button class="quiz-option" data-key="c">Holds customer money in their own account.</button>
+              <button class="quiz-option" data-key="d">Distributes or redeems e-money on behalf of the EMI — typically a retailer selling prepaid cards.</button>
+            </div>
+            <div class="quiz-feedback">Distributors handle e-money on behalf of the principal (typically physical/retail distribution channels). They are notified to the FCA rather than registered. Agents are for payment services; distributors are for e-money distribution and redemption.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q4</div>
+            <div class="quiz-q-text">Brexit ended:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">EEA-UK passporting in both directions for EMIs.</button>
+              <button class="quiz-option" data-key="b">All cross-border activity by UK EMIs.</button>
+              <button class="quiz-option" data-key="c">The FCA's authority over EMIs.</button>
+              <button class="quiz-option" data-key="d">FSCS cover for EMI customers.</button>
+            </div>
+            <div class="quiz-feedback">Passporting ended bidirectionally. UK EMIs serving EEA customers generally need EEA authorisation; EEA EMIs serving UK customers generally need UK authorisation. Cross-border activity continues but via separate authorisations.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q5</div>
+            <div class="quiz-q-text">A UK EMI wants to serve customers in the Netherlands. What's the typical structural solution?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Apply for an FCA cross-border permission.</button>
+              <button class="quiz-option" data-key="b">Establish a separately-authorised EMI subsidiary in an EEA member state — Ireland, Netherlands, Lithuania, Belgium are common — and serve Dutch customers from there.</button>
+              <button class="quiz-option" data-key="c">Use only its UK authorisation and rely on EU residency rules.</button>
+              <button class="quiz-option" data-key="d">Apply to the European Central Bank.</button>
+            </div>
+            <div class="quiz-feedback">A dual-authorisation structure is the norm. Examples: Wise (Belgium), Revolut originally (Lithuania). The two entities are operated as closely as possible but are regulatorily distinct.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q6</div>
+            <div class="quiz-q-text">What's the biggest financial crime risk in operating a large agent network?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">The agent fee structure.</button>
+              <button class="quiz-option" data-key="b">Multi-currency operations.</button>
+              <button class="quiz-option" data-key="c">Mule activity routed through agents with inconsistent or weak CDD, where the principal cannot detect patterns because agent-level monitoring is insufficient.</button>
+              <button class="quiz-option" data-key="d">Agent staff turnover.</button>
+            </div>
+            <div class="quiz-feedback">Agent networks have repeatedly been routes for money laundering when the principal's oversight has been weaker than its central operations. Strong agent-level monitoring and consistent training are the main defences.</div>
+          </div>
+
+        </div>
+
+        <button id="module-complete-btn" class="complete-btn" data-module="11">Mark module complete</button>
+      </div>
+    </section>
+
+    <nav class="module-nav">
+      <a href="week-10.html"><span class="nav-label">← Previous</span><span class="nav-title">Week 10 · FCA supervision</span></a>
+      <a href="week-12.html" class="nav-next"><span class="nav-label">Next →</span><span class="nav-title">Week 12 · Capstone</span></a>
+    </nav>
+
+  </div>
+</main>
+
+<script src="../js/progress.js"></script>
+</body>
+</html>

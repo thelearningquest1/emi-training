@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 10 · FCA supervision — EMI Compliance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="../index.html" class="brand"><span class="brand-mark">EMI</span><span class="brand-text">Compliance Practitioner</span></a>
+    <div class="topnav-right"><span id="progress-pill" class="progress-pill">0 / 13 modules</span><button id="reset-btn" class="reset-btn">reset</button></div>
+  </div>
+</nav>
+
+<main class="module-page">
+  <div class="module-page-inner">
+
+    <div class="module-breadcrumb"><a href="../index.html">Roadmap</a><span>›</span><span>Week 10</span></div>
+
+    <header class="module-header">
+      <div class="module-eyebrow">Phase 3 · Mastery · Week 10</div>
+      <h1 class="module-title">FCA <em>supervision.</em></h1>
+      <p class="module-summary">How the FCA actually supervises EMIs in 2026 — the supervision-led model, voluntary and own-initiative requirements (VREQs / OIREQs), Section 166 skilled persons reports, Dear CEO letters, and how to read Enforcement Watch like an insider.</p>
+      <div class="module-meta">
+        <div class="module-meta-item"><strong>Time</strong>5–7 hours</div>
+        <div class="module-meta-item"><strong>Builds on</strong>Week 9</div>
+      </div>
+    </header>
+
+    <div id="audio-player" class="audio-player">
+      <span class="audio-icon">♪</span><span class="audio-label">Listen</span>
+      <button id="audio-play" class="audio-btn">Play</button>
+      <button id="audio-stop" class="audio-btn audio-btn-secondary">Stop</button>
+      <span id="audio-status" class="audio-status">Ready</span>
+    </div>
+
+    <!-- STEP 1 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">1</span><h2 class="step-title">See it first.</h2></div>
+      <div class="step-content">
+        <p class="lede">The FCA does not enforce its way to outcomes — it supervises. Enforcement is the last resort, slow and expensive. Supervision is the day-to-day relationship: questions, meetings, requirements, sometimes formal interventions. The FCA's January 2026 Enforcement Watch confirmed an explicit "supervision-led model" — fewer enforcement cases, more upfront supervisory pressure.</p>
+
+        <div class="diagram-wrap">
+          <svg width="100%" viewBox="0 0 720 480" role="img" xmlns="http://www.w3.org/2000/svg">
+            <title>The FCA supervisory toolkit</title>
+            <desc>Spectrum of supervisory tools from light-touch engagement to enforcement.</desc>
+
+            <text x="360" y="32" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#8f4f0e" letter-spacing="0.1em">FCA SUPERVISORY TOOLKIT · LIGHT-TOUCH → SEVERE</text>
+
+            <!-- Spectrum -->
+            <rect x="40" y="80" width="160" height="100" rx="6" fill="#fbf7f0" stroke="#4a6741" stroke-width="0.5"/>
+            <text x="120" y="108" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Engagement</text>
+            <text x="120" y="130" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Meetings, calls,</text>
+            <text x="120" y="146" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">information requests,</text>
+            <text x="120" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Dear CEO letters</text>
+
+            <rect x="220" y="80" width="160" height="100" rx="6" fill="#ebe3d4" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="300" y="108" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">VREQs / OIREQs</text>
+            <text x="300" y="130" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Voluntary or imposed</text>
+            <text x="300" y="146" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">requirements limiting</text>
+            <text x="300" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">activity</text>
+
+            <rect x="400" y="80" width="160" height="100" rx="6" fill="#fbf7f0" stroke="#c8741c" stroke-width="0.8"/>
+            <text x="480" y="108" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Section 166</text>
+            <text x="480" y="130" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Skilled persons</text>
+            <text x="480" y="146" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">report — firm pays</text>
+            <text x="480" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">for independent review</text>
+
+            <rect x="580" y="80" width="100" height="100" rx="6" fill="#1a1f2e"/>
+            <text x="630" y="108" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#f5efe6">Enforcement</text>
+            <text x="630" y="130" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#d9cfbb">Fines, public</text>
+            <text x="630" y="146" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#d9cfbb">censure, bans,</text>
+            <text x="630" y="162" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#d9cfbb">prosecution</text>
+
+            <!-- Arrow underneath -->
+            <line x1="60" y1="220" x2="660" y2="220" stroke="#5e6478" stroke-width="0.8"/>
+            <polygon points="660,220 650,215 650,225" fill="#5e6478"/>
+            <text x="60" y="240" font-family="JetBrains Mono, monospace" font-size="10" fill="#4a6741">low formality</text>
+            <text x="660" y="240" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#a83a1e">maximum formality</text>
+
+            <!-- Note -->
+            <rect x="60" y="290" width="600" height="160" rx="8" fill="#ebe3d4" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="80" y="318" font-family="JetBrains Mono, monospace" font-size="11" fill="#8f4f0e" letter-spacing="0.1em">THE 2026 SHIFT</text>
+            <text x="80" y="346" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Enforcement Watch (Jan 2026): 23 enforcement</text>
+            <text x="80" y="364" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">operations opened June–Dec 2025, but VREQ</text>
+            <text x="80" y="382" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">activity up sharply. The FCA is intervening earlier,</text>
+            <text x="80" y="400" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">with less escalation to formal enforcement.</text>
+            <text x="80" y="428" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">Practical implication: most compliance issues at an EMI now</text>
+            <text x="80" y="444" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">surface in supervisory engagement, not in enforcement headlines.</text>
+          </svg>
+          <div class="diagram-caption">Diagram 1 — The supervisory toolkit and the 2026 shift toward earlier intervention</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">2</span><h2 class="step-title">The tools the FCA uses.</h2></div>
+      <div class="step-content">
+
+        <h3>Day-to-day engagement</h3>
+        <p>Every authorised EMI is allocated to a supervision team. The team's seniority and intensity depends on the firm's "supervisory category" — broadly based on size and risk profile. Engagement includes:</p>
+        <ul>
+          <li>Quarterly or annual supervisory meetings.</li>
+          <li>Information requests — typically Section 165 FSMA powers under FCA's general supervision.</li>
+          <li>"Dear CEO" letters — open letters to all firms in a sector, articulating expectations. These are not legally binding but treated as such because non-compliance is taken as evidence of failure to manage risk properly.</li>
+          <li>Sector reviews — multi-firm reviews of specific topics (e.g. safeguarding, financial crime in EMIs, Consumer Duty implementation).</li>
+        </ul>
+
+        <h3>VREQs and OIREQs — the middle of the spectrum</h3>
+        <p>A Voluntary Requirement (VREQ) is a restriction the firm "voluntarily" accepts on its permissions — for example, capping new e-money issuance, pausing a product, ring-fencing certain customer money. The firm agrees because the alternative is an Own-Initiative Requirement (OIREQ), which the FCA imposes without consent. Both appear on the FCA Register and are visible to counterparties.</p>
+
+        <p>VREQ activity has increased significantly under the supervision-led model. Practitioners increasingly see VREQs as the FCA's first-line response to issues that historically might have triggered an enforcement investigation.</p>
+
+        <h3>Section 166 skilled persons reports</h3>
+        <p>Under FSMA section 166, the FCA can require a firm to commission an independent report from a "skilled person" — usually a Big 4 or specialist firm. The firm pays. The skilled person reports to the FCA on whatever the FCA scopes — controls, governance, specific compliance areas. A typical Section 166 review costs the firm £500k–£2m+. The findings are normally followed by enforced remediation. Section 166s are not punishments per se, but they are taken very seriously.</p>
+
+        <h3>Enforcement — the final lever</h3>
+        <p>When supervision fails or breaches are serious, the FCA refers matters to its Enforcement and Market Oversight Division. Outcomes include fines, public censures, individual bans, and (rarely) criminal prosecution. The 2026 Enforcement Watch confirmed enforcement headcount has slightly reduced as supervision tools have expanded.</p>
+
+        <h3>The BlueCrest case — Section 55L FSMA</h3>
+        <p>In 2025, the Court of Appeal in <em>BlueCrest Capital Management (UK) LLP v FCA</em> confirmed the FCA's power under FSMA section 55L to impose requirements on a firm including ordering it to provide redress to specific customers. This significantly broadened the FCA's supervisory toolkit. Practitioners should expect more "redress" requirements imposed under section 55L going forward — meaning the FCA can effectively compel customer compensation without needing to go through a full enforcement process.</p>
+      </div>
+    </section>
+
+    <!-- STEP 3 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">3</span><h2 class="step-title">Case · reading Enforcement Watch.</h2></div>
+      <div class="step-content">
+
+        <p>The FCA publishes <em>Enforcement Watch</em> twice a year — a short newsletter summarising investigations opened and closed, supervisory priorities, and emerging themes. It is the single best free document for understanding where the FCA is focused. Compliance practitioners read each issue carefully.</p>
+
+        <h3>What the January 2026 Enforcement Watch said</h3>
+        <ul>
+          <li>23 new enforcement operations opened between June and December 2025.</li>
+          <li>Continuing focus on financial crime systems and controls — the Nationwide fine sat in this bucket (Week 5).</li>
+          <li>Six Consumer Duty investigations active, with fair value a particular focus (Week 6).</li>
+          <li>Enforcement against individuals up — senior managers being personally pursued where the firm has failed.</li>
+          <li>The Court of Appeal's BlueCrest decision (above) signalled — practitioners should expect more section 55L redress requirements.</li>
+          <li>Naming firms in exceptional circumstances during ongoing investigations — confirmed in <em>TCPA v FCA</em>, was a major procedural development.</li>
+        </ul>
+
+        <h3>How to use Enforcement Watch in your role</h3>
+        <ul>
+          <li><strong>Calibrate your risk register.</strong> Topics flagged in Enforcement Watch belong in your top risks.</li>
+          <li><strong>Brief your board.</strong> Each new Enforcement Watch deserves a board paper summarising relevance to the firm.</li>
+          <li><strong>Refresh control assessments.</strong> If financial crime is a stated focus, your annual financial crime control review needs to be visibly current.</li>
+          <li><strong>Read the FCA's "Approach Documents" and Final Notices.</strong> Each FCA fine is published in detail; reading them is the best CPD a compliance practitioner can do.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STEP 4 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">4</span><h2 class="step-title">Apply · prepare for a supervisory visit.</h2></div>
+      <div class="step-content">
+        <p>The FCA notifies Intuit Ltd that a supervisory visit will take place in 8 weeks' time, focused on safeguarding and operational resilience following the Week 4/Week 8 PS25/12 implementation. What do you do?</p>
+
+        <h3>Preparation checklist — six weeks before</h3>
+        <ul>
+          <li>Acknowledge the request immediately; confirm scope and contacts.</li>
+          <li>Convene an internal preparation group with safeguarding/finance/operations/compliance leads.</li>
+          <li>Pull together the safeguarding evidence pack: daily reconciliations, monthly returns submitted, annual audit report, resolution pack, board materials.</li>
+          <li>Pull together the operational resilience pack: IBS list, impact tolerances, scenario testing results, self-assessment, any incidents and how they were handled.</li>
+          <li>Identify weaknesses honestly. The FCA will find them; better that you've already documented them and have a remediation plan.</li>
+          <li>Brief the board.</li>
+        </ul>
+
+        <h3>Two weeks before</h3>
+        <ul>
+          <li>Walkthrough rehearsal with the people who will speak to the FCA. Each person knows their own area cold and the boundaries of their knowledge.</li>
+          <li>Tidy the documentation — make sure everything is dated, version-controlled, and findable.</li>
+          <li>Confirm logistics: meeting rooms, IT access for the FCA team, document repository access.</li>
+        </ul>
+
+        <h3>During the visit</h3>
+        <ul>
+          <li>Be straightforward. The FCA finds out everything eventually; lies and obfuscation always backfire.</li>
+          <li>Take detailed notes of what was asked and what was said.</li>
+          <li>If a question has no good answer, say so and commit to a follow-up. Don't speculate.</li>
+          <li>Watch for thematic questions — the FCA team will be cross-referencing what one person says against what another says.</li>
+        </ul>
+
+        <h3>After</h3>
+        <ul>
+          <li>Compile a thank-you note and an internal debrief within 5 working days.</li>
+          <li>Brief the board on what was covered and the FCA's tone.</li>
+          <li>Expect a follow-up letter setting out observations and required actions. Respond within the timetable.</li>
+          <li>Any required actions become tracked items reported quarterly until closed.</li>
+        </ul>
+
+        <div class="callout">
+          <div class="callout-title">Intuit Ltd exercise — write down</div>
+          <p>What three areas would you expect the FCA visit team to scrutinise hardest at Intuit Ltd given everything you've learned to this point? (Likely: PS25/12 safeguarding implementation maturity; sponsor-bank concentration as an operational resilience risk; AML controls given QuickBooks' broad customer base including cross-border SMEs.) Save for Week 12.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 5 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">5</span><h2 class="step-title">Test yourself.</h2></div>
+      <div class="step-content">
+        <p>Six questions.</p>
+        <div class="quiz">
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q1</div>
+            <div class="quiz-q-text">A VREQ is:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">A Very Restrictive Enforcement Quota.</button>
+              <button class="quiz-option" data-key="b">A type of FCA fine.</button>
+              <button class="quiz-option" data-key="c">A Voluntary Requirement — a restriction on a firm's permissions, agreed by the firm to avoid an OIREQ being imposed.</button>
+              <button class="quiz-option" data-key="d">A regulatory return.</button>
+            </div>
+            <div class="quiz-feedback">VREQ = Voluntary Requirement. The firm "agrees" because the FCA's alternative (an OIREQ — Own-Initiative Requirement) is imposed without consent. Both appear on the Register and limit what the firm can do.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q2</div>
+            <div class="quiz-q-text">A Section 166 skilled persons report:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Is paid for by the FCA.</button>
+              <button class="quiz-option" data-key="b">Is paid for by the firm; performed by an independent skilled person (Big 4 or specialist); reports to the FCA on a scoped area.</button>
+              <button class="quiz-option" data-key="c">Is optional.</button>
+              <button class="quiz-option" data-key="d">Replaces enforcement.</button>
+            </div>
+            <div class="quiz-feedback">The firm pays. A Section 166 typically costs £500k–£2m+. It is not a punishment per se but is taken very seriously because findings drive remediation that the FCA actively oversees.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q3</div>
+            <div class="quiz-q-text">A "Dear CEO" letter is:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">An open letter from the FCA to all CEOs in a sector, articulating supervisory expectations. Not legally binding but treated by firms as effectively so.</button>
+              <button class="quiz-option" data-key="b">A private letter from the FCA to one specific CEO.</button>
+              <button class="quiz-option" data-key="c">A type of enforcement notice.</button>
+              <button class="quiz-option" data-key="d">A standard letter the FCA sends after a complaint.</button>
+            </div>
+            <div class="quiz-feedback">Open letters to the whole sector. They function as quasi-rules — firms that fail to address the topics highlighted face supervisory questions about why.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q4</div>
+            <div class="quiz-q-text">The BlueCrest decision in 2025 confirmed:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">FOS award caps cannot be increased.</button>
+              <button class="quiz-option" data-key="b">EMIs are not banks.</button>
+              <button class="quiz-option" data-key="c">FCA fines must be limited to 10% of turnover.</button>
+              <button class="quiz-option" data-key="d">The FCA's power under FSMA section 55L to impose requirements on a firm — including ordering it to pay customer redress.</button>
+            </div>
+            <div class="quiz-feedback">The Court of Appeal in BlueCrest confirmed section 55L is broad enough to encompass redress-type requirements. This makes redress-via-supervision a viable alternative to redress-via-enforcement, which is a material expansion of the FCA's toolkit.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q5</div>
+            <div class="quiz-q-text">The FCA's Enforcement Watch newsletter is best described as:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">A confidential briefing for firms only.</button>
+              <button class="quiz-option" data-key="b">A twice-yearly public summary of investigations opened/closed and supervisory priorities — invaluable for calibrating compliance risk registers.</button>
+              <button class="quiz-option" data-key="c">A weekly press release.</button>
+              <button class="quiz-option" data-key="d">An academic journal.</button>
+            </div>
+            <div class="quiz-feedback">Free, public, twice-yearly, and the best concise view of where the FCA's attention is focused. Every UK financial services compliance team reads each issue.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q6</div>
+            <div class="quiz-q-text">An EMI receives notice of an FCA supervisory visit in 8 weeks focused on safeguarding. What's the first concrete step?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Refuse the visit — it must be in 12 weeks.</button>
+              <button class="quiz-option" data-key="b">Cancel all other compliance work until the visit.</button>
+              <button class="quiz-option" data-key="c">Acknowledge, convene an internal prep group with safeguarding, finance, compliance and operations leads, and pull together the evidence pack honestly.</button>
+              <button class="quiz-option" data-key="d">Hire an external lawyer to attend in your place.</button>
+            </div>
+            <div class="quiz-feedback">Engagement, internal coordination, honest documentation. Trying to hide problems backfires. External advisers can help in preparation but the firm's own people must engage substantively with the FCA team.</div>
+          </div>
+
+        </div>
+
+        <button id="module-complete-btn" class="complete-btn" data-module="10">Mark module complete</button>
+      </div>
+    </section>
+
+    <nav class="module-nav">
+      <a href="week-9.html"><span class="nav-label">← Previous</span><span class="nav-title">Week 9 · Prudential reporting</span></a>
+      <a href="week-11.html" class="nav-next"><span class="nav-label">Next →</span><span class="nav-title">Week 11 · Agents · cross-border</span></a>
+    </nav>
+
+  </div>
+</main>
+
+<script src="../js/progress.js"></script>
+</body>
+</html>

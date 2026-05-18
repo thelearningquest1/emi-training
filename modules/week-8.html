@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 08 · Operational resilience — EMI Compliance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="../index.html" class="brand"><span class="brand-mark">EMI</span><span class="brand-text">Compliance Practitioner</span></a>
+    <div class="topnav-right"><span id="progress-pill" class="progress-pill">0 / 13 modules</span><button id="reset-btn" class="reset-btn">reset</button></div>
+  </div>
+</nav>
+
+<main class="module-page">
+  <div class="module-page-inner">
+
+    <div class="module-breadcrumb"><a href="../index.html">Roadmap</a><span>›</span><span>Week 08</span></div>
+
+    <header class="module-header">
+      <div class="module-eyebrow">Phase 2 · Core regulation · Week 8</div>
+      <h1 class="module-title">Operational <em>resilience.</em></h1>
+      <p class="module-summary">The post-March-2025 mature state. Important business services, impact tolerances, SCA, outsourcing, critical third parties, PSRs reg 99 incident reporting. The discipline of staying available even when something breaks.</p>
+      <div class="module-meta">
+        <div class="module-meta-item"><strong>Time</strong>6–8 hours</div>
+        <div class="module-meta-item"><strong>Builds on</strong>Week 7</div>
+      </div>
+    </header>
+
+    <div id="audio-player" class="audio-player">
+      <span class="audio-icon">♪</span><span class="audio-label">Listen</span>
+      <button id="audio-play" class="audio-btn">Play</button>
+      <button id="audio-stop" class="audio-btn audio-btn-secondary">Stop</button>
+      <span id="audio-status" class="audio-status">Ready</span>
+    </div>
+
+    <!-- STEP 1 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">1</span><h2 class="step-title">See it first.</h2></div>
+      <div class="step-content">
+        <p class="lede">In financial services regulation, "operational resilience" means a specific thing. It's not just IT uptime. It's the firm's ability to <em>continue providing services to customers</em> through and after a disruption — within a defined tolerance for harm. The framework forces firms to identify what matters most and prove they can keep it running when things go wrong.</p>
+
+        <div class="diagram-wrap">
+          <svg width="100%" viewBox="0 0 720 480" role="img" xmlns="http://www.w3.org/2000/svg">
+            <title>Operational resilience framework</title>
+            <desc>Steps in operational resilience: identify IBS, set impact tolerances, map dependencies, scenario test, fix gaps.</desc>
+
+            <text x="360" y="32" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#8f4f0e" letter-spacing="0.1em">OPERATIONAL RESILIENCE FRAMEWORK · SYSC 15A</text>
+
+            <rect x="40" y="60" width="640" height="60" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="60" y="86" font-family="Fraunces, serif" font-style="italic" font-size="18" fill="#c8741c">01</text>
+            <text x="100" y="86" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Identify Important Business Services (IBS)</text>
+            <text x="100" y="106" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">Services whose disruption would cause intolerable harm to customers or market integrity</text>
+
+            <rect x="40" y="135" width="640" height="60" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="60" y="161" font-family="Fraunces, serif" font-style="italic" font-size="18" fill="#c8741c">02</text>
+            <text x="100" y="161" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Set Impact Tolerances</text>
+            <text x="100" y="181" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">Maximum disruption (time / volume / value) the firm can absorb before intolerable harm</text>
+
+            <rect x="40" y="210" width="640" height="60" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="60" y="236" font-family="Fraunces, serif" font-style="italic" font-size="18" fill="#c8741c">03</text>
+            <text x="100" y="236" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Map dependencies</text>
+            <text x="100" y="256" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">People, processes, technology, facilities, third parties needed for each IBS</text>
+
+            <rect x="40" y="285" width="640" height="60" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="60" y="311" font-family="Fraunces, serif" font-style="italic" font-size="18" fill="#c8741c">04</text>
+            <text x="100" y="311" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Scenario testing</text>
+            <text x="100" y="331" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">Severe-but-plausible scenarios — could you stay within tolerance? Document, learn, iterate</text>
+
+            <rect x="40" y="360" width="640" height="60" rx="6" fill="#1a1f2e"/>
+            <text x="60" y="386" font-family="Fraunces, serif" font-style="italic" font-size="18" fill="#f5efe6">05</text>
+            <text x="100" y="386" font-family="Fraunces, serif" font-size="14" fill="#f5efe6">Self-assessment &amp; gap closure</text>
+            <text x="100" y="406" font-family="Inter, sans-serif" font-size="12" fill="#d9cfbb">Annual self-assessment to the FCA; close gaps identified; document evolution</text>
+
+            <text x="360" y="450" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="13" fill="#5e6478">From 31 March 2025, firms must operate within their impact tolerances at all times.</text>
+          </svg>
+          <div class="diagram-caption">Diagram 1 — The operational resilience cycle</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">2</span><h2 class="step-title">The framework, source by source.</h2></div>
+      <div class="step-content">
+
+        <h3>SYSC 15A — the FCA operational resilience rules</h3>
+        <p>SYSC 15A is the main operational resilience chapter in the FCA Handbook. It came into force on 31 March 2022, with a three-year transition period during which firms had to build the capability. From <strong>31 March 2025</strong>, firms must be able to <em>remain within</em> their impact tolerances for severe-but-plausible scenarios — the so-called "mature state".</p>
+
+        <ul>
+          <li>Identify <strong>Important Business Services (IBS)</strong>: services whose disruption would cause intolerable harm to customers, or pose risk to UK financial stability or market integrity.</li>
+          <li>Set <strong>impact tolerances</strong> for each IBS — the maximum disruption (typically in time, but can be volume or value) the firm can tolerate before harm becomes intolerable.</li>
+          <li><strong>Map</strong> all the people, processes, technology, facilities and third-party providers needed to deliver each IBS.</li>
+          <li><strong>Scenario test</strong> the IBS against severe-but-plausible scenarios — major IT failure, cyber attack, supplier outage, pandemic-type disruption. Document whether tolerance is met.</li>
+          <li>Conduct an <strong>annual self-assessment</strong> approved by the board and available to the FCA on request.</li>
+          <li><strong>Close gaps</strong> identified by testing.</li>
+        </ul>
+
+        <h3>PSRs reg 99 — major incident reporting</h3>
+        <p>Separately from SYSC 15A, the PSRs 2017 impose a duty to notify the FCA <em>without undue delay</em> of major operational and security incidents. The FCA expects an initial notification within 4 hours of the firm becoming aware. A more detailed report follows within agreed timeframes. The FCA shares incident information with the European Banking Authority (where relevant) and the National Cyber Security Centre.</p>
+
+        <h3>Strong Customer Authentication (SCA)</h3>
+        <p>Strong Customer Authentication is a PSD2 / PSRs 2017 requirement: most electronic payments must be authenticated using at least two of three factors — something the customer knows (password, PIN), something they have (phone, card), something they are (biometric). Failures of SCA design generate friction (legitimate customers blocked), failures of SCA strength generate fraud. EMIs spend significant engineering effort here.</p>
+
+        <h3>Outsourcing — SYSC 8 and the FCA outsourcing guidance</h3>
+        <p>Most EMIs outsource heavily — banking-as-a-service providers, KYC vendors, transaction monitoring tooling, customer support platforms, cloud infrastructure. Outsourcing is permitted but the firm retains full accountability. Requirements:</p>
+        <ul>
+          <li>Written outsourcing agreement with specified contents (services, SLAs, audit rights, exit, data protection).</li>
+          <li>Risk assessment of each outsourcing arrangement.</li>
+          <li>Ongoing oversight and review.</li>
+          <li>Exit plan — what would the firm do if the supplier failed?</li>
+          <li>Notification to the FCA for material outsourcing.</li>
+        </ul>
+
+        <h3>Critical Third Parties (CTP) regime</h3>
+        <p>For the largest third parties on which multiple regulated firms depend (notably the major cloud providers), HM Treasury can designate them as "Critical Third Parties" — at which point they fall under direct supervision by the FCA, Bank of England and PRA. The first designations took effect in 2024. This does not relieve the contracting firm of its outsourcing obligations but adds a layer of supervisory comfort.</p>
+      </div>
+    </section>
+
+    <!-- STEP 3 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">3</span><h2 class="step-title">Case · sponsor-bank concentration risk.</h2></div>
+      <div class="step-content">
+
+        <p>For an EMI, the most material operational dependency is usually the sponsor bank — the bank that provides indirect access to the payment rails. If the sponsor bank ends the relationship (often called "debanking"), the EMI loses its way into FPS, Bacs, sometimes CHAPS. Without rails, the EMI cannot process payments. Without payment processing, the EMI is effectively closed.</p>
+
+        <h3>Real-world examples</h3>
+        <ul>
+          <li>Various small EMIs and PIs have had sponsor-bank relationships terminated with limited notice through 2022–2025. In some cases firms have had 30–90 days to find an alternative, which is realistically impossible.</li>
+          <li>The Bank of England's expansion of RTGS direct-participant access has slightly eased this risk for the largest EMIs (Wise is a notable example of an EMI that secured BoE direct access).</li>
+          <li>For most mid-size EMIs, sponsor-bank dependence remains a top-three operational risk.</li>
+        </ul>
+
+        <h3>What good operational resilience looks like here</h3>
+        <ul>
+          <li>The sponsor-bank relationship is identified as a key dependency for at least one IBS.</li>
+          <li>The firm has at least one alternative sponsor-bank relationship — even if not actively used — that could be activated in time.</li>
+          <li>Onboarding due diligence is conducted with the alternative to keep it ready.</li>
+          <li>The board has a documented playbook for sponsor-bank failure.</li>
+          <li>Scenario testing has actually rehearsed migration — not just talked about it.</li>
+        </ul>
+
+        <div class="callout">
+          <div class="callout-title">The FCA's view</div>
+          <p>Operational resilience is one of the FCA's top three supervision priorities. Firms with a single point of failure on payment-rail access are flagged in supervisory engagement and increasingly required to address it as a precondition to other approvals (new product launches, agent expansions).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 4 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">4</span><h2 class="step-title">Apply · Intuit's IBS map.</h2></div>
+      <div class="step-content">
+        <p>Build a first-cut Important Business Service map for Intuit Ltd as a hypothetical EMI offering QuickBooks Pay.</p>
+
+        <h3>Identified IBSs</h3>
+
+        <table class="data-table">
+          <thead><tr><th>IBS</th><th>Why it matters</th><th>Proposed impact tolerance</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Outbound Faster Payment processing</strong></td><td>SMEs need to pay suppliers, payroll, etc. Unable to do so causes financial harm and breach of contractual obligations.</td><td>2 hours</td></tr>
+            <tr><td><strong>Inbound payment receipt</strong></td><td>SMEs need to receive payments to maintain liquidity.</td><td>4 hours</td></tr>
+            <tr><td><strong>Customer access to balance information</strong></td><td>Vital for cash-flow decisions.</td><td>4 hours</td></tr>
+            <tr><td><strong>Card transaction authorisation</strong> (if cards are offered)</td><td>Declined cards in real-time impact reputational and operational position.</td><td>30 minutes</td></tr>
+            <tr><td><strong>Customer support for urgent issues</strong></td><td>Fraud, lost cards, frozen accounts during cash crisis.</td><td>8 hours</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Dependency map for "Outbound Faster Payment processing"</h3>
+        <ul>
+          <li><strong>People</strong>: payments operations team, on-call engineer, MLRO/financial-crime escalation.</li>
+          <li><strong>Process</strong>: payment authorisation, screening, sanctions check, transmission to sponsor bank.</li>
+          <li><strong>Technology</strong>: core ledger, payment orchestrator, KYC/AML systems, fraud screening engine.</li>
+          <li><strong>Facilities</strong>: primary data centre + failover, secure operations centre.</li>
+          <li><strong>Third parties</strong>: sponsor bank (single point of failure), cloud provider, fraud screening vendor, AML transaction monitoring vendor.</li>
+        </ul>
+
+        <h3>Scenario testing</h3>
+        <ul>
+          <li><strong>Scenario A:</strong> sponsor bank suffers a 6-hour outage. Can Intuit reroute via alternative? Within 2-hour tolerance?</li>
+          <li><strong>Scenario B:</strong> ransomware attack on internal infrastructure. Can essential payment-processing recover within tolerance?</li>
+          <li><strong>Scenario C:</strong> AWS region failure where the core ledger sits. Recovery time?</li>
+          <li><strong>Scenario D:</strong> simultaneous failure of fraud screening vendor and one alternate. Acceptance criteria for processing without screening, or stoppage?</li>
+        </ul>
+
+        <div class="callout">
+          <div class="callout-title">Intuit Ltd exercise — write down</div>
+          <p>For one of the four scenarios, write a one-page note identifying: (1) which IBS is most affected, (2) the relevant tolerance, (3) the firm's response plan, (4) whether testing has demonstrated the plan works. This will be a key Week 12 artefact.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 5 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">5</span><h2 class="step-title">Test yourself.</h2></div>
+      <div class="step-content">
+        <p>Six questions.</p>
+        <div class="quiz">
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q1</div>
+            <div class="quiz-q-text">An "Important Business Service" under SYSC 15A is:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Any service the firm provides.</button>
+              <button class="quiz-option" data-key="b">A service whose disruption would cause intolerable harm to customers or risk to market integrity.</button>
+              <button class="quiz-option" data-key="c">Only the firm's revenue-generating services.</button>
+              <button class="quiz-option" data-key="d">Services explicitly listed by the FCA.</button>
+            </div>
+            <div class="quiz-feedback">The "intolerable harm" formulation is central. The firm identifies its own IBSs based on customer harm and market integrity criteria. The FCA expects firms to be conservative — under-identifying IBSs is a common criticism.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q2</div>
+            <div class="quiz-q-text">From which date are firms expected to be able to remain within their impact tolerances for severe-but-plausible scenarios?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">31 March 2022.</button>
+              <button class="quiz-option" data-key="b">7 October 2024.</button>
+              <button class="quiz-option" data-key="c">7 May 2026.</button>
+              <button class="quiz-option" data-key="d">31 March 2025.</button>
+            </div>
+            <div class="quiz-feedback">31 March 2022 was when rules came into force; 31 March 2025 was the end of the three-year transition. Since 31 March 2025, firms must be in the "mature state" — able to deliver within tolerance, not just have a plan.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q3</div>
+            <div class="quiz-q-text">Under PSRs reg 99, when must a major operational or security incident be notified to the FCA?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Without undue delay — the FCA expects an initial notification within roughly 4 hours of awareness.</button>
+              <button class="quiz-option" data-key="b">Within 14 days.</button>
+              <button class="quiz-option" data-key="c">In the next monthly REP return.</button>
+              <button class="quiz-option" data-key="d">Only if the incident is unresolved after 24 hours.</button>
+            </div>
+            <div class="quiz-feedback">Without undue delay is the regulatory standard; ~4 hours is the FCA's practical expectation. Subsequent reports follow at agreed intervals as the firm investigates and remediates.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q4</div>
+            <div class="quiz-q-text">An EMI outsources its transaction monitoring engine to a third-party vendor. Who is accountable for AML compliance failures arising from the vendor's tooling missing alerts?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">The vendor — they ran the tool.</button>
+              <button class="quiz-option" data-key="b">Joint liability; both EMI and vendor.</button>
+              <button class="quiz-option" data-key="c">The EMI — outsourcing does not transfer regulatory accountability.</button>
+              <button class="quiz-option" data-key="d">The FCA.</button>
+            </div>
+            <div class="quiz-feedback">Outsourcing transfers <em>execution</em>, not <em>accountability</em>. The EMI remains responsible to the FCA for outcomes. This is why outsourcing governance — agreements, oversight, exit plans — is so important.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q5</div>
+            <div class="quiz-q-text">For an EMI, what is the most operationally material third-party dependency?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">The audit firm.</button>
+              <button class="quiz-option" data-key="b">The FCA.</button>
+              <button class="quiz-option" data-key="c">The customer-support tooling vendor.</button>
+              <button class="quiz-option" data-key="d">The sponsor bank that provides indirect access to the payment rails.</button>
+            </div>
+            <div class="quiz-feedback">Without rails the EMI cannot process payments. The sponsor-bank relationship is consistently the highest-impact single point of failure for non-direct-participant EMIs. Operational resilience plans must explicitly address it.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q6</div>
+            <div class="quiz-q-text">Strong Customer Authentication under PSRs 2017 requires authentication using at least:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">One factor from any category.</button>
+              <button class="quiz-option" data-key="b">Two factors from at least two of the three categories (knowledge, possession, inherence).</button>
+              <button class="quiz-option" data-key="c">Three factors from three different categories.</button>
+              <button class="quiz-option" data-key="d">Biometric authentication only.</button>
+            </div>
+            <div class="quiz-feedback">Two factors from two of three categories. A PIN + a card is two factors (knowledge + possession); a PIN + a password is one factor (both knowledge). Biometric on a phone is increasingly the most common second factor.</div>
+          </div>
+
+        </div>
+
+        <button id="module-complete-btn" class="complete-btn" data-module="8">Mark module complete</button>
+      </div>
+    </section>
+
+    <nav class="module-nav">
+      <a href="week-7.html"><span class="nav-label">← Previous</span><span class="nav-title">Week 7 · Complaints · APP fraud</span></a>
+      <a href="week-9.html" class="nav-next"><span class="nav-label">Next →</span><span class="nav-title">Week 9 · Prudential reporting</span></a>
+    </nav>
+
+  </div>
+</main>
+
+<script src="../js/progress.js"></script>
+</body>
+</html>

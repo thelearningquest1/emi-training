@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 03 · Getting authorised — EMI Compliance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="../index.html" class="brand"><span class="brand-mark">EMI</span><span class="brand-text">Compliance Practitioner</span></a>
+    <div class="topnav-right"><span id="progress-pill" class="progress-pill">0 / 13 modules</span><button id="reset-btn" class="reset-btn">reset</button></div>
+  </div>
+</nav>
+
+<main class="module-page">
+  <div class="module-page-inner">
+
+    <div class="module-breadcrumb"><a href="../index.html">Roadmap</a><span>›</span><span>Week 03</span></div>
+
+    <header class="module-header">
+      <div class="module-eyebrow">Phase 1 · Foundations · Week 3</div>
+      <h1 class="module-title">Getting <em>authorised.</em></h1>
+      <p class="module-summary">How the FCA decides whether to authorise an EMI — and what your team has to evidence to convince them. Capital, governance, safeguarding methodology, and the fit-and-proper standards that have ended careers.</p>
+      <div class="module-meta">
+        <div class="module-meta-item"><strong>Time</strong>6–8 hours</div>
+        <div class="module-meta-item"><strong>Builds on</strong>Week 2</div>
+      </div>
+    </header>
+
+    <div id="audio-player" class="audio-player">
+      <span class="audio-icon">♪</span><span class="audio-label">Listen</span>
+      <button id="audio-play" class="audio-btn">Play</button>
+      <button id="audio-stop" class="audio-btn audio-btn-secondary">Stop</button>
+      <span id="audio-status" class="audio-status">Ready</span>
+    </div>
+
+    <!-- STEP 1 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">1</span><h2 class="step-title">See it first.</h2></div>
+      <div class="step-content">
+        <p class="lede">EMI authorisation takes 6–18 months and is the most heavily scrutinised type of payment-services application the FCA handles. Most applications fail on the first pass — not because the firm is unsuitable, but because the safeguarding methodology and capital calculations don't convince the case officer.</p>
+
+        <div class="diagram-wrap">
+          <svg width="100%" viewBox="0 0 720 480" role="img" xmlns="http://www.w3.org/2000/svg">
+            <title>The seven conditions for EMI authorisation</title>
+            <desc>Seven boxes showing the FCA's threshold conditions for authorising an EMI.</desc>
+
+            <text x="360" y="32" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#8f4f0e" letter-spacing="0.1em">EMRs 2011 · CONDITIONS FOR AUTHORISATION</text>
+
+            <rect x="40" y="60" width="200" height="100" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="60" y="86" font-family="Fraunces, serif" font-size="18" font-style="italic" fill="#c8741c">01</text>
+            <text x="100" y="86" font-family="Fraunces, serif" font-size="15" fill="#1a1f2e">Initial capital</text>
+            <text x="60" y="110" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">€350,000 minimum</text>
+            <text x="60" y="128" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">held in liquid form</text>
+            <text x="60" y="146" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">at authorisation</text>
+
+            <rect x="260" y="60" width="200" height="100" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="280" y="86" font-family="Fraunces, serif" font-size="18" font-style="italic" fill="#c8741c">02</text>
+            <text x="320" y="86" font-family="Fraunces, serif" font-size="15" fill="#1a1f2e">Ongoing own funds</text>
+            <text x="280" y="110" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">Method A, B, C or D</text>
+            <text x="280" y="128" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">scaled to e-money</text>
+            <text x="280" y="146" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">float &amp; payment volumes</text>
+
+            <rect x="480" y="60" width="200" height="100" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="500" y="86" font-family="Fraunces, serif" font-size="18" font-style="italic" fill="#c8741c">03</text>
+            <text x="540" y="86" font-family="Fraunces, serif" font-size="15" fill="#1a1f2e">Safeguarding plan</text>
+            <text x="500" y="110" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">Day-1 ready</text>
+            <text x="500" y="128" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">CASS 15 compliant</text>
+            <text x="500" y="146" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">where it bites</text>
+
+            <rect x="40" y="180" width="200" height="100" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="60" y="206" font-family="Fraunces, serif" font-size="18" font-style="italic" fill="#c8741c">04</text>
+            <text x="100" y="206" font-family="Fraunces, serif" font-size="15" fill="#1a1f2e">Governance</text>
+            <text x="60" y="230" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">Board, committees,</text>
+            <text x="60" y="248" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">three lines of defence,</text>
+            <text x="60" y="266" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">internal controls</text>
+
+            <rect x="260" y="180" width="200" height="100" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="280" y="206" font-family="Fraunces, serif" font-size="18" font-style="italic" fill="#c8741c">05</text>
+            <text x="320" y="206" font-family="Fraunces, serif" font-size="15" fill="#1a1f2e">Fit &amp; proper</text>
+            <text x="280" y="230" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">Directors and key staff</text>
+            <text x="280" y="248" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">honest, competent,</text>
+            <text x="280" y="266" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">financially sound</text>
+
+            <rect x="480" y="180" width="200" height="100" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="500" y="206" font-family="Fraunces, serif" font-size="18" font-style="italic" fill="#c8741c">06</text>
+            <text x="540" y="206" font-family="Fraunces, serif" font-size="15" fill="#1a1f2e">Qualifying holders</text>
+            <text x="500" y="230" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">Anyone with ≥10%</text>
+            <text x="500" y="248" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">checked against</text>
+            <text x="500" y="266" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">same standards</text>
+
+            <rect x="150" y="300" width="420" height="100" rx="6" fill="#1a1f2e" stroke="#1a1f2e" stroke-width="0.5"/>
+            <text x="170" y="326" font-family="Fraunces, serif" font-size="18" font-style="italic" fill="#f5efe6">07</text>
+            <text x="210" y="326" font-family="Fraunces, serif" font-size="15" fill="#f5efe6">AML &amp; financial crime framework</text>
+            <text x="170" y="350" font-family="Inter, sans-serif" font-size="12" fill="#d9cfbb">MLRO appointed · CDD / EDD procedures documented</text>
+            <text x="170" y="368" font-family="Inter, sans-serif" font-size="12" fill="#d9cfbb">Sanctions screening tooling identified · SARs process ready</text>
+            <text x="170" y="386" font-family="Inter, sans-serif" font-size="12" fill="#d9cfbb">Business-wide risk assessment complete</text>
+
+            <text x="360" y="440" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="14" fill="#5e6478">All seven must convince a sceptical case officer. Inadequacy in any one</text>
+            <text x="360" y="458" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="14" fill="#5e6478">triggers an information request — and most applications get 2–4 rounds.</text>
+          </svg>
+          <div class="diagram-caption">Diagram 1 — The seven things you must evidence to be authorised</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">2</span><h2 class="step-title">Capital — initial and ongoing.</h2></div>
+      <div class="step-content">
+        <p>Capital is the cushion the firm has between its current financial state and insolvency. For an EMI it serves a specific purpose: even with safeguarding done perfectly, there are still expenses the firm has to meet (staff, suppliers, regulatory fees) and if those can't be paid, the firm fails and customer funds become hard to access. Capital is the buffer that keeps the lights on.</p>
+
+        <h3>Initial capital — €350,000</h3>
+        <p>EMRs 2011 reg 19 requires an AEMI to hold at least €350,000 of initial capital at the time of authorisation. This must be paid-up, unencumbered, and held in liquid form. The FCA expects this capital to be visible and provable — bank statements, contemporaneous evidence — at the moment of authorisation. Capital cannot be borrowed from a parent company against a guarantee that evaporates if things go wrong.</p>
+
+        <h3>Ongoing own funds — the four methods</h3>
+        <p>Once authorised, an EMI must continually hold "own funds" (equity-like capital) at or above whichever figure is higher: the initial capital, or the amount calculated under one of four methods. The FCA's Approach Document and EMRs reg 19 set these out. As a compliance practitioner, you don't need to be able to do the maths in your head — but you must know which method your firm uses and broadly what it produces.</p>
+
+        <table class="data-table">
+          <thead><tr><th>Method</th><th>What it covers</th><th>Roughly how it works</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Method A</strong></td><td>The e-money issuance side</td><td>2% of average outstanding e-money. So €100m float = €2m own funds.</td></tr>
+            <tr><td><strong>Methods B, C</strong></td><td>The payment services side (when material)</td><td>Scale-based on payment volumes, with declining-rate brackets.</td></tr>
+            <tr><td><strong>Method D</strong></td><td>Alternative if the others don't fit (rare)</td><td>Bespoke calculation agreed with the FCA.</td></tr>
+          </tbody>
+        </table>
+
+        <p>The general rule: take the higher of Method A and (B or C), as relevant. The own funds requirement scales with the business — as e-money float grows, own funds must grow with it. The compliance/finance team monitors this monthly and reports it through the regulatory return.</p>
+
+        <h3>What counts as "own funds"</h3>
+        <ul>
+          <li>Common Equity Tier 1 capital (broadly: paid-up share capital plus retained earnings).</li>
+          <li>Other capital instruments may count up to specified caps.</li>
+          <li>Goodwill and other intangibles are deducted.</li>
+          <li>Material holdings in financial firms are deducted.</li>
+        </ul>
+
+        <p>This terminology comes from the bank prudential framework (CRR / CRD). EMIs use a simplified version, but the language is the same. The FCA Approach Document chapter on capital is worth printing out and keeping on your desk.</p>
+      </div>
+    </section>
+
+    <!-- STEP 3 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">3</span><h2 class="step-title">Fit and proper — the test that ends careers.</h2></div>
+      <div class="step-content">
+        <p>Every director, every senior manager, and every qualifying holder (10%+ owner) of an EMI must be "fit and proper". The FCA assesses this at authorisation and then continually thereafter. A finding that someone is no longer fit and proper can end their financial-services career.</p>
+
+        <h3>The three limbs of fitness and propriety</h3>
+        <ol>
+          <li><strong>Honesty, integrity and reputation.</strong> Has the person been convicted of dishonesty offences? Disqualified as a director? Involved in regulatory enforcement? Misled the FCA in the past? Failed to declare a material interest? Even tax-related conduct counts — see Käärmann below.</li>
+          <li><strong>Competence and capability.</strong> Does the person have the knowledge and experience to do the role? A head of compliance with no compliance experience is a problem. A finance director who can't explain own funds calculations is a problem.</li>
+          <li><strong>Financial soundness.</strong> Is the person bankrupt? Subject to County Court Judgments? Compulsively gambling away their salary?</li>
+        </ol>
+
+        <h3>The Käärmann case — fit and proper, properly applied</h3>
+        <p>In 2024, the FCA fined Kristo Käärmann, CEO of Wise, £350,000 for failing to meet fit-and-proper standards. The conduct? He deliberately failed to file his personal tax returns, resulting in a £365,000 HMRC penalty. He did not disclose this to Wise's board or to the FCA. The FCA's finding: a CEO who deliberately failed to comply with his personal tax obligations and didn't disclose the HMRC penalty falls short of the integrity required of senior financial-services leaders. Käärmann remained as CEO, but the precedent stands. The FCA's 2026 Enforcement Watch flagged senior-level integrity as a continuing supervisory focus.</p>
+
+        <div class="callout">
+          <div class="callout-title">The lesson</div>
+          <p>Fit and proper is not just about old criminal records. It applies to <em>current ongoing conduct</em>. A senior person whose private affairs would embarrass the firm — and who does not disclose them — is, by FCA standards, not fit and proper. As a compliance practitioner you'll be expected to run periodic fit-and-proper checks, and to escalate if you find issues. This is uncomfortable work; it is also non-negotiable.</p>
+        </div>
+
+        <h3>Qualifying holders — the 10% threshold</h3>
+        <p>Anyone holding 10% or more of the EMI's capital or voting rights — or who can exercise significant influence even below that level — must complete a fit-and-proper questionnaire as part of authorisation. The FCA wants to know who actually controls the firm. Complex ownership structures involving offshore vehicles, nominee shareholders, or trusts make this harder, and applications with such structures are scrutinised harder.</p>
+      </div>
+    </section>
+
+    <!-- STEP 4 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">4</span><h2 class="step-title">Apply · the application pathway in practice.</h2></div>
+      <div class="step-content">
+        <p>For the Intuit Ltd exercise this week: imagine you're tasked with leading Intuit's EMI authorisation application from scratch. Below is the actual sequence of work. Walk through it and identify which steps you'd lead, which you'd delegate, and which would be hardest to evidence.</p>
+
+        <ol>
+          <li><strong>Pre-application engagement (months -6 to -3).</strong> Request a pre-application meeting with the FCA. This is not mandatory but signals seriousness. Brief them on the business model, expected float trajectory, governance structure. Their feedback shapes the application.</li>
+          <li><strong>Application drafting (months -3 to 0).</strong> Complete the FCA Connect application. The substantive content includes:
+            <ul>
+              <li>Business plan with three-year financial projections</li>
+              <li>Detailed safeguarding methodology with day-1 reconciliation process</li>
+              <li>Capital adequacy calculations using Method A (and B/C if relevant)</li>
+              <li>Governance map: board, committees, three lines of defence, MLRO, head of compliance</li>
+              <li>Fit-and-proper forms for every director, senior manager, qualifying holder</li>
+              <li>Detailed AML risk assessment and procedures manual</li>
+              <li>Operational resilience and IT architecture overview</li>
+              <li>Outsourcing register and third-party risk assessments</li>
+              <li>Customer terms, complaints procedure, vulnerability policy</li>
+            </ul>
+          </li>
+          <li><strong>Submission and fee (month 0).</strong> Pay the application fee (a few thousand pounds — non-refundable). The FCA will not begin substantive work until the fee clears.</li>
+          <li><strong>"Application complete" assessment (months 1–2).</strong> The FCA decides whether the application is materially complete. The 3-month statutory clock only starts running once it is. Most applications get sent back as "incomplete" at this stage with a long list of additional questions.</li>
+          <li><strong>Information requests (months 2–12, in rounds).</strong> The FCA asks questions, the firm responds within 20 working days, then the FCA asks more questions. Typically 2–4 rounds for a clean application; more if there are issues. Each round adds 6–8 weeks.</li>
+          <li><strong>Decision (months 6–18 typical, statutory max 12 months from complete).</strong> Authorisation granted, with or without conditions, or refused. Conditions are common — e.g. a cap on monthly e-money issuance for the first year.</li>
+          <li><strong>Day-1 readiness (1–3 months post-authorisation).</strong> Set up safeguarding accounts at credit institutions, activate banking-as-a-service / sponsor bank relationships, finalise customer-facing materials, begin regulated activity.</li>
+        </ol>
+
+        <h3>Why applications fail</h3>
+        <p>Practitioners and FCA case officers consistently cite the same reasons:</p>
+        <ul>
+          <li><strong>Safeguarding methodology not credible.</strong> Vague description; no real calculation of how the e-money float is computed; no clear reconciliation process; safeguarding account not yet open. This is the single biggest reason.</li>
+          <li><strong>Financial projections unrealistic.</strong> Hockey-stick growth that doesn't match the team and capital actually available; revenue projections that don't translate into own funds adequacy.</li>
+          <li><strong>Governance theatre.</strong> Org charts that show committees and policies, but no evidence of how they actually work or who really makes decisions.</li>
+          <li><strong>Outsourcing gaps.</strong> Critical IT or operational services outsourced without a proper outsourcing agreement, exit plan, or oversight.</li>
+          <li><strong>AML framework copied from a template.</strong> Risk assessment that doesn't reflect the actual business — high-risk customer segments not addressed, geographic risk profile mismatched.</li>
+        </ul>
+
+        <div class="callout">
+          <div class="callout-title">Intuit Ltd exercise</div>
+          <p>Write down the three application steps you think would be <em>hardest</em> to evidence for Intuit Ltd specifically — given that Intuit is primarily an accounting-software company moving into payments. (Hint: the governance step is harder than it looks when the business already exists for non-regulated reasons; outsourcing is harder when key services run on shared Intuit infrastructure.) Save this. We'll revisit in Week 12.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 5 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">5</span><h2 class="step-title">Test yourself.</h2></div>
+      <div class="step-content">
+        <p>Six questions.</p>
+        <div class="quiz">
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q1</div>
+            <div class="quiz-q-text">The minimum initial capital requirement for an Authorised EMI is:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">€125,000</button>
+              <button class="quiz-option" data-key="b">€350,000</button>
+              <button class="quiz-option" data-key="c">£500,000</button>
+              <button class="quiz-option" data-key="d">2% of expected first-year float</button>
+            </div>
+            <div class="quiz-feedback">€350,000 is set in EMRs 2011 reg 19. €125k is a payment institution threshold; £500k is a number you may have seen quoted for banking applications. The 2% figure is ongoing Method A own funds, not initial capital.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q2</div>
+            <div class="quiz-q-text">An EMI's average outstanding e-money over a year is €200m. Using Method A, what is its ongoing own funds requirement (ignoring the initial capital floor)?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">€4m</button>
+              <button class="quiz-option" data-key="b">€350,000</button>
+              <button class="quiz-option" data-key="c">€2m</button>
+              <button class="quiz-option" data-key="d">€20m</button>
+            </div>
+            <div class="quiz-feedback">Method A = 2% of average outstanding e-money. 2% × €200m = €4m. This must be the higher figure compared with the €350k initial-capital floor, so €4m is the binding requirement.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q3</div>
+            <div class="quiz-q-text">What is the single most common reason EMI applications fail or get severely delayed?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Insufficient initial capital.</button>
+              <button class="quiz-option" data-key="b">Directors with criminal records.</button>
+              <button class="quiz-option" data-key="c">Wrong choice of own funds method.</button>
+              <button class="quiz-option" data-key="d">Inadequate safeguarding methodology — vague descriptions, no real reconciliation plan, accounts not yet in place.</button>
+            </div>
+            <div class="quiz-feedback">Both the FCA and applicant lawyers say the same thing: safeguarding is the most scrutinised area and the most common failure point. Under PS25/12 / CASS 15 this scrutiny has only intensified — see Week 4.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q4</div>
+            <div class="quiz-q-text">The CEO of an FCA-authorised firm fails to file three years of personal tax returns. They are not prosecuted, but HMRC fines them. Are they still fit and proper?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Yes — tax matters are private and don't affect fitness and propriety.</button>
+              <button class="quiz-option" data-key="b">Yes — only criminal convictions affect fit and proper.</button>
+              <button class="quiz-option" data-key="c">No — deliberate failure to comply with personal tax obligations falls short of the integrity standards. This is the Käärmann precedent.</button>
+              <button class="quiz-option" data-key="d">It depends on the size of the HMRC penalty.</button>
+            </div>
+            <div class="quiz-feedback">The 2024 FCA action against the Wise CEO established this clearly. Fit and proper extends to private financial conduct that demonstrates a lack of integrity. The non-disclosure of the HMRC penalty to the firm and the FCA also counted heavily against him.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q5</div>
+            <div class="quiz-q-text">Who in an EMI's ownership structure must complete fit-and-proper questionnaires?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">All shareholders.</button>
+              <button class="quiz-option" data-key="b">Anyone holding 10% or more of the capital or voting rights, or able to exercise significant influence.</button>
+              <button class="quiz-option" data-key="c">Only the majority shareholder.</button>
+              <button class="quiz-option" data-key="d">Only individuals — corporate shareholders are exempt.</button>
+            </div>
+            <div class="quiz-feedback">10% is the "qualifying holding" threshold. The FCA also catches anyone with significant influence below 10%, which is what complex offshore or nominee structures often try to avoid. Corporate qualifying holders are not exempt — the questionnaire applies to them too.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q6</div>
+            <div class="quiz-q-text">A well-prepared EMI application is submitted on 1 January. The FCA accepts it as "complete" on 1 April. By when must the FCA make a decision?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">1 April + 3 months = 1 July.</button>
+              <button class="quiz-option" data-key="b">1 January + 12 months = 1 January next year.</button>
+              <button class="quiz-option" data-key="c">1 April + 18 months.</button>
+              <button class="quiz-option" data-key="d">1 April + 12 months = 1 April next year (statutory max from acceptance as complete).</button>
+            </div>
+            <div class="quiz-feedback">The statutory maximum is 12 months from the date the application is deemed complete (not the date of submission). In practice EMI applications often run to the full 12 months because the case officer's information requests are themselves what triggers the assessment work.</div>
+          </div>
+
+        </div>
+
+        <button id="module-complete-btn" class="complete-btn" data-module="3">Mark module complete</button>
+      </div>
+    </section>
+
+    <nav class="module-nav">
+      <a href="week-2.html"><span class="nav-label">← Previous</span><span class="nav-title">Week 2 · EMI · PI · Bank</span></a>
+      <a href="week-4.html" class="nav-next"><span class="nav-label">Next →</span><span class="nav-title">Week 4 · Safeguarding</span></a>
+    </nav>
+
+  </div>
+</main>
+
+<script src="../js/progress.js"></script>
+</body>
+</html>

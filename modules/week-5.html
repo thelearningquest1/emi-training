@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 05 · Financial crime · AML — EMI Compliance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="../index.html" class="brand"><span class="brand-mark">EMI</span><span class="brand-text">Compliance Practitioner</span></a>
+    <div class="topnav-right"><span id="progress-pill" class="progress-pill">0 / 13 modules</span><button id="reset-btn" class="reset-btn">reset</button></div>
+  </div>
+</nav>
+
+<main class="module-page">
+  <div class="module-page-inner">
+
+    <div class="module-breadcrumb"><a href="../index.html">Roadmap</a><span>›</span><span>Week 05</span></div>
+
+    <header class="module-header">
+      <div class="module-eyebrow">Phase 2 · Core regulation · Week 5</div>
+      <h1 class="module-title">Financial crime · <em>AML.</em></h1>
+      <p class="module-summary">The Money Laundering Regulations 2017, JMLSG guidance, customer due diligence and enhanced due diligence, sanctions screening, suspicious activity reports, transaction monitoring. The single largest source of FCA enforcement against payment firms.</p>
+      <div class="module-meta">
+        <div class="module-meta-item"><strong>Time</strong>8–10 hours</div>
+        <div class="module-meta-item"><strong>Builds on</strong>Week 4</div>
+      </div>
+    </header>
+
+    <div id="audio-player" class="audio-player">
+      <span class="audio-icon">♪</span><span class="audio-label">Listen</span>
+      <button id="audio-play" class="audio-btn">Play</button>
+      <button id="audio-stop" class="audio-btn audio-btn-secondary">Stop</button>
+      <span id="audio-status" class="audio-status">Ready</span>
+    </div>
+
+    <!-- STEP 1 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">1</span><h2 class="step-title">See it first.</h2></div>
+      <div class="step-content">
+        <p class="lede">Money laundering is the process of disguising the origins of criminally-obtained funds. The UK's regime makes regulated firms responsible for not <em>facilitating</em> it — even unintentionally. EMIs are particularly exposed because they move money fast, internationally, and often for thinly-vetted customers. The financial crime control framework is the second-largest investment after safeguarding.</p>
+
+        <div class="diagram-wrap">
+          <svg width="100%" viewBox="0 0 720 460" role="img" xmlns="http://www.w3.org/2000/svg">
+            <title>The three stages of money laundering</title>
+            <desc>Placement, layering, integration — the classic laundering cycle.</desc>
+
+            <defs>
+              <marker id="arrML" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M2 1 L8 5 L2 9" fill="none" stroke="#a83a1e" stroke-width="1.5" stroke-linecap="round"/>
+              </marker>
+            </defs>
+
+            <text x="360" y="32" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#8f4f0e" letter-spacing="0.1em">THE THREE STAGES OF MONEY LAUNDERING</text>
+
+            <!-- Stage 1: Placement -->
+            <rect x="40" y="80" width="200" height="160" rx="8" fill="#fbf7f0" stroke="#a83a1e" stroke-width="0.8"/>
+            <text x="60" y="106" font-family="Fraunces, serif" font-size="20" font-style="italic" fill="#a83a1e">01</text>
+            <text x="100" y="106" font-family="Fraunces, serif" font-size="17" fill="#1a1f2e">Placement</text>
+            <line x1="60" y1="120" x2="220" y2="120" stroke="#b8ab90" stroke-width="0.3"/>
+            <text x="60" y="146" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">Get criminal cash</text>
+            <text x="60" y="164" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">into the financial system.</text>
+            <text x="60" y="194" font-family="Inter, sans-serif" font-size="11" fill="#8a8a85">EMI risk: account funding</text>
+            <text x="60" y="212" font-family="Inter, sans-serif" font-size="11" fill="#8a8a85">via cards purchased</text>
+            <text x="60" y="230" font-family="Inter, sans-serif" font-size="11" fill="#8a8a85">with dirty cash.</text>
+
+            <!-- Stage 2: Layering -->
+            <rect x="260" y="80" width="200" height="160" rx="8" fill="#fbf7f0" stroke="#a83a1e" stroke-width="0.8"/>
+            <text x="280" y="106" font-family="Fraunces, serif" font-size="20" font-style="italic" fill="#a83a1e">02</text>
+            <text x="320" y="106" font-family="Fraunces, serif" font-size="17" fill="#1a1f2e">Layering</text>
+            <line x1="280" y1="120" x2="440" y2="120" stroke="#b8ab90" stroke-width="0.3"/>
+            <text x="280" y="146" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">Move money through</text>
+            <text x="280" y="164" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">layers to obscure origin.</text>
+            <text x="280" y="194" font-family="Inter, sans-serif" font-size="11" fill="#8a8a85">EMI risk: this is the</text>
+            <text x="280" y="212" font-family="Inter, sans-serif" font-size="11" fill="#8a8a85">main exposure. Rapid</text>
+            <text x="280" y="230" font-family="Inter, sans-serif" font-size="11" fill="#8a8a85">cross-border transfers.</text>
+
+            <!-- Stage 3: Integration -->
+            <rect x="480" y="80" width="200" height="160" rx="8" fill="#fbf7f0" stroke="#a83a1e" stroke-width="0.8"/>
+            <text x="500" y="106" font-family="Fraunces, serif" font-size="20" font-style="italic" fill="#a83a1e">03</text>
+            <text x="540" y="106" font-family="Fraunces, serif" font-size="17" fill="#1a1f2e">Integration</text>
+            <line x1="500" y1="120" x2="660" y2="120" stroke="#b8ab90" stroke-width="0.3"/>
+            <text x="500" y="146" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">Re-enter the legitimate</text>
+            <text x="500" y="164" font-family="Inter, sans-serif" font-size="12" fill="#5e6478">economy as "clean" funds.</text>
+            <text x="500" y="194" font-family="Inter, sans-serif" font-size="11" fill="#8a8a85">EMI risk: outbound to</text>
+            <text x="500" y="212" font-family="Inter, sans-serif" font-size="11" fill="#8a8a85">property, businesses,</text>
+            <text x="500" y="230" font-family="Inter, sans-serif" font-size="11" fill="#8a8a85">investments.</text>
+
+            <line x1="240" y1="160" x2="259" y2="160" stroke="#a83a1e" stroke-width="1.5" marker-end="url(#arrML)"/>
+            <line x1="460" y1="160" x2="479" y2="160" stroke="#a83a1e" stroke-width="1.5" marker-end="url(#arrML)"/>
+
+            <!-- Defences -->
+            <text x="360" y="290" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#4a6741" letter-spacing="0.1em">EMI's DEFENCES</text>
+
+            <rect x="40" y="310" width="200" height="100" rx="6" fill="#fbf7f0" stroke="#4a6741" stroke-width="0.6"/>
+            <text x="140" y="338" text-anchor="middle" font-family="Fraunces, serif" font-size="15" fill="#1a1f2e">CDD at onboarding</text>
+            <text x="140" y="360" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Know who you're dealing with.</text>
+            <text x="140" y="378" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Stop placement risk.</text>
+
+            <rect x="260" y="310" width="200" height="100" rx="6" fill="#fbf7f0" stroke="#4a6741" stroke-width="0.6"/>
+            <text x="360" y="338" text-anchor="middle" font-family="Fraunces, serif" font-size="15" fill="#1a1f2e">Transaction monitoring</text>
+            <text x="360" y="360" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Watch for the patterns.</text>
+            <text x="360" y="378" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Catch layering.</text>
+
+            <rect x="480" y="310" width="200" height="100" rx="6" fill="#fbf7f0" stroke="#4a6741" stroke-width="0.6"/>
+            <text x="580" y="338" text-anchor="middle" font-family="Fraunces, serif" font-size="15" fill="#1a1f2e">SARs &amp; freezes</text>
+            <text x="580" y="360" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">Report to NCA;</text>
+            <text x="580" y="378" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">block onward flow.</text>
+          </svg>
+          <div class="diagram-caption">Diagram 1 — Three stages of laundering, three layers of defence</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">2</span><h2 class="step-title">The framework.</h2></div>
+      <div class="step-content">
+
+        <h3>The Money Laundering Regulations 2017 (MLRs)</h3>
+        <p>The MLRs are the primary UK source of AML obligations for regulated firms. They implement the EU's Fourth and Fifth Money Laundering Directives (with post-Brexit UK amendments). Their structure:</p>
+        <ul>
+          <li><strong>Part 2 — Risk assessment.</strong> The firm must conduct a written, ongoing business-wide risk assessment of its money-laundering exposure.</li>
+          <li><strong>Part 3 — Customer due diligence.</strong> Identify and verify customers and beneficial owners. Apply enhanced due diligence where risk is higher.</li>
+          <li><strong>Part 4 — Reliance, record keeping, training.</strong> Keep records for at least 5 years; train all relevant staff.</li>
+          <li><strong>Part 5 — Internal controls.</strong> Appoint a nominated officer (MLRO); maintain policies and procedures.</li>
+          <li><strong>Part 7 — Information requirements.</strong> Beneficial ownership of legal entities.</li>
+        </ul>
+
+        <h3>JMLSG Guidance — the practical translation</h3>
+        <p>The Joint Money Laundering Steering Group (JMLSG) publishes industry guidance interpreting how the MLRs apply in practice. Section 3 of Part II is the sector guidance for payment services and e-money. The FCA treats JMLSG as the de facto operational standard — firms that depart from JMLSG without good reason are vulnerable in supervisory engagement.</p>
+
+        <h3>Other key sources</h3>
+        <ul>
+          <li><strong>Proceeds of Crime Act 2002 (POCA)</strong> — criminalises specific money-laundering acts. Creates the Suspicious Activity Report regime (sections 330, 331, 338).</li>
+          <li><strong>Terrorism Act 2000</strong> — terrorism-financing offences and reporting duties.</li>
+          <li><strong>Sanctions and Anti-Money Laundering Act 2018 (SAMLA)</strong> — the UK sanctions framework.</li>
+          <li><strong>OFSI</strong> (Office of Financial Sanctions Implementation in HM Treasury) — maintains the UK Sanctions List and supervises compliance.</li>
+          <li><strong>FCA Handbook SYSC 6.3</strong> — systems and controls for financial crime.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STEP 3 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">3</span><h2 class="step-title">CDD, EDD, SARs — the day-to-day.</h2></div>
+      <div class="step-content">
+
+        <h3>Customer due diligence (CDD)</h3>
+        <p>Before establishing a business relationship — and at appropriate points thereafter — the firm must:</p>
+        <ul>
+          <li>Identify the customer (their name, DOB, address).</li>
+          <li>Verify that identity from reliable, independent sources (passport, driving licence, electronic ID verification).</li>
+          <li>Identify beneficial owners (for legal entities, anyone owning more than 25% or otherwise controlling the entity).</li>
+          <li>Obtain information on the purpose and intended nature of the relationship.</li>
+        </ul>
+
+        <p>For an EMI onboarding a personal customer via the app, this typically means: name + DOB + address (provided in the form), plus a photo of an ID document + a selfie cross-checked against the document, all run through an electronic verification service. For business customers, it means corporate documents, beneficial owners, sometimes director references.</p>
+
+        <h3>Enhanced due diligence (EDD)</h3>
+        <p>EDD applies whenever the risk is higher. The MLRs identify mandatory EDD scenarios and the firm's own risk assessment will identify additional ones. Standard mandatory triggers:</p>
+        <ul>
+          <li>Customer is established in a high-risk third country.</li>
+          <li>Customer is a Politically Exposed Person (PEP), their family member or close associate.</li>
+          <li>Correspondent banking relationships.</li>
+          <li>Complex or unusually large transactions with no apparent economic purpose.</li>
+          <li>Customer presents anonymity risks (e.g. provided documents look manipulated).</li>
+        </ul>
+
+        <p>EDD typically means: additional verification, source-of-funds checks, source-of-wealth checks (especially for PEPs), senior management approval to establish/continue the relationship, ongoing enhanced monitoring.</p>
+
+        <h3>Transaction monitoring</h3>
+        <p>The firm must monitor transactions for patterns inconsistent with the customer's known profile. This is largely automated — rules engines flag transactions matching patterns like:</p>
+        <ul>
+          <li>Sudden large inflows from new counterparties.</li>
+          <li>Rapid pass-through (money in, money straight out to a different jurisdiction).</li>
+          <li>Structuring (multiple sub-threshold deposits that together would have triggered higher CDD).</li>
+          <li>Transactions to/from high-risk jurisdictions.</li>
+          <li>Customer behaviour suddenly inconsistent with their declared profile.</li>
+        </ul>
+
+        <p>Alerts are reviewed by a financial-crime analyst, escalated where necessary, and may result in further investigation, customer outreach, account suspension, or a Suspicious Activity Report.</p>
+
+        <h3>Suspicious Activity Reports (SARs)</h3>
+        <p>If at any point an employee knows or suspects (or has reasonable grounds to suspect) money laundering, they must internally report to the firm's nominated officer (the MLRO). If the MLRO agrees the suspicion is reasonable, an external SAR is filed with the National Crime Agency (NCA) under POCA section 330–331.</p>
+
+        <p>Crucially: <strong>do not tip off the customer.</strong> POCA section 333A makes it an offence to disclose information that might prejudice an investigation. This means you cannot tell a customer their account has been frozen because of a SAR; you must use a permitted form of words ("our review is ongoing").</p>
+
+        <p>The firm should consider whether to seek a Defence Against Money Laundering (DAML) from the NCA — formerly "consent" — before proceeding with a transaction the firm suspects involves criminal property.</p>
+
+        <h3>Sanctions screening</h3>
+        <p>Separate from AML — though often run in the same workflow — the firm must screen customers and transactions against the UK Sanctions List maintained by OFSI. A positive match is not just a SAR matter; it triggers an immediate freezing obligation and reporting to OFSI. Breaching financial sanctions is a criminal offence with strict-liability elements. OFSI imposed several multi-million pound penalties on financial firms in 2024–2025.</p>
+      </div>
+    </section>
+
+    <!-- STEP 4 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">4</span><h2 class="step-title">Case · Nationwide £44m and what it teaches.</h2></div>
+      <div class="step-content">
+        <p>In December 2025, the FCA fined Nationwide Building Society £44 million for serious weaknesses in financial crime systems and controls, including customer due diligence and ongoing monitoring. Although Nationwide is a building society rather than an EMI, the failings the FCA identified are typical of those it sees across payment firms.</p>
+
+        <h3>What went wrong</h3>
+        <ul>
+          <li>Customer due diligence was performed but the data captured was incomplete or inadequately verified.</li>
+          <li>Ongoing monitoring of transactions did not adequately detect patterns inconsistent with customer profiles.</li>
+          <li>Risk assessments did not properly reflect the actual risk profile of certain customer segments.</li>
+          <li>Internal escalation processes worked, but issues identified were not remediated quickly enough.</li>
+          <li>Governance over financial crime was insufficiently rigorous.</li>
+        </ul>
+
+        <h3>The lessons for EMIs</h3>
+        <ul>
+          <li>The FCA looks at whether your CDD and monitoring <em>actually work</em> in practice, not whether the policies look good on paper. Documentation theatre is not enough.</li>
+          <li>Risk assessments must be calibrated to the actual customer base. An EMI that does material business with high-risk countries cannot have the same risk assessment as one that doesn't.</li>
+          <li>Issues identified internally must be remediated promptly. Letting findings sit is itself a control failure.</li>
+          <li>Boards are expected to be engaged with financial crime, not delegate it entirely to the MLRO.</li>
+        </ul>
+
+        <div class="callout callout-warning">
+          <div class="callout-title">2025–26 enforcement trend</div>
+          <p>The FCA's January 2026 Enforcement Watch confirms financial crime as a core priority for 2025–30. The pipeline of investigations into firms' financial-crime systems is substantial. Expect more multi-million-pound fines, both against firms and increasingly against individual senior managers responsible for financial crime.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 5 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">5</span><h2 class="step-title">Test yourself.</h2></div>
+      <div class="step-content">
+        <p>Six questions.</p>
+        <div class="quiz">
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q1</div>
+            <div class="quiz-q-text">The primary UK regulation imposing customer due diligence requirements on EMIs is:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">EMRs 2011.</button>
+              <button class="quiz-option" data-key="b">Money Laundering Regulations 2017.</button>
+              <button class="quiz-option" data-key="c">Proceeds of Crime Act 2002.</button>
+              <button class="quiz-option" data-key="d">FCA Handbook DISP.</button>
+            </div>
+            <div class="quiz-feedback">The MLRs 2017 set the substantive CDD/EDD requirements. POCA creates the criminal offences and SAR regime. EMRs deal with e-money issuance. DISP is the complaints sourcebook.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q2</div>
+            <div class="quiz-q-text">In a customer's beneficial ownership, the threshold above which an individual must generally be identified is:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">10% ownership or control.</button>
+              <button class="quiz-option" data-key="b">15% ownership or control.</button>
+              <button class="quiz-option" data-key="c">More than 25% ownership or otherwise exercising control.</button>
+              <button class="quiz-option" data-key="d">50%.</button>
+            </div>
+            <div class="quiz-feedback">More than 25% under MLR 5. Note "or otherwise exercising control" — voting trust structures and nominee arrangements that try to dodge the threshold still get caught.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q3</div>
+            <div class="quiz-q-text">A compliance analyst reviewing transactions notices a customer's account suddenly receiving £50,000 from three different countries in a week, then immediately sending it onward to a fourth country, with no apparent commercial rationale. What's the correct response?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Ring the customer and ask for documentation of the trades.</button>
+              <button class="quiz-option" data-key="b">Email the customer a notice that the account is being closed.</button>
+              <button class="quiz-option" data-key="c">Wait to see if the pattern continues before reporting.</button>
+              <button class="quiz-option" data-key="d">Escalate internally to the MLRO immediately; the MLRO will decide whether to file a SAR with the NCA and whether to seek a DAML before any onward processing.</button>
+            </div>
+            <div class="quiz-feedback">Rapid layering with no commercial rationale is a classic alert. Internal escalation comes first. Critically, telling the customer (option A or B) risks tipping off, which is itself a criminal offence under POCA s.333A.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q4</div>
+            <div class="quiz-q-text">A new EMI customer turns out to be a Politically Exposed Person (PEP). What must happen?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Enhanced due diligence must be applied, including source-of-wealth checks and senior management approval to establish/continue the relationship.</button>
+              <button class="quiz-option" data-key="b">The relationship must be terminated.</button>
+              <button class="quiz-option" data-key="c">A SAR must be filed.</button>
+              <button class="quiz-option" data-key="d">Nothing — PEP status alone is not a concern.</button>
+            </div>
+            <div class="quiz-feedback">PEP status is a mandatory EDD trigger under MLRs reg 35. It is not, by itself, a reason to refuse business. The firm must apply EDD, and the relationship must be approved at senior level. Domestic and foreign PEPs are both in scope, though the firm's risk-based response can differ.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q5</div>
+            <div class="quiz-q-text">A customer matches an entry on the UK Sanctions List. The correct first step is to:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">File a SAR with the NCA.</button>
+              <button class="quiz-option" data-key="b">Freeze the funds, report the match to OFSI, and not process any further transactions for the customer without OFSI authorisation.</button>
+              <button class="quiz-option" data-key="c">Politely close the account.</button>
+              <button class="quiz-option" data-key="d">Continue normal service while you investigate.</button>
+            </div>
+            <div class="quiz-feedback">A confirmed sanctions match imposes an immediate freezing obligation under SAMLA and the relevant sanctions regulations. Reporting goes to OFSI (not the NCA — that's the SAR route). Breaching sanctions is a strict-liability criminal offence; processing transactions after a confirmed match exposes the firm and individuals.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q6</div>
+            <div class="quiz-q-text">How long must an EMI generally keep records evidencing CDD?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">1 year.</button>
+              <button class="quiz-option" data-key="b">3 years.</button>
+              <button class="quiz-option" data-key="c">At least 5 years after the end of the business relationship.</button>
+              <button class="quiz-option" data-key="d">Indefinitely.</button>
+            </div>
+            <div class="quiz-feedback">5 years from end of relationship is the MLR 40 standard. Some firms retain longer for operational reasons. The FCA expects clear retention policies and easily-retrievable records during a supervisory visit.</div>
+          </div>
+
+        </div>
+
+        <button id="module-complete-btn" class="complete-btn" data-module="5">Mark module complete</button>
+      </div>
+    </section>
+
+    <nav class="module-nav">
+      <a href="week-4.html"><span class="nav-label">← Previous</span><span class="nav-title">Week 4 · Safeguarding</span></a>
+      <a href="week-6.html" class="nav-next"><span class="nav-label">Next →</span><span class="nav-title">Week 6 · Consumer Duty</span></a>
+    </nav>
+
+  </div>
+</main>
+
+<script src="../js/progress.js"></script>
+</body>
+</html>

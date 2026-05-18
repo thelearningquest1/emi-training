@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 04 · Safeguarding · CASS 15 — EMI Compliance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <a href="../index.html" class="brand"><span class="brand-mark">EMI</span><span class="brand-text">Compliance Practitioner</span></a>
+    <div class="topnav-right"><span id="progress-pill" class="progress-pill">0 / 13 modules</span><button id="reset-btn" class="reset-btn">reset</button></div>
+  </div>
+</nav>
+
+<main class="module-page">
+  <div class="module-page-inner">
+
+    <div class="module-breadcrumb"><a href="../index.html">Roadmap</a><span>›</span><span>Week 04</span></div>
+
+    <header class="module-header">
+      <div class="module-eyebrow">Phase 2 · Core regulation · Week 4</div>
+      <h1 class="module-title">Safeguarding · <em>CASS 15.</em></h1>
+      <p class="module-summary">The single most scrutinised topic in UK EMI compliance in 2026. PS25/12 went live on 7 May 2026, transforming safeguarding from an EMRs duty into a CASS-style regime with daily reconciliation, monthly returns, annual audits and resolution packs. This is the module that, if you only learn one thing, you must learn well.</p>
+      <div class="module-meta">
+        <div class="module-meta-item"><strong>Time</strong>8–10 hours</div>
+        <div class="module-meta-item"><strong>Builds on</strong>Week 3</div>
+      </div>
+    </header>
+
+    <div id="audio-player" class="audio-player">
+      <span class="audio-icon">♪</span><span class="audio-label">Listen</span>
+      <button id="audio-play" class="audio-btn">Play</button>
+      <button id="audio-stop" class="audio-btn audio-btn-secondary">Stop</button>
+      <span id="audio-status" class="audio-status">Ready</span>
+    </div>
+
+    <!-- STEP 1 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">1</span><h2 class="step-title">See it first.</h2></div>
+      <div class="step-content">
+        <p class="lede">Safeguarding is what stops an EMI from being a fancy way to lose other people's money. It is the single regulatory duty that, done badly, destroys customers. Get this right and most other compliance follows. Get this wrong and nothing else matters.</p>
+
+        <div class="diagram-wrap">
+          <svg width="100%" viewBox="0 0 720 480" role="img" xmlns="http://www.w3.org/2000/svg">
+            <title>How safeguarding works in practice</title>
+            <desc>Customer money flows in, is segregated in a safeguarding account at a credit institution, and is reconciled daily.</desc>
+            <defs>
+              <marker id="arrSG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M2 1 L8 5 L2 9" fill="none" stroke="#c8741c" stroke-width="1.5" stroke-linecap="round"/>
+              </marker>
+            </defs>
+
+            <!-- Customer -->
+            <rect x="40" y="60" width="160" height="70" rx="6" fill="#fbf7f0" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="120" y="88" text-anchor="middle" font-family="Fraunces, serif" font-size="16" fill="#1a1f2e">Customer</text>
+            <text x="120" y="108" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">pays £1,000 in</text>
+
+            <!-- EMI Box -->
+            <rect x="240" y="50" width="380" height="240" rx="10" fill="none" stroke="#c8741c" stroke-width="0.8" stroke-dasharray="6 3"/>
+            <text x="260" y="74" font-family="JetBrains Mono, monospace" font-size="10" fill="#8f4f0e" letter-spacing="0.1em">THE EMI</text>
+
+            <!-- EMI ledger -->
+            <rect x="260" y="90" width="160" height="80" rx="6" fill="#ebe3d4" stroke="#b8ab90" stroke-width="0.5"/>
+            <text x="340" y="116" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Customer ledger</text>
+            <text x="340" y="136" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">balance: £1,000</text>
+            <text x="340" y="154" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#5e6478">e-money issued</text>
+
+            <!-- Operating bank account -->
+            <rect x="440" y="90" width="160" height="80" rx="6" fill="#fbf7f0" stroke="#a83a1e" stroke-width="0.8"/>
+            <text x="520" y="116" text-anchor="middle" font-family="Fraunces, serif" font-size="14" fill="#1a1f2e">Operating account</text>
+            <text x="520" y="136" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#a83a1e">EMI's own funds</text>
+            <text x="520" y="154" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#a83a1e">NEVER mix here</text>
+
+            <!-- Reconciliation -->
+            <rect x="260" y="200" width="340" height="60" rx="6" fill="#fbf7f0" stroke="#4a6741" stroke-width="0.8"/>
+            <text x="430" y="225" text-anchor="middle" font-family="Fraunces, serif" font-size="13" fill="#1a1f2e">DAILY RECONCILIATION (CASS 15)</text>
+            <text x="430" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#4a6741">internal records ≡ safeguarding account balance</text>
+
+            <!-- Safeguarding account -->
+            <rect x="240" y="320" width="380" height="80" rx="6" fill="#1a1f2e" stroke="#1a1f2e"/>
+            <text x="430" y="350" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="18" fill="#f5efe6">Safeguarding account</text>
+            <text x="430" y="370" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#d9cfbb">at a credit institution · segregated · acknowledgement letter on file</text>
+            <text x="430" y="388" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" fill="#d9cfbb">balance: £1,000 (the customer's money, ring-fenced)</text>
+
+            <!-- Arrows -->
+            <line x1="200" y1="95" x2="255" y2="125" stroke="#c8741c" stroke-width="1.5" marker-end="url(#arrSG)"/>
+            <text x="195" y="120" font-family="Inter, sans-serif" font-size="10" fill="#8f4f0e">1. payment in</text>
+
+            <line x1="340" y1="170" x2="340" y2="195" stroke="#c8741c" stroke-width="1.2" stroke-dasharray="2 3"/>
+            <line x1="520" y1="170" x2="520" y2="195" stroke="#a83a1e" stroke-width="1.2" stroke-dasharray="2 3"/>
+
+            <line x1="340" y1="260" x2="340" y2="315" stroke="#c8741c" stroke-width="1.5" marker-end="url(#arrSG)"/>
+            <text x="270" y="290" font-family="Inter, sans-serif" font-size="10" fill="#8f4f0e">2. funds segregated</text>
+
+            <text x="360" y="440" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="14" fill="#5e6478">If the EMI fails tomorrow, the safeguarding account is paid out to customers ahead of</text>
+            <text x="360" y="458" text-anchor="middle" font-family="Fraunces, serif" font-style="italic" font-size="14" fill="#5e6478">all other creditors. That's the whole point.</text>
+          </svg>
+          <div class="diagram-caption">Diagram 1 — Safeguarding in practice. The £1,000 has two lives: a ledger entry, and ring-fenced cash.</div>
+        </div>
+
+        <div class="callout">
+          <div class="callout-title">Why this changed in 2026</div>
+          <p>For years, safeguarding requirements lived in EMRs reg 20–22, with relatively light supervision. A series of EMI failures — Ipagoo in 2019 most prominently, where the average shortfall to customers was 65% of what they were owed — convinced the FCA that the old regime was inadequate. PS25/12, published August 2025, went live on 7 May 2026, layering a new CASS 15 chapter onto the existing rules. It imports the strict daily-reconciliation discipline already applied to investment firms' client money — hence the name "CASS 15".</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">2</span><h2 class="step-title">The rules — old and new.</h2></div>
+      <div class="step-content">
+
+        <h3>The original EMRs requirements (still in force)</h3>
+        <p>Under EMRs 2011 regs 20–22, an EMI must safeguard "relevant funds" — funds received in exchange for e-money — by either:</p>
+        <ol>
+          <li><strong>Segregation method.</strong> Place the funds in a separate account at an authorised credit institution (i.e. a bank). The account is identified as a safeguarding account, the bank acknowledges the safeguarding nature in writing, and the funds cannot be used by the EMI for its own purposes.</li>
+          <li><strong>Insurance method.</strong> Cover the funds with an insurance policy or comparable guarantee from a credit institution or insurer. In practice this is almost never used in the UK — the FCA expects firms to use the segregation method.</li>
+        </ol>
+
+        <p>Critical detail: relevant funds must be safeguarded <em>by the end of the business day following receipt</em>. Funds received Monday must be in the safeguarding account by close of Tuesday at the latest. EMIs typically segregate same-day.</p>
+
+        <h3>The PS25/12 "Supplementary Regime" — live since 7 May 2026</h3>
+        <p>This adds the following on top of the EMRs requirements. As a compliance practitioner, this is what you operate against today.</p>
+
+        <h4>1. Daily reconciliation (CASS 15)</h4>
+        <p>Every business day, the EMI must reconcile its <em>internal records</em> of the total e-money float against the <em>safeguarding account balance</em>. Any discrepancy must be investigated and resolved. A material discrepancy must be reported to the FCA. This is identical to the discipline that investment firms have applied to client money for years.</p>
+
+        <h4>2. Reconciliation days defined</h4>
+        <p>Firms must define their "reconciliation days" — typically every UK business day. Cross-border operators with significant non-GBP balances must consider foreign-market closure days when designing the reconciliation schedule, but cannot use that as an excuse to reconcile less frequently overall.</p>
+
+        <h4>3. Monthly returns to the FCA</h4>
+        <p>EMIs must submit a monthly safeguarding return showing the float, the safeguarding balance, the reconciliation outcomes, and any material discrepancies. This sits alongside the existing prudential REP returns. Late submissions are taken seriously.</p>
+
+        <h4>4. Annual safeguarding audit</h4>
+        <p>Where the firm has safeguarded £100,000 or more during the year, an annual independent safeguarding audit is required. The audit must be performed by an audit firm (not a non-audit consultancy). It assesses whether the firm's safeguarding arrangements are operating effectively. The Financial Reporting Council has issued the auditing standard for these audits. Below the £100k threshold, the audit is not mandatory — but very few EMIs of any size fall below it.</p>
+
+        <h4>5. Resolution packs (CASS 10A)</h4>
+        <p>Every EMI must maintain a "resolution pack" — a set of documents that an administrator could use to identify and return customer money quickly in the event of the firm's failure. It must include safeguarding agreements, acknowledgement letters, agent and distributor lists, reconciliation records, and customer-level data. The FCA expects the pack to be retrievable within <strong>48 hours</strong> of a request from an administrator, the FCA, or the Bank of England.</p>
+
+        <h4>6. Board governance</h4>
+        <p>The firm's governing body must receive at least an annual report on CASS 10A compliance. In practice, most firms now report safeguarding to the board quarterly. The board cannot delegate accountability — safeguarding failures are board-level failures.</p>
+
+        <h4>7. Senior manager accountability</h4>
+        <p>A named senior manager must be designated as responsible for safeguarding compliance. This is the person the FCA will ring first if something goes wrong. At many EMIs this is the Chief Risk Officer or Head of Compliance; at smaller firms it may be the CEO or COO.</p>
+
+        <div class="callout callout-warning">
+          <div class="callout-title">The Post-Repeal Regime coming next</div>
+          <p>PS25/12 is described as a "supplementary" regime. A more sweeping "Post-Repeal Regime" is being developed that will eventually replace the EMRs safeguarding rules entirely with a full CASS-style framework. The timing depends on Parliament. For now, focus your energy on PS25/12 compliance.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 3 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">3</span><h2 class="step-title">Case · Ipagoo and the 65% shortfall.</h2></div>
+      <div class="step-content">
+        <p>Ipagoo LLP was a UK EMI that entered administration in July 2019. When the administrators looked at the safeguarding accounts, they found a catastrophic shortfall. Customers were owed approximately €34m. The safeguarded amount was approximately €12m. The shortfall — money customers expected to get back but couldn't — was around 65%.</p>
+
+        <h3>What went wrong</h3>
+        <ul>
+          <li>Ipagoo had operated for years with insufficient safeguarding. Reconciliations had been irregular and inadequate.</li>
+          <li>Customer funds had at various points been intermingled with the firm's own working capital.</li>
+          <li>There was no robust day-by-day calculation of the e-money float; the firm had grown faster than its controls.</li>
+          <li>The administrator subsequently found that EMRs requirements had been breached. But by then it was too late.</li>
+        </ul>
+
+        <h3>The legal aftermath</h3>
+        <p>The Ipagoo administration produced a Court of Appeal judgment (<em>In the matter of Ipagoo LLP</em>, 2022) clarifying how safeguarded funds rank on insolvency under the EMRs. The case settled some ambiguity — but the underlying problem was that, in 2019, there was no daily reconciliation requirement, no annual audit, and no monthly return giving the FCA visibility into how the safeguarded balance was being managed.</p>
+
+        <p>Ipagoo is the case the FCA was thinking about when drafting PS25/12. Every requirement — daily reconciliation, monthly return, annual audit, resolution pack, senior manager accountability — addresses something that went wrong at Ipagoo or in similar failures. Read PS25/12 with Ipagoo in mind and the rules suddenly look obvious.</p>
+
+        <div class="callout">
+          <div class="callout-title">The pattern across EMI failures</div>
+          <p>The Payments Association published an analysis showing that <em>failed EMI firms have an average shortfall of approximately 65% in safeguarded funds</em>. Customers think they have £1,000 protected; on failure, they discover they will get £350 back, eventually, after a long administration. PS25/12 exists specifically to push that average shortfall toward zero.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 4 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">4</span><h2 class="step-title">Apply · Intuit's safeguarding architecture.</h2></div>
+      <div class="step-content">
+        <p>Walk through this design exercise as if you were sitting in a working group at Intuit Ltd next Monday.</p>
+
+        <p>Intuit Ltd (as a hypothetical EMI) operates QuickBooks Pay. Customers — UK SMEs — load funds into a QuickBooks balance and pay suppliers from it. Average outstanding e-money is £150m, peaking at £210m on payday-adjacent days. Funds arrive from customer bank accounts via Faster Payments; outbound payments are also Faster Payments. Some customers hold sub-balances in EUR and USD for invoicing overseas suppliers.</p>
+
+        <h3>Your design choices</h3>
+
+        <h4>Where to hold the safeguarding accounts</h4>
+        <p>The accounts must be at "authorised credit institutions". Practical considerations:</p>
+        <ul>
+          <li><strong>Counterparty risk.</strong> If the safeguarding bank fails, the safeguarded funds are at risk. The FCA expects firms to consider counterparty diversification — spreading the safeguarded amount across more than one credit institution if the float is large.</li>
+          <li><strong>Operational reliability.</strong> The chosen bank must be able to provide daily statements at a granularity that supports your reconciliation. Some smaller banks struggle here.</li>
+          <li><strong>Multi-currency.</strong> EUR and USD balances must be safeguarded in the same currency they're held in. You need GBP, EUR and USD safeguarding accounts.</li>
+        </ul>
+
+        <h4>How to calculate the float each day</h4>
+        <p>This is where most firms come unstuck. Your "internal records" must produce a single, unambiguous number: <em>what is the total e-money outstanding right now?</em> That sounds simple, but consider:</p>
+        <ul>
+          <li>Funds in transit — customer Faster Payments received but not yet reflected in the customer's QuickBooks balance.</li>
+          <li>Funds in transit out — payments authorised but not yet settled with the destination bank.</li>
+          <li>Pending FX conversions where the firm has accepted GBP from the customer but hasn't yet purchased USD to back the customer's USD sub-balance.</li>
+          <li>Failed payments that may bounce back.</li>
+          <li>Customer balances accruing reward cashback that hasn't yet been credited.</li>
+        </ul>
+
+        <p>Each of these is a fork in the methodology. The FCA expects firms to document <em>exactly</em> how each is handled, and to apply that consistently.</p>
+
+        <h4>The reconciliation discipline</h4>
+        <p>By end of each UK business day:</p>
+        <ol>
+          <li>Calculate total internal e-money float as at a defined cut-off time (e.g. 17:00).</li>
+          <li>Pull the safeguarding account balances at the same cut-off (taking into account that banks themselves close cycles at different times).</li>
+          <li>Compare. Investigate any discrepancy.</li>
+          <li>If the safeguarded amount is <em>less</em> than the float: top up immediately from operating funds. If it is more: leave it (over-safeguarding is permitted and prudent).</li>
+          <li>Document the reconciliation outcome.</li>
+          <li>Materially discrepant outcomes trigger an internal escalation and may trigger an FCA notification.</li>
+        </ol>
+
+        <h4>The resolution pack</h4>
+        <p>Build it now. Even though the firm is solvent, you must be able to hand it to an administrator within 48 hours. Contents:</p>
+        <ul>
+          <li>Safeguarding agreement with each bank.</li>
+          <li>Acknowledgement letter from each bank (confirming the safeguarding nature of the account).</li>
+          <li>Daily reconciliation records for the past 6 years (the FCA's retention expectation).</li>
+          <li>Customer-level data showing each customer's claim.</li>
+          <li>Agent and distributor lists.</li>
+          <li>Contact details and access credentials for the banking platforms.</li>
+        </ul>
+
+        <div class="callout">
+          <div class="callout-title">Intuit Ltd exercise — write down</div>
+          <p>For Intuit's £150m float, list the three operational risks you would highlight to the board in your first safeguarding paper. (Hint: think about FX timing, sponsor-bank counterparty concentration, and what happens on a weekend when the safeguarding bank's cycle doesn't align with QuickBooks' real-time transactions.) Save these notes for the Week 12 capstone.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 5 -->
+    <section class="step">
+      <div class="step-header"><span class="step-marker">5</span><h2 class="step-title">Test yourself.</h2></div>
+      <div class="step-content">
+        <p>Six questions on the most important topic in the programme.</p>
+        <div class="quiz">
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q1</div>
+            <div class="quiz-q-text">PS25/12 / CASS 15 went live on:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">7 August 2025 (when published).</button>
+              <button class="quiz-option" data-key="b">7 May 2026.</button>
+              <button class="quiz-option" data-key="c">1 January 2026.</button>
+              <button class="quiz-option" data-key="d">31 March 2027.</button>
+            </div>
+            <div class="quiz-feedback">Published August 2025, nine-month implementation window, live on 7 May 2026. Every UK EMI is now operating under the new regime. Compliance teams across the industry are still embedding the changes.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="a">
+            <div class="quiz-q-num">Q2</div>
+            <div class="quiz-q-text">Under PS25/12, how often must an EMI reconcile its internal records of the e-money float against the safeguarding account?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Every business day.</button>
+              <button class="quiz-option" data-key="b">Every week.</button>
+              <button class="quiz-option" data-key="c">Every month.</button>
+              <button class="quiz-option" data-key="d">Every quarter.</button>
+            </div>
+            <div class="quiz-feedback">Daily — that's the CASS-style discipline being imported. Previously firms could justify weekly or even monthly reconciliation in some cases. The new daily standard is the single biggest operational uplift in PS25/12.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q3</div>
+            <div class="quiz-q-text">When is an annual safeguarding audit required under PS25/12?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Always — regardless of float size.</button>
+              <button class="quiz-option" data-key="b">Only for AEMIs over €5m.</button>
+              <button class="quiz-option" data-key="c">When the firm has safeguarded £100,000 or more during the year.</button>
+              <button class="quiz-option" data-key="d">Only when the FCA specifically requires one.</button>
+            </div>
+            <div class="quiz-feedback">The £100k de minimis threshold was a concession made in PS25/12. In practice almost every EMI exceeds it. The audit must be performed by an audit firm under the FRC's standard.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="d">
+            <div class="quiz-q-num">Q4</div>
+            <div class="quiz-q-text">How quickly must an EMI be able to provide its resolution pack on request?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">Immediately.</button>
+              <button class="quiz-option" data-key="b">Within 24 hours.</button>
+              <button class="quiz-option" data-key="c">Within 5 business days.</button>
+              <button class="quiz-option" data-key="d">Within 48 hours.</button>
+            </div>
+            <div class="quiz-feedback">48 hours is the CASS 10A standard. The pack must be ready at all times — not assembled on request. Firms that try to compile their pack only when asked routinely miss the 48-hour deadline.</div>
+          </div>
+
+          <div class="quiz-q" data-correct="b">
+            <div class="quiz-q-num">Q5</div>
+            <div class="quiz-q-text">A UK EMI receives a customer's funds at 14:00 on Monday. By when must they be safeguarded?</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">14:00 Monday — immediately.</button>
+              <button class="quiz-option" data-key="b">End of Tuesday — the next business day.</button>
+              <button class="quiz-option" data-key="c">End of the week.</button>
+              <button class="quiz-option" data-key="d">Within 48 hours.</button>
+            </div>
+            <div class="quiz-feedback">EMRs reg 21 requires safeguarding by the end of the business day following receipt. Most EMIs do this same-day or even same-minute, but the legal maximum is "end of next business day".</div>
+          </div>
+
+          <div class="quiz-q" data-correct="c">
+            <div class="quiz-q-num">Q6</div>
+            <div class="quiz-q-text">Average shortfall to customers across failed UK EMIs has been approximately:</div>
+            <div class="quiz-options">
+              <button class="quiz-option" data-key="a">0% — safeguarding always protects customers fully.</button>
+              <button class="quiz-option" data-key="b">10–15%.</button>
+              <button class="quiz-option" data-key="c">Around 65% — the Ipagoo figure that drove PS25/12.</button>
+              <button class="quiz-option" data-key="d">90%+.</button>
+            </div>
+            <div class="quiz-feedback">The 65% figure is the Payments Association's analysis and is cited explicitly in the FCA's PS25/12 background materials. This is the magnitude of the problem PS25/12 is trying to solve.</div>
+          </div>
+
+        </div>
+
+        <button id="module-complete-btn" class="complete-btn" data-module="4">Mark module complete</button>
+      </div>
+    </section>
+
+    <nav class="module-nav">
+      <a href="week-3.html"><span class="nav-label">← Previous</span><span class="nav-title">Week 3 · Getting authorised</span></a>
+      <a href="week-5.html" class="nav-next"><span class="nav-label">Next →</span><span class="nav-title">Week 5 · Financial crime</span></a>
+    </nav>
+
+  </div>
+</main>
+
+<script src="../js/progress.js"></script>
+</body>
+</html>
